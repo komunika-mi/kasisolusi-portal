@@ -79,10 +79,10 @@
    "biayaUsd": 0.041153
   },
   "2026-11-29": {
-   "berita": 2,
+   "berita": 4,
    "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.019883
+   "evergreen": 3,
+   "biayaUsd": 0.040519
   }
  },
  "kunci": {
@@ -398,6 +398,12 @@
    "slug": "pelaku-musik-mau-mendunia-ekraf-tawarkan-collab-promotion",
    "judul": "Dukung Musisi National Champion Mendunia, Kementerian Ekraf Apresiasi Album ‘Blue"
   },
+  "https://ekraf.go.id/news/ekonomi-kreatif-jadi-sumber-pertumbuhan-baru-di-tengah-ketidakpastian": {
+   "t": "2026-11-29",
+   "hasil": "terbit",
+   "slug": "ekraf-jadi-mesin-pertumbuhan-baru-ini-peluang-pelaku-usaha",
+   "judul": "Ekonomi Kreatif Jadi Sumber Pertumbuhan Baru di Tengah Ketidakpastian Global"
+  },
   "https://ekraf.go.id/news/hadapi-era-ai-kementerian-ekraf-bekali-150-pelajar-aceh-keterampilan": {
    "t": "2026-11-27",
    "hasil": "terbit",
@@ -530,6 +536,12 @@
    "hasil": "terbit",
    "slug": "16-jenama-lokal-tampil-di-bandara-soetta-ini-peluang-pelaku-ekraf",
    "judul": "Terminal 3 Bandara Soetta Disulap Jadi Etalase 16 Jenama Lokal"
+  },
+  "https://ekraf.go.id/news/wamen-ekraf-inovasi-dan-kolaborasi-kunci-jenama-indonesia-bersaing-di-pasar": {
+   "t": "2026-11-29",
+   "hasil": "terbit",
+   "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya",
+   "judul": "Wamen Ekraf: Inovasi dan Kolaborasi Kunci Jenama Indonesia Bersaing di Pasar Global"
   },
   "https://finance.detik.com/berita-ekonomi-bisnis/d-8759230/soal-ratusan-kendaraan-kopdes-di-rorotan-ombudsman-jangan-ditelantarkan": {
    "t": "2026-11-19",
@@ -686,6 +698,12 @@
    "hasil": "terbit",
    "slug": "punya-usaha-baru-ini-tahapan-mendaftar-npwp-orang-pribadi",
    "judul": "Mendaftar NPWP bagi Orang Pribadi yang Menjalankan Usaha"
+  },
+  "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pendaftaran/wajib-pajak-nonaktif": {
+   "t": "2026-11-29",
+   "hasil": "terbit",
+   "slug": "usaha-tutup-status-pajak-bisa-dinonaktifkan-di-djp-ini-caranya",
+   "judul": "Status Wajib Pajak Nonaktif saat Usaha Berhenti"
   },
   "https://pnm.co.id/berita/petani-stroberi-di-rancabali-rasakan-manisnya-mekaar-8-persen": {
    "t": "2026-11-16",
@@ -856,6 +874,10 @@
   "1c94f6d319fa98062a1079da3d524f88b5305826bb1760d2726f6ec72f947536": {
    "t": "2026-11-26",
    "slug": "mau-terima-qris-ini-ketentuan-biaya-dari-bank-indonesia"
+  },
+  "1f7e0498f255703f7e2ee37a8121606ba2bdb0e408db1c96507b84c627839be6": {
+   "t": "2026-11-29",
+   "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya"
   },
   "25c18a67ef515da8ffe21506069ca2598f364084ea5b035362d2f30ba97568ad": {
    "t": "2026-11-27",
@@ -1033,6 +1055,10 @@
    "t": "2026-11-24",
    "slug": "mau-ekspor-ini-5-layanan-klinik-ekspor-bea-cukai-untuk-umkm"
   },
+  "7717e9490ab5f5e4d114234351fef89976aad5441b8ce71ae2f910094b4206ba": {
+   "t": "2026-11-29",
+   "slug": "usaha-tutup-status-pajak-bisa-dinonaktifkan-di-djp-ini-caranya"
+  },
   "7a45a1563ef76627e00513fb0f8286d615bf3198536ec15c9ae95833249071ac": {
    "t": "2026-11-23",
    "slug": "label-halal-bukan-khusus-muslim-ini-penjelasan-bpjph"
@@ -1092,6 +1118,10 @@
   "a1fbc21f44740a413979bfacc2db95aa0c1e28e9081be76d8b83c3f5dfb6f02c": {
    "t": "2026-11-24",
    "slug": "mau-daftarkan-usaha-dan-pekerja-ke-bpjs-ketenagakerjaan-ini-caranya"
+  },
+  "a573d4fd15b12800c11d51e4972a85bd29f54564f8578fe804d249f19edd017f": {
+   "t": "2026-11-29",
+   "slug": "ekraf-jadi-mesin-pertumbuhan-baru-ini-peluang-pelaku-usaha"
   },
   "a63e8c62d5d1ff579bf7e84a81da3488c035e331d8f43d091a4f9e1e8e1aecca": {
    "t": "2026-11-26",
