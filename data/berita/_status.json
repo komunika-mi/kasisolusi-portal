@@ -77,6 +77,12 @@
    "tips": 0,
    "evergreen": 2,
    "biayaUsd": 0.041153
+  },
+  "2026-11-29": {
+   "berita": 2,
+   "tips": 0,
+   "evergreen": 2,
+   "biayaUsd": 0.019883
   }
  },
  "kunci": {
@@ -85,6 +91,12 @@
    "hasil": "terbit",
    "slug": "mau-ekspor-ini-5-layanan-klinik-ekspor-bea-cukai-untuk-umkm",
    "judul": "Klinik Ekspor Bea Cukai untuk UMKM"
+  },
+  "https://beacukai.go.id/registrasi-kepabeanan": {
+   "t": "2026-11-29",
+   "hasil": "terbit",
+   "slug": "mau-ekspor-atau-impor-pahami-registrasi-kepabeanan",
+   "judul": "Registrasi Kepabeanan bagi Eksportir dan Importir"
   },
   "https://beacukai.go.id/tata-laksana-ekspor": {
    "t": "2026-11-27",
@@ -302,6 +314,12 @@
    "slug": "kreator-dan-umkm-diusulkan-dapat-pelatihan-ai-di-sidang-wipo",
    "judul": "Indonesia Tekankan Bantuan Teknis WIPO Harus Berdampak Nyata bagi Penguatan Kekayaan Intelektual"
   },
+  "https://dgip.go.id/menu-utama/hak-cipta/pengenalan": {
+   "t": "2026-11-29",
+   "hasil": "terbit",
+   "slug": "8-sifat-pelindungan-hak-cipta-yang-perlu-diketahui-pelaku-usaha",
+   "judul": "Mengenal Hak Cipta atas Karya"
+  },
   "https://dgip.go.id/menu-utama/merek/biaya": {
    "t": "2026-11-25",
    "hasil": "terbit",
@@ -392,6 +410,12 @@
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (16% untaian 8 kata sama, terpanjang 39 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "IDE.IND Bali 2026: Dukung Jenama Lokal Menuju Pasar Nasional"
   },
+  "https://ekraf.go.id/news/indonesia-inisiasi-resolusi-pbb-ketiga-tentang-ekonomi": {
+   "t": "2026-11-29",
+   "hasil": "terbit",
+   "slug": "resolusi-pbb-ketiga-soal-ekraf-diadopsi-ini-peluang-umkm",
+   "judul": "Indonesia Inisiasi Resolusi PBB Ketiga tentang Ekonomi Kreatif"
+  },
   "https://ekraf.go.id/news/inisiatif-creafin-perluas-akses-permodalan-pelaku-usaha-ekraf-di": {
    "t": "2026-11-21",
    "hasil": "terbit",
@@ -427,6 +451,12 @@
    "hasil": "terbit",
    "slug": "pelaku-ekraf-dapat-sinergi-baru-usai-perpres-98-2026-terbit",
    "judul": "Kementerian Ekraf Hormati Perpres 98/2026, Siap Perkuat Sinergi Pengembangan Ekonomi Kreatif"
+  },
+  "https://ekraf.go.id/news/kementerian-ekraf-kawal-kolaborasi-ade-govinda-dan-gloria-di-showcase": {
+   "t": "2026-11-29",
+   "hasil": "terbit",
+   "slug": "ekraf-kawal-showcase-blue-peluang-baru-pekerja-kreatif",
+   "judul": "Kementerian Ekraf Kawal Kolaborasi Ade Govinda dan Gloria di Showcase Blue"
   },
   "https://ekraf.go.id/news/kic-2026-jadi-peluang-kolaborasi-esports-dan-kreator-lokal-di-panggung": {
    "t": "2026-11-18",
@@ -777,6 +807,12 @@
    "alasan": "model menilai tidak layak: Bahan membahas masa depan AI dan makna menjadi manusia, bukan soal UMKM, usaha, atau pekerja mandiri. Deskripsi...",
    "judul": "Masa Depan AI: Apakah Artificial Intelligence Akan Menggantikan Manusia?"
   },
+  "yt:xZ0S1PZbOhM": {
+   "t": "2026-11-29",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: BAHAN hanya judul dan deskripsi resmi episode Podcast Kasisolusi yang membahas pengalaman hukum, praktik ekonomi...",
+   "judul": "Jusuf Hamka Blak-blakan soal Hotman Paris: \"Pengacara Profesional Jangan Modal Bacot Doang!\""
+  },
   "yt:xpkxT0QPY4M": {
    "t": "2026-11-23",
    "hasil": "terbit",
@@ -785,6 +821,10 @@
   }
  },
  "gambar": {
+  "004d3d40eab69ba41071d0d02de29b54bb90fa0a4e233f007571af4dc8e6fd41": {
+   "t": "2026-11-29",
+   "slug": "ekraf-kawal-showcase-blue-peluang-baru-pekerja-kreatif"
+  },
   "0132ea7a480270d6ed75d28f3f383776a7e44dde004f3b37289b1588280388e2": {
    "t": "2026-11-19",
    "slug": "musisi-daerah-bisa-belajar-bisnis-dan-hak-cipta-lewat-aktif-musik"
@@ -800,6 +840,10 @@
   "1529ad47cd8d864cafdc3591e940e339ca80f783a9037e55064f861e9e8ce7db": {
    "t": "2026-11-27",
    "slug": "8-alasan-merek-anda-bisa-ditolak-saat-didaftarkan"
+  },
+  "1813e74b30b0ec778bfb44f17e3a78c936a2ef786ddebfa257ed19f0802bbacb": {
+   "t": "2026-11-29",
+   "slug": "resolusi-pbb-ketiga-soal-ekraf-diadopsi-ini-peluang-umkm"
   },
   "1934db8cc2bebee8f3d4ae6ebc803074d1e40479c83bca80060c261e32690d07": {
    "t": "2026-11-17",
@@ -884,6 +928,10 @@
   "49e9c5265c95d3124840d0d92f1522429f3e1576465abf037ca7be2d9b3e58c1": {
    "t": "2026-11-26",
    "slug": "pemerintah-ajak-umkm-pakai-ai-untuk-layani-pelanggan-24-jam"
+  },
+  "4a6bbb55cacf77618cbf23ae25d18841e9bc5ac32f4fa63cdca5902c2242aac8": {
+   "t": "2026-11-29",
+   "slug": "mau-ekspor-atau-impor-pahami-registrasi-kepabeanan"
   },
   "4a7dc1ac6b86ec0a82bd598998667c131e191e04686bfa6ee4ef6b8f648b7223": {
    "t": "2026-11-26",
@@ -1048,6 +1096,10 @@
   "a63e8c62d5d1ff579bf7e84a81da3488c035e331d8f43d091a4f9e1e8e1aecca": {
    "t": "2026-11-26",
    "slug": "pembiayaan-umkm-mekaar-dijaga-pnm-raih-peringkat-tertinggi-fitch"
+  },
+  "a7aaa1ba38b010ad237d7d50550600eef1a384f0d026229e39d7cd68361aa4a9": {
+   "t": "2026-11-29",
+   "slug": "8-sifat-pelindungan-hak-cipta-yang-perlu-diketahui-pelaku-usaha"
   },
   "aa19b80b89ea91dca2642d6a4c1b77b8e087898c053fbddcf277eecc71123f68": {
    "t": "2026-11-17",
