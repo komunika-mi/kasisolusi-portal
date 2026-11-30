@@ -838,7 +838,7 @@ ${phero({ bc, eyebrow: eyebrow('Tentang Kami'), title: esc(site.headline), desc:
       <div class="panel" style="margin-top:var(--s-4)">
         <p class="panel__h">Perusahaan</p>
         <p style="font-weight:700;padding-top:.6rem">${esc(site.legalName)}</p>
-        <p style="font-size:.85rem;color:var(--ink-3);margin-top:.35rem">Situs resmi: <a href="https://home.kasisolusi.co.id/" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">home.kasisolusi.co.id</a></p>
+        <p style="font-size:.85rem;color:var(--ink-3);margin-top:.35rem">Situs resmi: <a href="/" style="color:var(--blue);font-weight:700">www.kasisolusi.co.id</a> dan <a href="https://umrah.kasisolusi.co.id/" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">umrah.kasisolusi.co.id</a></p>
       </div>
     </div>
   </div>
