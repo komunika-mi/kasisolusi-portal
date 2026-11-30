@@ -2,11 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-15": {
-   "berita": 3,
-   "tips": 1,
-   "biayaUsd": 0.027608
-  },
   "2026-11-16": {
    "berita": 6,
    "tips": 1,
@@ -83,9 +78,21 @@
    "tips": 0,
    "evergreen": 3,
    "biayaUsd": 0.040519
+  },
+  "2026-11-30": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 2,
+   "biayaUsd": 0.036288
   }
  },
  "kunci": {
+  "https://beacukai.go.id/fasilitas-kite": {
+   "t": "2026-11-30",
+   "hasil": "terbit",
+   "slug": "mau-impor-bahan-baku-untuk-ekspor-kenali-fasilitas-kite",
+   "judul": "Fasilitas Kemudahan Impor Tujuan Ekspor (KITE)"
+  },
   "https://beacukai.go.id/klinik-ekspor": {
    "t": "2026-11-24",
    "hasil": "terbit",
@@ -139,12 +146,6 @@
    "hasil": "terbit",
    "slug": "bpjph-dan-ombudsman-perkuat-sinergi-pelaku-usaha-perlu-bersiap",
    "judul": "BPJPH Apresiasi Pengawasan Ombudsman, Perkuat Sinergi untuk Pastikan Hak Masyarakat atas Jaminan Produk Halal Terpenuhi"
-  },
-  "https://bpjph.halal.go.id/main/read/bpjph-dan-pemkab-oki-jalin-sinergi-sertifikasi-halal-umk-dan-pengembangan-ekosistem-halal-daerah": {
-   "t": "2026-11-15",
-   "hasil": "terbit",
-   "slug": "pelaku-umk-di-oki-difasilitasi-sertifikasi-halal-ini-peluangnya",
-   "judul": "BPJPH dan Pemkab OKI Jalin Sinergi Sertifikasi Halal UMK dan Pengembangan Ekosistem Halal Daerah"
   },
   "https://bpjph.halal.go.id/main/read/bpjph-dorong-asn-berperan-sebagai-penggerak-pertumbuhan-industri-halal": {
    "t": "2026-11-17",
@@ -200,11 +201,23 @@
    "alasan": "gagal penjaga dua kali: kutipan tidak ditemukan persis di bahan: \"Percayalah pilihan orang itu akan jatuh kepada (produk denga...\"; kutipan langsung tidak boleh dikarang | kutipan tidak ditemukan...",
    "judul": "Kepala BPJPH: UMKM Banggalah Tampilkan Label Halal untuk Tingkatkan Kepercayaan dan Daya Saing Produk"
   },
+  "https://bpjph.halal.go.id/read/penguatan-rantai-nilai-halal-buka-peluang-industri-jawa-tengah-tembus-pasar-lebih-luas": {
+   "t": "2026-11-30",
+   "hasil": "terbit",
+   "slug": "rantai-nilai-halal-jateng-menguat-umkm-bisa-tembus-pasar-lebih-luas",
+   "judul": "Penguatan Rantai Nilai Halal Buka Peluang Industri Jawa Tengah Tembus Pasar Lebih Luas"
+  },
   "https://bpjph.halal.go.id/read/perkuat-ekonomi-syariah-lampung-integrasikan-sertifikasi-halal-dalam-agenda-pembangunan-daerah": {
    "t": "2026-11-25",
    "hasil": "terbit",
    "slug": "sertifikasi-halal-masuk-agenda-pembangunan-lampung-ini-peluang-umkm",
    "judul": "Perkuat Ekonomi Syariah, Lampung Integrasikan Sertifikasi Halal dalam Agenda Pembangunan Daerah"
+  },
+  "https://bpjsketenagakerjaan.go.id/artikel/17374/artikel-manfaat-perlindungan-bpjs-ketenagakerjaan-untuk-mitra-ojol.bpjs": {
+   "t": "2026-11-30",
+   "hasil": "terbit",
+   "slug": "manfaat-jaminan-sosial-bpjs-ketenagakerjaan-untuk-pekerja-lepas",
+   "judul": "Perlindungan Jaminan Sosial bagi Mitra Ojol"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/17510/artikel-ingin-jadi-wirausaha,-apa-saja-ya-keuntungan-dan-persiapannya": {
    "t": "2026-11-28",
@@ -350,12 +363,6 @@
    "slug": "pemerintah-konsolidasikan-lima-kementerian-apa-dampaknya-untuk-umkm",
    "judul": "Tindak Lanjuti Perpres No. 98/2026, Menko Airlangga Konsolidasikan Lima Kementerian, Percepat Transformasi Ekonomi dan Perluas Akses Pasar Global"
   },
-  "https://ekraf.go.id/news/50-pelaku-ekraf-mataram-siap-bersaing-lewat-literasi-keuangan": {
-   "t": "2026-11-15",
-   "hasil": "terbit",
-   "slug": "usai-creafin-50-pelaku-ekraf-mataram-siap-akses-pembiayaan",
-   "judul": "50 Pelaku Ekraf Mataram Siap Bersaing lewat Literasi Keuangan CreaFIN"
-  },
   "https://ekraf.go.id/news/aktif-musik-hubungkan-musisi-tangerang-selatan-dengan-peluang": {
    "t": "2026-11-19",
    "hasil": "terbit",
@@ -445,6 +452,12 @@
    "hasil": "terbit",
    "slug": "film-lokal-dapat-layar-baru-ekraf-jajaki-kerja-sama-dengan-vidio",
    "judul": "Kementerian Ekraf dan Vidio Perkuat Kolaborasi Perluas Akses Pasar Film Indonesia"
+  },
+  "https://ekraf.go.id/news/kementerian-ekraf-dukung-banda-aceh-jadi-kota-parfum": {
+   "t": "2026-11-30",
+   "hasil": "terbit",
+   "slug": "banda-aceh-dibidik-jadi-kota-parfum-ini-peluang-pelaku-usaha",
+   "judul": "Kementerian Ekraf Dukung Banda Aceh Jadi Kota Parfum Indonesia"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-gelar-ideind-2026-untuk-penguatan-ekosistem-ekonomi-kreatif": {
    "t": "2026-11-27",
@@ -609,12 +622,6 @@
    "slug": "logistik-efisien-kunci-ekspor-2027-perizinan-kini-satu-pintu",
    "judul": "Logistik Efisien Perkuat Daya Saing Ekspor 2027"
   },
-  "https://kemendag.go.id/berita/siaran-pers/sinergi-program-pilihan-busan-kemendag-boyong-20-produk-umkm-potensial-ke-jaringan-indogrosir": {
-   "t": "2026-11-15",
-   "hasil": "terbit",
-   "slug": "20-produk-umkm-kurasi-kemendag-masuk-jaringan-indogrosir",
-   "judul": "Sinergi Program Pilihan Busan, Kemendag Boyong 20 Produk UMKM Potensial ke Jaringan Indogrosir"
-  },
   "https://kemendag.go.id/berita/siaran-pers/soda-abu-indonesia-terbebas-dari-aturan-kuota-impor-india-mendag-busan-ajak-tingkatkan-ekspor": {
    "t": "2026-11-17",
    "hasil": "ditolak",
@@ -723,6 +730,12 @@
    "alasan": "model menilai tidak layak: Isi BAHAN hanya siaran pers penghargaan tata kelola perusahaan (Annual Report Award 2025) yang diterima PT Permodalan...",
    "judul": "PNM Raih Annual Report Award 2025, Perkuat Komitmen Transparansi dan Tata Kelola Perusahaan"
   },
+  "https://pnm.co.id/berita/pnm-raih-penghargaan-gold-rating-dari-assrat-2026": {
+   "t": "2026-11-30",
+   "hasil": "terbit",
+   "slug": "pnm-raih-gold-rating-asrrat-pendampingan-ultra-mikro-disorot",
+   "judul": "PNM Raih Penghargaan Gold Rating dari ASSRAT 2026"
+  },
   "https://pnm.co.id/berita/raih-peringkat-tertinggi-fitch-rating-pnm-jaga-keberlanjutan-pemberdayaan-nasabah": {
    "t": "2026-11-26",
    "hasil": "terbit",
@@ -746,12 +759,6 @@
    "hasil": "terbit",
    "slug": "usaha-tidak-maju-ini-cara-bangun-brand-agar-dicari-customer",
    "judul": "STOP ASAL BIKIN BISNIS!! CARA BANGUN BRAND BIAR BISNISMU DICARI CUSTOMER"
-  },
-  "yt:MBvRacCaLe8": {
-   "t": "2026-11-15",
-   "hasil": "terbit",
-   "slug": "gaji-naik-tapi-merasa-kurang-ini-kata-reinat-fuad-coach-rene",
-   "judul": "Kenapa Gaji Makin Besar, Tapi Kita Nggak Pernah Merasa Kaya?"
   },
   "yt:NFj1JahE34Q": {
    "t": "2026-11-18",
@@ -915,6 +922,10 @@
    "t": "2026-11-19",
    "slug": "industri-event-jadi-katalisator-ini-peluang-bagi-pelaku-usaha"
   },
+  "3d5ac6eb731da2b26ce41f879ad66cf19ea9a7cf51b9d4f8bfcefe6bc561ea15": {
+   "t": "2026-11-30",
+   "slug": "mau-impor-bahan-baku-untuk-ekspor-kenali-fasilitas-kite"
+  },
   "3d911462763ed852f018c518ee93f22dca7201a753b9a8c2b56c785db59933c1": {
    "t": "2026-11-16",
    "slug": "cara-mengatur-keuangan-agar-bisnis-berkembang-tanpa-pinjaman-bank"
@@ -930,6 +941,10 @@
   "4199016de78572b1015fbbd95d03dec94533d3b81d555363dd64e170b99739d2": {
    "t": "2026-11-16",
    "slug": "sanksi-pajak-bisa-dihapus-100-persen-tenggat-31-desember-2026"
+  },
+  "4370c2426bb4b323935575ed9f04059110eff4b23a31bea38bc42932263ad05a": {
+   "t": "2026-11-30",
+   "slug": "banda-aceh-dibidik-jadi-kota-parfum-ini-peluang-pelaku-usaha"
   },
   "437feaff85ab09345070ed251f6184a16ec09c4f9c800a1eccaf4b766e651118": {
    "t": "2026-11-18",
@@ -966,6 +981,10 @@
   "4ba9c2a272e7bd5e56f97fe2cc7da8f6c684c1087ff9eeeee4b6a3a9c5b5f43a": {
    "t": "2026-11-15",
    "slug": "pelaku-umk-di-oki-difasilitasi-sertifikasi-halal-ini-peluangnya"
+  },
+  "4bb12a0f121958016afd484aed6ccfd6e8bf0cb5b1057bba9b97dbc805e63e74": {
+   "t": "2026-11-30",
+   "slug": "manfaat-jaminan-sosial-bpjs-ketenagakerjaan-untuk-pekerja-lepas"
   },
   "4bc45fd3a9d3ea2d25202df7012f594c7c2c67db2d99b7c22cd3fbcb18c642aa": {
    "t": "2026-11-20",
@@ -1167,6 +1186,10 @@
    "t": "2026-11-23",
    "slug": "data-usaha-anda-di-sistem-halal-digital-bpjph-perkuat-keamanannya"
   },
+  "c00584070e267e7044fd29208cd8f1750d3d15e92d44988b579178b922c46931": {
+   "t": "2026-11-30",
+   "slug": "rantai-nilai-halal-jateng-menguat-umkm-bisa-tembus-pasar-lebih-luas"
+  },
   "c3c093802e3b24210e7f2907d58e6e297565155c1cee017c11383e1b2a2c1a1a": {
    "t": "2026-11-17",
    "slug": "peluang-ekspor-umkm-terbuka-business-matching-catat-usd-361-61-juta"
@@ -1202,6 +1225,10 @@
   "d385762c37e0dd933815f90460f142bc19fd6980c53cd84c2a47fe12c020fe52": {
    "t": "2026-11-18",
    "slug": "cara-koh-king-jaga-omzet-tanpa-rakus-bisnis-tidak-gulung-tikar"
+  },
+  "d3d83170e123f1411192c20142c775d87a2b971c25d3a648c81d98457c9c36fe": {
+   "t": "2026-11-30",
+   "slug": "pnm-raih-gold-rating-asrrat-pendampingan-ultra-mikro-disorot"
   },
   "d51e7ddf22965dd8e5fe24909b0a9455d98d8c92c3a8a4323c1627e93275db7a": {
    "t": "2026-11-23",
