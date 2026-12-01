@@ -80,7 +80,10 @@ export const LEMBAGA_PANDUAN = {
  * - BPJSTK: perumahan (plafon pinjaman tanpa dasar aturan), artikel 18913 dan 18964 (batas upah JP
  *   tahun 2025), 18932 PKWT dan 19002 magang (UU Pelindungan Ketenagakerjaan disahkan DPR Oktober
  *   2026; aturan kontrak dan magang bisa berubah), 18931 dan 18600 (diskon iuran berbatas waktu),
- *   artikel tips umum di luar wewenang BPJSTK (ide usaha, karier, keuangan pribadi).
+ *   18884 status nonaktif (kalimat pembukanya menyebut kepesertaan wajib bagi karyawan yang sudah
+ *   bekerja paling singkat enam bulan, padahal batas enam bulan di UU 24/2011 hanya untuk pekerja
+ *   asing; diganti 18903 PLKK), artikel tips umum di luar wewenang BPJSTK (ide usaha, karier,
+ *   keuangan pribadi).
  * - Bea Cukai barang-penumpang (memuat tarif PPN, sama seperti barangkiriman), impor-sementara dan
  *   sekilas-cukai (bahan tipis).
  * - BI instrumen (ikhtisar aturan, bukan panduan), cerita BI soal QRIS TAP (isinya sama dengan laman
@@ -138,7 +141,7 @@ export const PANDUAN = [
   { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18623/artikel-telat-bayar-bpjs-ketenagakerjaan,-harus-bagaimana-ya?.bpjs', judul: 'Denda dan Sanksi bagi Perusahaan yang Telat Membayar Iuran', diperiksa: '2026-12-02' },
   { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18900/artikel-mengenal-sipp-online-bpjs-ketenagakerjaan-dan-cara-daftarnya.bpjs', judul: 'SIPP Online untuk Melaporkan Data Perusahaan ke BPJS Ketenagakerjaan', diperiksa: '2026-12-02' },
   { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18898/artikel-baru-pindah-kerja,-bagaimana-cara-migrasi-data-bpjs-ketenagakerjaan-ke-perusahaan-baru?.bpjs', judul: 'Memindahkan Data BPJS Ketenagakerjaan Saat Pindah Kerja', diperiksa: '2026-12-02' },
-  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18884/artikel--status-kepesertaan-bpjs-nonaktif:-apa-artinya-dan-apa-yang-harus-dilakukan?.bpjs', judul: 'Penyebab Status BPJS Ketenagakerjaan Nonaktif dan Langkah Mengatasinya', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18903/artikel-yuk,-kenalan-dengan-plkk-bpjs-ketenagakerjaan!.bpjs', judul: 'Berobat di PLKK Saat Mengalami Kecelakaan Kerja', diperiksa: '2026-12-02' },
   { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18902/artikel-3-program-jaminan-untuk-peserta-bukan-penerima-upah-(bpu).bpjs', judul: 'Tiga Jaminan yang Bisa Diikuti Pekerja Mandiri', diperiksa: '2026-12-02' },
   { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18963/artikel-besaran-iuran-bpjs-ketenagakerjaan-untuk-peserta-bukan-penerima-upah-bpu.bpjs', judul: 'Besaran Iuran BPJS Ketenagakerjaan bagi Pekerja Mandiri', diperiksa: '2026-12-02' },
   { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/cara-mencairkan-saldo-jht.html', judul: 'Syarat dan Cara Mencairkan Saldo Jaminan Hari Tua (JHT)', diperiksa: '2026-12-02' },
