@@ -585,6 +585,14 @@ a.pgm__poster:focus-visible { outline-offset: -3px; }
 .art__h { font-size: var(--t-h1); line-height: 1.12; margin-top: var(--s-4); }
 .lede { font-size: 1.14rem; line-height: 1.6; color: var(--ink-2); margin-top: var(--s-4); }
 .art__bar { display: flex; flex-wrap: wrap; gap: var(--s-4); justify-content: space-between; align-items: center; margin-top: var(--s-5); padding-block: var(--s-4); border-block: 1px solid var(--line); }
+/* Artikel otomatis: nama penulis bertautan dan keterangan AI di bawah baris meta. */
+.meta a { font-weight: 700; color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
+.meta a:hover { color: var(--blue); }
+.art__ai { margin-top: var(--s-3); font-size: 0.85rem; line-height: 1.55; color: var(--ink-3); }
+.art__ai a { font-weight: 700; color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+/* Halaman /cara-kami-menulis: daftar berbutir di dalam .prose. */
+.cara ul { padding-left: 1.3rem; list-style: disc; }
+.cara li + li { margin-top: 0.5rem; }
 .prose { font-size: 1.06rem; line-height: 1.78; color: #26324a; }
 .prose > * + * { margin-top: 1.25rem; }
 .prose h2 { font-size: var(--t-h3); color: var(--ink); margin-top: 2.2rem; }

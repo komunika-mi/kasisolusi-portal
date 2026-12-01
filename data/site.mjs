@@ -61,6 +61,11 @@ export const site = {
 
 export const socialBy = (icon) => site.social.find((s) => s.icon === icon);
 
+// Penulis yang dicantumkan di artikel otomatis (data/berita/*.json), ditautkan ke halaman yang
+// menjelaskan cara artikel itu ditulis. Keputusan pengguna 1 Des 2026: "d aja, dikasih keterangan
+// kurniawan aryanto yang menulis". Artikel lain tetap "Redaksi Kasisolusi".
+export const penulisOtomatis = { name: 'Kurniawan Aryanto', path: '/cara-kami-menulis' };
+
 // Empat pilar topik, persis seperti di situs lama.
 export const pillars = [
   {

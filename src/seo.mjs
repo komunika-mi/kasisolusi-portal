@@ -11,7 +11,7 @@ export const abs = (path = '/') =>
 /**
  * @param {{title:string,description:string,path:string,image?:string,type?:string,
  *          publishedTime?:string,modifiedTime?:string,section?:string,noindex?:boolean,
- *          jsonld?:object[]}} p
+ *          author?:string,jsonld?:object[]}} p
  */
 /** Potong di batas kata supaya tidak terpotong di tengah kata pada hasil pencarian. */
 export function ringkas(s = '', max = 158) {
@@ -41,7 +41,7 @@ export function head(p) {
   <link rel="canonical" href="${esc(url)}">
   ${p.noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
   <meta name="theme-color" content="${site.themeColor}">
-  <meta name="author" content="${esc(site.name)}">
+  <meta name="author" content="${esc(p.author || site.name)}">
 
   <meta property="og:site_name" content="${esc(site.name)}">
   <meta property="og:locale" content="id_ID">
@@ -166,6 +166,9 @@ export const newsArticleLd = (a) => ({
   articleSection: a.category,
   inLanguage: 'id-ID',
   mainEntityOfPage: { '@type': 'WebPage', '@id': abs(`/berita/${a.slug}`) },
-  author: { '@type': 'Organization', name: site.name, url: site.origin },
+  // Artikel otomatis membawa `penulis` ({ name, path }, lihat penulisOtomatis di data/site.mjs).
+  author: a.penulis
+    ? { '@type': 'Person', name: a.penulis.name, url: abs(a.penulis.path) }
+    : { '@type': 'Organization', name: site.name, url: site.origin },
   publisher: { '@id': `${site.origin}/#organization` },
 });

@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { site, pillars, programs, reasons, WELLNESS_TAYANG } from './data/site.mjs';
+import { site, pillars, programs, reasons, WELLNESS_TAYANG, penulisOtomatis } from './data/site.mjs';
 import { episodes } from './data/episodes.mjs';
 import { articles } from './data/articles.mjs';
 import { news } from './data/news.mjs';
@@ -22,6 +22,8 @@ import {
 } from './src/ui.mjs';
 import { kbiMain, schoolsBlock, programBlock, detailMain } from './src/kbi.mjs';
 import { bacaBeritaOtomatis, waktuTerbit } from './src/berita-otomatis.mjs';
+// Hanya dibaca halaman /cara-kami-menulis supaya kalimat soal sumber media ikut pengaturan pipeline.
+import { SUMBER_MEDIA } from './otomasi/lib/konfigurasi.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const DIST = join(ROOT, 'dist');
@@ -500,9 +502,19 @@ async function buildArtikel() {
 }
 
 /** Halaman satu berita (data/news.mjs): sampul lokal, sumber unggahan, video episode bila ada. */
+// Asal bahan artikel otomatis untuk keterangan AI, dibaca dari label sumber pertama:
+// "BPJPH (bpjph.halal.go.id): judul" atau "Podcast Kasisolusi di YouTube: judul".
+function asalOtomatis(a) {
+  const label = a.sumber?.[0]?.label || '';
+  if (/^Podcast Kasisolusi\b/.test(label)) return 'keterangan episode Podcast Kasisolusi di YouTube';
+  const lembaga = label.match(/^(.+?) \([a-z0-9.-]+\.[a-z]{2,}\):/i)?.[1];
+  return lembaga ? `informasi dari situs resmi ${lembaga}` : 'sumber yang tercantum di bagian Sumber';
+}
+
 async function buildBeritaNews(a) {
   const path = `/berita/${a.slug}`;
   const k = kanal[a.kanal];
+  const penulis = a.otomatis === true ? penulisOtomatis : null;
   const bc = [
     { name: 'Beranda', path: '/' },
     { name: 'News', path: '/berita' },
@@ -519,9 +531,10 @@ async function buildBeritaNews(a) {
     <h1 class="art__h">${esc(a.title)}</h1>
     <p class="lede">${esc(a.dek)}</p>
     <div class="art__bar">
-      <div class="meta"><span>Redaksi ${esc(site.name)}</span><span><time datetime="${a.date}">${tanggal(a.date)}</time></span><span>${a.readMinutes} menit baca</span></div>
+      <div class="meta"><span>${penulis ? `<a href="${penulis.path}">${esc(penulis.name)}</a>` : `Redaksi ${esc(site.name)}`}</span><span><time datetime="${a.date}">${tanggal(a.date)}</time></span><span>${a.readMinutes} menit baca</span></div>
       ${shareRow()}
     </div>
+    ${penulis ? `<p class="art__ai">Artikel ini ditulis dengan AI berdasarkan ${esc(asalOtomatis(a))}. <a href="${penulis.path}">Cara kami menulis</a></p>` : ''}
   </header>
 
   <div class="wrap narrow" style="margin-top:var(--s-5)">
@@ -574,7 +587,8 @@ ${rel.length ? `
     image: a.img,
     publishedTime: terbit,
     section: k.name,
-    jsonld: [newsArticleLd({ ...a, date: a.dibuat || a.date, image: a.img, category: k.name }), breadcrumbLd(bc)],
+    author: penulis?.name,
+    jsonld: [newsArticleLd({ ...a, date: a.dibuat || a.date, image: a.img, category: k.name, penulis }), breadcrumbLd(bc)],
   }), shell('/berita', main)));
 }
 
@@ -852,6 +866,67 @@ ${phero({ bc, eyebrow: eyebrow('Tentang Kami'), title: esc(site.headline), desc:
   }), shell('/tentang', main)));
 }
 
+/* ---------------------------------------------------------------- 10b. Cara kami menulis */
+// Ditautkan dari nama penulis dan keterangan AI di artikel otomatis. Isinya mengikuti cara kerja
+// otomasi/: sumber (lib/sumber-*.mjs), topik (lib/seleksi.mjs), pemeriksaan (lib/penjaga.mjs), dan
+// tulis ulang sekali sebelum ditolak (jalan.mjs). Ubah halaman ini setiap kali aturan di sana
+// berubah. Jangan menulis bahwa artikel dibaca orang sebelum terbit: per 1 Des 2026 belum ada.
+async function buildCaraMenulis() {
+  const path = penulisOtomatis.path;
+  const bc = [{ name: 'Beranda', path: '/' }, { name: 'Tentang Kami', path: '/tentang' }, { name: 'Cara kami menulis', path }];
+  const main = `
+${phero({
+    bc,
+    eyebrow: eyebrow('Tentang Kami'),
+    title: 'Cara kami menulis artikel dengan AI',
+    desc: 'Bahan yang dipakai, cara menulisnya, dan pemeriksaan sebelum artikel terbit.',
+  })}
+<section class="section--tight">
+  <div class="wrap narrow prose cara">
+    <p>Sebagian berita, tips, dan panduan di ${esc(site.name)} ditulis dengan AI lewat sistem otomatis. Setiap artikel dari sistem ini mencantumkan ${esc(penulisOtomatis.name)} sebagai penulis, keterangan bahwa artikel itu ditulis dengan AI, dan daftar sumbernya di bagian akhir.</p>
+
+    <h2>Bahan artikel</h2>
+    <p>Bahan artikel diambil dari tiga jenis sumber:</p>
+    <ul>
+      <li><strong>Berita</strong>: informasi di situs resmi lembaga, seperti BPJPH, DJKI, Direktorat Jenderal Pajak, Bank Indonesia, Kementerian Perdagangan, Kementerian Ekonomi Kreatif, Kemenko Perekonomian, dan PNM.</li>
+      <li><strong>Panduan</strong>: halaman panduan di situs resmi lembaga, seperti Direktorat Jenderal Pajak, Bea Cukai, BPJS Ketenagakerjaan, DJKI, Bank Indonesia, dan LPDB Koperasi, serta episode lama Podcast ${esc(site.name)}.</li>
+      <li><strong>Tips</strong>: judul dan keterangan episode Podcast ${esc(site.name)} di YouTube.</li>
+    </ul>
+    ${SUMBER_MEDIA ? '' : '<p>Sistem ini tidak mengambil bahan dari situs berita media.</p>'}
+
+    <h2>Cara menulisnya</h2>
+    <p>AI menulis ulang bahan itu dengan bahasa yang lebih mudah dipahami. Berita dan panduan dari situs lembaga selalu ditutup dengan bagian praktis tentang artinya bagi pelaku usaha.</p>
+
+    <h2>Pemeriksaan sebelum terbit</h2>
+    <p>Sebelum terbit, setiap artikel diperiksa otomatis oleh program:</p>
+    <ul>
+      <li>Setiap angka di artikel harus ada di bahan sumber.</li>
+      <li>Kutipan langsung harus sama persis dengan bahan sumber.</li>
+      <li>Artikel tidak boleh terlalu banyak menyalin kalimat dari bahan sumber.</li>
+      <li>Judul harus menyebut pokok bahasan dari bahan, tanpa tanda seru dan tanpa kata sensasional seperti "heboh" atau "geger".</li>
+      <li>Judul tidak boleh terlalu mirip dengan judul artikel yang sudah terbit.</li>
+    </ul>
+    <p>Artikel yang gagal pemeriksaan ditulis ulang satu kali. Kalau masih gagal, artikel itu tidak diterbitkan.</p>
+
+    <h2>Topik yang dihindari</h2>
+    <p>Sistem ini menghindari topik kriminal, kekerasan, kematian, kecelakaan, asusila, perjudian, perkara hukum, korupsi, dan politik praktis. Berita bencana hanya ditulis kalau membahas pemulihan usaha. Tips juga menghindari topik investasi dan kesehatan.</p>
+
+    <h2>Gambar</h2>
+    <p>Foto dari lembaga sumber diberi keterangan "Dok." dan nama lembaganya, misalnya "Dok. BPJPH". Kalau tidak ada foto yang bisa dipakai, artikel memakai gambar buatan AI dengan keterangan "Ilustrasi AI".</p>
+
+    <h2>Cek lagi di sumber resminya</h2>
+    <p>Aturan, syarat, dan biaya bisa berubah. Sebelum mengambil keputusan, cek informasi terbaru di situs resmi yang tercantum di bagian Sumber setiap artikel.</p>
+  </div>
+</section>`;
+
+  await page(path, doc(head({
+    title: 'Cara Kami Menulis Artikel dengan AI',
+    description: `Sebagian berita, tips, dan panduan ${site.name} ditulis dengan AI. Ini bahan yang dipakai, cara menulisnya, dan pemeriksaan sebelum artikel terbit.`,
+    path,
+    jsonld: [breadcrumbLd(bc)],
+  }), shell('/tentang', main)));
+}
+
 /* ---------------------------------------------------------------- 11. Cari & 404 */
 async function buildCari() {
   const bc = [{ name: 'Beranda', path: '/' }, { name: 'Cari', path: '/cari' }];
@@ -982,6 +1057,7 @@ async function main() {
   await buildKelas();
   await buildWellness();
   await buildTentang();
+  await buildCaraMenulis();
   await buildCari();
 
   await cp(join(ROOT, 'public'), DIST, { recursive: true });
