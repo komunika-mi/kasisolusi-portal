@@ -64,7 +64,17 @@ export const socialBy = (icon) => site.social.find((s) => s.icon === icon);
 // Penulis yang dicantumkan di artikel otomatis (data/berita/*.json), ditautkan ke halaman yang
 // menjelaskan cara artikel itu ditulis. Keputusan pengguna 1 Des 2026: "d aja, dikasih keterangan
 // kurniawan aryanto yang menulis". Artikel lain tetap "Redaksi Kasisolusi".
-export const penulisOtomatis = { name: 'Kurniawan Aryanto', path: '/cara-kami-menulis' };
+// `bio` tampil di halaman itu. Sumbernya LinkedIn pengguna (dibaca 1 Des 2026): Reporter Pasfm
+// Radio Bisnis Jakarta (Nov 2002-Agu 2004, Solo); Kontan, The Jakarta Globe, Investor Daily, dan
+// Okezone (2004-2016, posisi penjualan, BUKAN redaksi, jadi jangan disebut wartawan); Guest
+// Lecturer Politeknik Negeri Media Kreatif (Sep 2021-Agu 2023). Keputusan pengguna: "ambil yang
+// aku jd wartawan aja, jangan yang pengusaha", lalu "b dan c ditambahkan boleh" untuk kalimat
+// perusahaan media dan dosen tamu. Posisi pengusaha tidak dimasukkan.
+export const penulisOtomatis = {
+  name: 'Kurniawan Aryanto',
+  path: '/cara-kami-menulis',
+  bio: 'Kurniawan Aryanto pernah menjadi reporter Pas FM Radio Bisnis Jakarta pada 2002-2004. Ia meliput berita bisnis di wilayah Surakarta (Solo), Jawa Tengah, dan menyusun program berita mingguan tentang topik bisnis yang sedang ramai di daerah itu. Setelah itu, ia bekerja di bidang penjualan dan pemasaran di sejumlah perusahaan media, antara lain Kontan, The Jakarta Globe, Investor Daily, dan Okezone. Ia juga pernah menjadi dosen tamu di Politeknik Negeri Media Kreatif (2021-2023).',
+};
 
 // Empat pilar topik, persis seperti di situs lama.
 export const pillars = [

@@ -885,6 +885,9 @@ ${phero({
   <div class="wrap narrow prose cara">
     <p>Sebagian berita, tips, dan panduan di ${esc(site.name)} ditulis dengan AI lewat sistem otomatis. Setiap artikel dari sistem ini mencantumkan ${esc(penulisOtomatis.name)} sebagai penulis, keterangan bahwa artikel itu ditulis dengan AI, dan daftar sumbernya di bagian akhir.</p>
 
+    <h2 id="penulis">Tentang penulis</h2>
+    <p>${esc(penulisOtomatis.bio)}</p>
+
     <h2>Bahan artikel</h2>
     <p>Bahan artikel diambil dari tiga jenis sumber:</p>
     <ul>
