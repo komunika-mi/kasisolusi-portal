@@ -69,6 +69,25 @@ export const LEMBAGA_PANDUAN = {
  *   (salah ketik "PP 72 Tahun 2028", barang kena cukai), LPDB sektor-riil dan simpan-pinjam (isinya
  *   sudah ada di alur-proses), ahu.go.id/perseroan-terbatas (masih "Menteri Hukum dan HAM", isinya
  *   untuk notaris), dua laman BPJPH berbentuk berita (2024 dan 2025), pip.kemenkeu.go.id (DNS gagal).
+ *
+ * Tambahan 2 Des 2026 (20 laman, diperiksa: '2026-12-02'), diperiksa dari laptop dan lewat uji
+ * runner GitHub. Sengaja TIDAK dimasukkan hari itu:
+ * - DJKI: FAQ merek (tarif lisensi Rp1.000.000, padahal PP 30/2026 Rp1.400.000), FAQ rahasia dagang
+ *   (dua tarif berbeda untuk layanan yang sama), FAQ umum (masih "Kementerian Koperasi dan UKM"),
+ *   FAQ hak cipta pelayanan teknis (tarif lama), FAQ desain industri (isinya sudah ada di laman
+ *   pengenalan), FAQ dan syarat indikasi geografis (masih PP 51/2007), hak-cipta/biaya dan
+ *   indikasi-geografis/biaya (bahan tipis).
+ * - BPJSTK: perumahan (plafon pinjaman tanpa dasar aturan), artikel 18913 dan 18964 (batas upah JP
+ *   tahun 2025), 18932 PKWT dan 19002 magang (UU Pelindungan Ketenagakerjaan disahkan DPR Oktober
+ *   2026; aturan kontrak dan magang bisa berubah), 18931 dan 18600 (diskon iuran berbatas waktu),
+ *   artikel tips umum di luar wewenang BPJSTK (ide usaha, karier, keuangan pribadi).
+ * - Bea Cukai barang-penumpang (memuat tarif PPN, sama seperti barangkiriman), impor-sementara dan
+ *   sekilas-cukai (bahan tipis).
+ * - BI instrumen (ikhtisar aturan, bukan panduan), cerita BI soal QRIS TAP (isinya sama dengan laman
+ *   QRIS TAP), infrastruktur (BI-FAST sudah diwakili cerita BI soal tiga fiturnya).
+ * - ekraf.go.id/faq (terlalu luas dan bercampur program yang statusnya harus dicek dulu);
+ *   istanaumkm.pom.go.id dan standarpangan.pom.go.id (tantangan WAF, HTTP 468; proteksi tidak
+ *   diakali); laman OSS dan FAQ BPJPH (aplikasi satu halaman, teksnya tidak terbaca).
  * @type {Panduan[]}
  */
 export const PANDUAN = [
@@ -107,6 +126,27 @@ export const PANDUAN = [
   { lembaga: 'djbc', url: 'https://www.beacukai.go.id/impor-untuk-dipakai', judul: 'Prosedur Impor Barang untuk Dipakai', diperiksa: '2026-11-23' },
   { lembaga: 'lpdb', url: 'https://www.lpdb.go.id/alur-proses/', judul: 'Syarat Koperasi Mengajukan Dana Bergulir LPDB', diperiksa: '2026-11-23' },
   { lembaga: 'lpdb', url: 'https://www.lpdb.go.id/faq/', judul: 'Tanya Jawab Pembiayaan Dana Bergulir LPDB', diperiksa: '2026-11-23', catatan: 'UMKM tidak bisa langsung, harus lewat koperasi' },
+  // Tambahan 2 Des 2026 (lihat catatan di atas PANDUAN).
+  { lembaga: 'djki', url: 'https://dgip.go.id/menu-utama/paten/biaya', judul: 'Tarif Permohonan Paten Menurut PP 30 Tahun 2026', diperiksa: '2026-12-02', catatan: 'tarif PP 30/2026' },
+  { lembaga: 'djki', url: 'https://dgip.go.id/faq/daftar-faq/paten/paten-umum', judul: 'Tanya Jawab Seputar Paten untuk Penemu dan Pelaku Usaha', diperiksa: '2026-12-02' },
+  { lembaga: 'bi', url: 'https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-memastikan-pembayaran-qris-benar-benar-masuk.aspx', judul: 'Cara Memastikan Pembayaran QRIS Benar-Benar Masuk', diperiksa: '2026-12-02' },
+  { lembaga: 'bi', url: 'https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-TAP/default.aspx', judul: 'QRIS TAP, Membayar Cukup dengan Menempelkan Ponsel', diperiksa: '2026-12-02', catatan: 'PADG 3/2025' },
+  { lembaga: 'bi', url: 'https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Antarnegara/default.aspx', judul: 'QRIS Antarnegara untuk Menerima Pembayaran dari Turis Asing', diperiksa: '2026-12-02' },
+  { lembaga: 'bi', url: 'https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-penggunaan-fitur-bifast.aspx', judul: 'Tiga Fitur BI-FAST untuk Transfer Massal, Penagihan, dan Debit Otomatis', diperiksa: '2026-12-02' },
+  { lembaga: 'bi', url: 'https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Tuntas/default.aspx', judul: 'QRIS Tuntas untuk Tarik Tunai, Transfer, dan Setor Tunai', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18971/artikel-apa-itu-pds-ini-cara-agar-perusahaan-aman-dari-kategori-pds.bpjs', judul: 'Perusahaan Daftar Sebagian (PDS) dan Cara Menghindarinya', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18623/artikel-telat-bayar-bpjs-ketenagakerjaan,-harus-bagaimana-ya?.bpjs', judul: 'Denda dan Sanksi bagi Perusahaan yang Telat Membayar Iuran', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18900/artikel-mengenal-sipp-online-bpjs-ketenagakerjaan-dan-cara-daftarnya.bpjs', judul: 'SIPP Online untuk Melaporkan Data Perusahaan ke BPJS Ketenagakerjaan', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18898/artikel-baru-pindah-kerja,-bagaimana-cara-migrasi-data-bpjs-ketenagakerjaan-ke-perusahaan-baru?.bpjs', judul: 'Memindahkan Data BPJS Ketenagakerjaan Saat Pindah Kerja', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18884/artikel--status-kepesertaan-bpjs-nonaktif:-apa-artinya-dan-apa-yang-harus-dilakukan?.bpjs', judul: 'Penyebab Status BPJS Ketenagakerjaan Nonaktif dan Langkah Mengatasinya', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18902/artikel-3-program-jaminan-untuk-peserta-bukan-penerima-upah-(bpu).bpjs', judul: 'Tiga Jaminan yang Bisa Diikuti Pekerja Mandiri', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18963/artikel-besaran-iuran-bpjs-ketenagakerjaan-untuk-peserta-bukan-penerima-upah-bpu.bpjs', judul: 'Besaran Iuran BPJS Ketenagakerjaan bagi Pekerja Mandiri', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/cara-mencairkan-saldo-jht.html', judul: 'Syarat dan Cara Mencairkan Saldo Jaminan Hari Tua (JHT)', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/19012/artikel-memutuskan-resign-bisakah-klaim-jkp-bpjs-ketenagakerjaan.bpjs', judul: 'Mengundurkan Diri, Bisakah Pekerja Mengklaim JKP?', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/jasa-konstruksi.html', judul: 'Perlindungan BPJS Ketenagakerjaan bagi Pekerja Jasa Konstruksi', diperiksa: '2026-12-02' },
+  { lembaga: 'bpjstk', url: 'https://www.bpjsketenagakerjaan.go.id/artikel/18928/artikel-apa-itu-program-sertakan-dari-bpjs-ketenagakerjaan-dan-manfaatnya.bpjs', judul: 'Program SERTAKAN untuk Mendaftarkan Pekerja Informal', diperiksa: '2026-12-02' },
+  { lembaga: 'djbc', url: 'https://www.beacukai.go.id/pemeriksaan-pabean', judul: 'Pemeriksaan Dokumen dan Fisik Barang Impor oleh Bea Cukai', diperiksa: '2026-12-02' },
+  { lembaga: 'djbc', url: 'https://www.beacukai.go.id/keberatan-penetapan-nilai-pabean', judul: 'Mengajukan Keberatan atas Penetapan Nilai Pabean', diperiksa: '2026-12-02', catatan: 'PMK 51/2017 jo. PMK 136/2022' },
 ];
 
 /**
