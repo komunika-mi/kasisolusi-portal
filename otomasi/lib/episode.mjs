@@ -124,6 +124,10 @@ const SAPAAN = /^(?:(?:Bpk|BPK|Bapak|Pak|Ibu|Bu|Sdr|Sdri)\.?\s+|(?:Dr|Drs|Dra|Ir
 const PENDIRI = /^(?:Co-?founder|Founder|Pendiri|CEO|Owner)\s+(?:(?:of|dari)\s+)?(.+)$/iu;
 const PERAN = /^(?:Ketua|Kepala|Direktur|Dosen|Pakar|Ahli|Kuasa|Psikolog|Psikiater|Praktisi|Konsultan|Pengacara|Advokat|Notaris|Menteri|Wakil|Manajer|Manager|Komisaris|Anggota|Staf|Penulis|Kreator|Influencer|Spesialis|Peneliti|Pengamat|Analis)\b/iu;
 const PEMISAH_PERAN = /\s+[-–—|]\s+/u;
+// "Putra Candra Buana sebagai Direktur Utama": jabatan sesudah "sebagai" dibuang.
+const SEBAGAI = /\s+sebagai\s[\s\S]*$/iu;
+// "Rendra dan Agus Yulianto". Huruf kecil saja: "Dan" bisa nama orang.
+const DAN = /\s+dan\s+/u;
 const tanpaKurung = (s) => String(s ?? '').replace(/\s*\([^)]*\)/g, '');
 const semuaGelar = (s) => s.split(' ').every((t) => GELAR.test(t));
 
@@ -151,35 +155,40 @@ function namaSah(n) {
 }
 
 /**
- * Nama narasumber dari isi baris 🗣️. Nama dipisah "&" dan koma. Keterangan setelah " - " atau
- * " | ", keterangan dalam kurung, dan kalimat sesudah nama ("PhD. Beliau merupakan:") dibuang.
- * Bagian berupa gelar (S.H., Sp.KJ) atau jabatan (Kuasa hukum) dibuang; "Founder X" menjadi
- * "(X)" di belakang nama sebelumnya. Pemandu acara (Deryansha) tidak dihitung.
+ * Nama narasumber dari isi baris 🗣️. Nama dipisah "&", "dan", dan koma. Keterangan setelah
+ * " - ", " | ", atau "sebagai", keterangan dalam kurung, dan kalimat sesudah nama ("PhD. Beliau
+ * merupakan:") dibuang. Bagian berupa gelar (S.H., Sp.KJ) atau jabatan (Kuasa hukum) dibuang;
+ * "Founder X" menjadi "(X)" di belakang nama sebelumnya. Pemandu acara (Deryansha) tidak
+ * dihitung. Keterangan dibuang sebelum dipecah pada "dan", supaya "dan" di dalam keterangan
+ * ("Ahli hukum pidana dan hukum islam") tidak dianggap pemisah nama.
  */
 export function namaDariBaris(baris) {
   const hasil = [];
   for (const bagian of rapat(baris).split(/\s*&\s*/)) {
     const isi = tanpaKurung(bagian).split(PEMISAH_PERAN)[0]
+      .replace(SEBAGAI, '')
       .replace(/\.\s+(?=\p{Lu}\p{Ll}+\s+\p{Ll})[\s\S]*$/u, '.');
-    let terakhir = -1;
-    isi.split(',').map(rapat).filter(Boolean).forEach((s, i) => {
-      if (i > 0) {
-        if (semuaGelar(s)) return;
-        const p = PENDIRI.exec(s);
-        if (p) {
-          if (terakhir >= 0 && !hasil[terakhir].includes('(')) hasil[terakhir] += ` (${rapat(p[1]).replace(/[\s.,;:]+$/, '')})`;
-          return;
+    for (const potongan of isi.split(DAN)) {
+      let terakhir = -1;
+      potongan.split(',').map(rapat).filter(Boolean).forEach((s, i) => {
+        if (i > 0) {
+          if (semuaGelar(s)) return;
+          const p = PENDIRI.exec(s);
+          if (p) {
+            if (terakhir >= 0 && !hasil[terakhir].includes('(')) hasil[terakhir] += ` (${rapat(p[1]).replace(/[\s.,;:]+$/, '')})`;
+            return;
+          }
+          if (PERAN.test(s)) return;
         }
-        if (PERAN.test(s)) return;
-      }
-      const n = rapikanNama(s);
-      if (namaSah(n) && !BUKAN_NARASUMBER.some((re) => re.test(n))) {
-        hasil.push(n);
-        terakhir = hasil.length - 1;
-      } else {
-        terakhir = -1;
-      }
-    });
+        const n = rapikanNama(s);
+        if (namaSah(n) && !BUKAN_NARASUMBER.some((re) => re.test(n))) {
+          hasil.push(n);
+          terakhir = hasil.length - 1;
+        } else {
+          terakhir = -1;
+        }
+      });
+    }
   }
   return hasil.filter((n, i) => hasil.findIndex((x) => x.toLowerCase() === n.toLowerCase()) === i);
 }

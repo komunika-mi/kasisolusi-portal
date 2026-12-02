@@ -446,9 +446,11 @@ Sekali sehari pukul **21.10 WIB** (episode tayang pukul 20.00 WIB).
 5. **Program** dari kata di judul: TalkJil, KasiMonolog, Coach Kasisolusi. Selain itu Kasisolusi
    Podcast.
 6. **Narasumber** diambil dari baris 🗣️ di awal deskripsi video, misalnya
-   `🗣️: Reinat Fuad & Coach Rene`. Nama dipisah pada `&` dan koma. Yang dibuang: sapaan (Bapak,
-   Bpk, Ibu), gelar Dr., Drs., dan Ir. di depan nama, gelar di belakang nama (S.H., M.H., Sp.KJ,
-   PhD), keterangan dalam kurung, dan keterangan peran setelah tanda pisah (`- Kuasa hukum`).
+   `🗣️: Reinat Fuad & Coach Rene`. Pemisah nama: `&`, koma, dan kata `dan` (huruf kecil). Yang
+   dibuang: sapaan (Bapak, Bpk, Ibu), gelar Dr., Drs., dan Ir. di depan nama, gelar di belakang
+   nama (S.H., M.H., Sp.KJ, PhD), keterangan dalam kurung, dan keterangan peran setelah tanda
+   pisah (`- Kuasa hukum`) atau kata `sebagai` (`sebagai Direktur Utama`). Jabatan yang ditulis
+   tanpa pemisah ("Kurniawanto Business Development Manager") belum terbaca; koreksi tangan.
    dr., drg., dan Prof. tetap ditulis. "Founder X" setelah koma ditulis `Nama (X)`. Pemandu
    acara (Deryansha) dibuang. Kalau baris 🗣️ tidak ada, nama diambil dari jawaban AI, hanya kalau
    tertulis di judul atau deskripsi, lalu dirapikan dengan aturan yang sama.

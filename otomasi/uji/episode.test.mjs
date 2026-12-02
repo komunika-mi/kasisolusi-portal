@@ -88,13 +88,19 @@ test('nama dari baris 🗣️: gaya data tangan', () => {
     ['dr. Isa Multazam Noor, Sp.KJ, Subsp.AR(K), M.Sc.', ['dr. Isa Multazam Noor']],
     ['Iwan Benny Purwowidodo, STP', ['Iwan Benny Purwowidodo']],
     ['Bapak Novriansyah & Bapak Fitrah Bukhari', ['Novriansyah', 'Fitrah Bukhari']],
-    ['Rendra (Dosen Affiliate) & Agus Yulianto', ['Rendra', 'Agus Yulianto']],
+    ['Rendra (Dosen Affiliate) dan Agus Yulianto', ['Rendra', 'Agus Yulianto']],
+    // Kurniawanto tidak terbaca: jabatannya menyambung tanpa pemisah, jadi terlalu panjang untuk nama.
+    ['Putra Candra Buana sebagai Direktur Utama & Kurniawanto Business Development Manager dari Titik Terang Kreatif', ['Putra Candra Buana']],
   ];
   for (const [baris, harapan] of kasus) assert.deepEqual(namaDariBaris(baris), harapan, baris);
   // Pemandu acara dibuang, nama kembar dihapus, peran setelah koma bukan nama.
   assert.deepEqual(namaDariBaris('Deryansha & Budi Santoso'), ['Budi Santoso']);
   assert.deepEqual(namaDariBaris('Budi Santoso & budi santoso'), ['Budi Santoso']);
   assert.deepEqual(namaDariBaris('Sari Dewi, Psikolog Klinis'), ['Sari Dewi']);
+  // "dan" hanya pemisah kalau huruf kecil dan di luar keterangan peran.
+  assert.deepEqual(namaDariBaris('Dan Satriana dan Budi Santoso'), ['Dan Satriana', 'Budi Santoso']);
+  assert.deepEqual(namaDariBaris('Iwan, Founder Konsep Karnus dan dr. Edy Subagiyo'), ['Iwan (Konsep Karnus)', 'dr. Edy Subagiyo']);
+  assert.deepEqual(namaDariBaris('Rina Sebagai Pemandu'), ['Rina']);
   assert.deepEqual(namaDariBaris(''), []);
 });
 
