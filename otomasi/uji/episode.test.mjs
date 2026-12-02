@@ -170,7 +170,8 @@ test('berkas JSON: satu episode per baris, urutan field tetap, bolak-balik sama'
 });
 
 test('data/episodes.json sah: kanal, program, slug unik, ditulis dengan format pembuatnya', () => {
-  const teks = readFileSync(new URL('../../data/episodes.json', import.meta.url), 'utf8');
+  // Salinan kerja Windows (core.autocrlf) bisa ber-CRLF; isi di repo selalu LF.
+  const teks = readFileSync(new URL('../../data/episodes.json', import.meta.url), 'utf8').replace(/\r\n/g, '\n');
   const berkas = JSON.parse(teks);
   assert.equal(teks, teksJsonEpisode(berkas));
   assert.ok(episodes.length >= 121);
