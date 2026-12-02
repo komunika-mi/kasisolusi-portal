@@ -1,0 +1,105 @@
+# Episode podcast otomatis dari YouTube Data API v3. Penjelasan lengkap: README, bagian
+# "Episode otomatis".
+#
+# Kill switch: jadwal hanya jalan bila variabel repo OTOMASI_EPISODE = aktif. Uji kering manual
+# (workflow_dispatch dengan "kering" dicentang) tetap boleh jalan walau saklar mati, karena tidak
+# menulis apa pun; laporannya ada di ringkasan run dan di artifact.
+#
+# Yang di-commit HANYA data/episodes.json. Jangan diganti `git add -A`.
+name: Episode YouTube
+
+on:
+  schedule:
+    # Sekali sehari pukul 21.10 WIB (14.10 UTC), keputusan pemilik 2 Des 2026. Situs menyebut
+    # episode tayang pukul 20.00 WIB. GitHub kadang melewatkan jadwal; episode yang terlewat
+    # masuk di putaran berikutnya.
+    - cron: '10 14 * * *'
+  workflow_dispatch:
+    inputs:
+      kering:
+        description: 'Uji kering: tidak menulis apa pun, laporan di ringkasan run dan artifact'
+        type: boolean
+        default: true
+      bandingkan:
+        description: 'Khusus uji kering: cocokkan dengan 52 episode 16 Sep-1 Des yang dimasukkan tangan (AI dipanggil 52 kali)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: episode-youtube
+  cancel-in-progress: false
+
+jobs:
+  episode:
+    if: ${{ vars.OTOMASI_EPISODE == 'aktif' || (github.event_name == 'workflow_dispatch' && inputs.kering) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      KERING: ${{ (github.event_name == 'workflow_dispatch' && inputs.kering) && '1' || '' }}
+      BANDINGKAN: ${{ (github.event_name == 'workflow_dispatch' && inputs.kering && inputs.bandingkan) && '1' || '' }}
+      OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+      HASIL: ${{ github.workspace }}/.scratch/hasil-episode
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Tanpa npm: skrip episode hanya memakai modul bawaan Node dan berkas di repo.
+      - name: Perbarui episode
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node otomasi/episode.mjs --keluaran "$HASIL"
+
+      # Gerbang: data baru harus membuat situs tetap terbangun dan lolos audit.
+      # Kalau gagal, tidak ada yang di-commit (Vercel tetap menayangkan versi terakhir).
+      - name: Periksa build dan audit situs
+        if: env.KERING == ''
+        run: |
+          if [ -n "$(git status --porcelain -- data/episodes.json)" ]; then
+            node build.mjs
+            node audit.mjs
+          else
+            echo "Tidak ada perubahan episode."
+          fi
+
+      - name: Commit dan push
+        if: env.KERING == ''
+        run: |
+          # HANYA berkas ini. Jangan diganti git add -A.
+          git add -- data/episodes.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada yang di-commit."
+            exit 0
+          fi
+          baru=$(jq '.baru | length' "$HASIL/laporan.json")
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Episode otomatis: ${baru} episode baru, tayangan per $(TZ=Asia/Jakarta date '+%Y-%m-%d %H.%M') WIB"
+          cabang="${GITHUB_REF_NAME}"
+          for i in 1 2 3 4 5; do
+            if git push origin "HEAD:${cabang}"; then exit 0; fi
+            echo "Push gagal (percobaan $i), tarik perubahan terbaru lalu ulang."
+            if ! git pull --rebase origin "${cabang}"; then
+              git rebase --abort || true
+              echo "Rebase bentrok; berhenti supaya tidak ada yang tertimpa."
+              break
+            fi
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Unggah laporan
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ github.run_id }}
+          path: ${{ env.HASIL }}
+          retention-days: 14
+          if-no-files-found: warn

@@ -32,12 +32,15 @@ Tidak ada `npm install`. Build hanya memakai Node bawaan. Dependensi npm hanya a
 | `data/site.mjs` | fakta perusahaan, copy hero, menu, sosial media, program, pilar topik |
 | `data/ekosistem.mjs` | founder, Shorts, identitas KBI, produk Lynk.id beranda, menu Bantuan |
 | `data/kbi.mjs` | halaman KBI: 10 school, 3 program, produk edukasi, detail kelas, standar UTM |
-| `data/episodes.mjs` | 36 episode dari kanal YouTube @kasisolusi |
+| `data/episodes.json` | semua episode kanal YouTube @kasisolusi (121 per 2 Des 2026), diperbarui otomasi episode |
+| `data/episodes.mjs` | pemuat `data/episodes.json`, ekspornya tetap `episodes` dan `channel` |
+| `src/slug.mjs` | pembuat alamat halaman episode, dipakai build dan otomasi episode |
 | `data/news.mjs` | berita tulisan tangan (opsional), digabung dengan berita otomatis; kosong sejak 15 Nov 2026 |
 | `data/berita/*.json` | berita dan tips otomatis, satu berkas per artikel (`<tanggal>-<slug>.json`), plus `_status.json` |
 | `src/berita-otomatis.mjs` | pembaca dan pemeriksa bentuk berita otomatis (dipakai build dan pipeline) |
-| `otomasi/` | pipeline berita otomatis: `jalan.mjs`, `lib/`, uji di `uji/`, `pasang-secrets.ps1` |
+| `otomasi/` | pipeline berita otomatis (`jalan.mjs`) dan episode otomatis (`episode.mjs`), `lib/`, uji di `uji/`, `pasang-secrets.ps1` |
 | `.github/workflows/berita-otomatis.yml` | jadwal GitHub Actions pipeline berita otomatis |
+| `.github/workflows/episode-youtube.yml` | jadwal GitHub Actions episode otomatis |
 | `data/articles.mjs` | 24 artikel rangkuman editorial (urut tanggal terbaru) |
 | `src/seo.mjs` | head, Open Graph, Twitter Card, JSON-LD |
 | `src/ui.mjs` | header, footer, kartu, ikon |
@@ -56,7 +59,9 @@ Tidak ada `npm install`. Build hanya memakai Node bawaan. Dependensi npm hanya a
 ## Sumber data
 
 - **Episode**: judul, tanggal, durasi, dan tayangan dari kanal YouTube `@kasisolusi`
-  (channel `UC5rEjJFYx03lhODA9uH9zew`). Kartu memakai thumbnail resmi YouTube.
+  (channel `UC5rEjJFYx03lhODA9uH9zew`). Kartu memakai thumbnail resmi YouTube. 121 episode sampai
+  1 Des 2026 dimasukkan tangan. Sejak 2 Des 2026 episode baru dan jumlah tayangan diambil lewat
+  YouTube Data API (lihat "Episode otomatis").
 - **Berita** (sejak 25 Okt 2026): unggahan Instagram @kasisolusi yang bertema UMKM atau
   evergreen (dibaca lewat jev lalu dipanjangkan), ditambah berita UMKM dari media nasional dan
   laman resmi lembaga (detikcom, Kompas.com, Kontan, Koran Jakarta/Antara, investortrust.id,
@@ -124,7 +129,7 @@ laporan peristiwa. Tidak ada kutipan narasumber yang dikarang.
 ```
 /                          beranda
 /podcast                   indeks episode, saring per kanal
-/podcast/<slug>            36 halaman episode
+/podcast/<slug>            satu halaman per episode
 /berita                    News & Insights, saring per kanal
 /berita/kanal/<kanal>      6 halaman kanal
 /berita/<slug>             24 rangkuman podcast + berita (data/news.mjs dan data/berita/*.json)
@@ -412,6 +417,127 @@ Status: kelima langkah selesai 15 Nov 2026 (repo `komunika-mi/kasisolusi-portal`
 di runner; saklar `aktif` pukul 23.49 WIB; putaran pertama menerbitkan 3 berita + 1 tips; proyek
 Vercel `kasisolusi-portal` tersambung ke repo). Sejak itu situs dibangun Vercel dari Git, termasuk
 dari commit `github-actions[bot]`.
+
+## Episode otomatis
+
+Keputusan pemilik 2 Des 2026: episode baru kanal YouTube @kasisolusi masuk ke /podcast tanpa kerja
+tangan, dan jumlah tayangan semua episode diperbarui sekali sehari. Datanya diambil lewat
+**YouTube Data API v3** dengan kunci API resmi, bukan dengan membaca halaman YouTube. Skripnya
+`otomasi/episode.mjs` (aturan di `otomasi/lib/episode.mjs`), jadwalnya
+`.github/workflows/episode-youtube.yml`. Skrip ini hanya memakai modul bawaan Node, jadi
+workflow-nya tidak menjalankan `npm ci`.
+
+### Alur satu putaran
+
+Sekali sehari pukul **21.10 WIB** (episode tayang pukul 20.00 WIB).
+
+1. Membaca tab **Videos** kanal lewat playlist `UULF` (id kanal tanpa awalan `UC`). Tab ini hanya
+   berisi video biasa; Shorts dan siaran langsung tidak ikut.
+2. Calon episode: video yang belum ada di data, tanggal tayangnya tidak lebih dari 7 hari sebelum
+   episode terbaru (`MUNDUR_HARI`), dan tidak tercantum di `DIKECUALIKAN`. Jendela 7 hari itu
+   membuat episode yang ditunda tetap dicoba lagi walau episode yang lebih baru sudah masuk. Video
+   yang lebih lama tidak diambil karena daftar episode sebelum 16 Sep 2026 hasil kurasi, bukan
+   seluruh kanal.
+3. Syarat masuk: sudah tayang (bukan jadwal tayang atau siaran yang sedang berjalan), durasi
+   **minimal 20 menit**, dan judulnya tidak kosong setelah emoji dibuang.
+4. **Judul** = judul asli YouTube, hanya emoji yang dibuang. Emoji tanda baca diganti tanda baca
+   biasa: ⁉️ jadi ?, ‼️ jadi !, ❗ jadi !, ❓ jadi ?. Ejaan, huruf besar, dan kata tidak baku
+   dibiarkan. ©, ®, dan ™ tetap.
+5. **Program** dari kata di judul: TalkJil, KasiMonolog, Coach Kasisolusi. Selain itu Kasisolusi
+   Podcast.
+6. **Kanal dan narasumber** diisi AI (model OpenRouter yang sama dengan berita otomatis) dari judul
+   dan deskripsi video. Kanal wajib salah satu dari enam kanal situs. Nama narasumber hanya dipakai
+   kalau tertulis di judul atau deskripsi, dan pemandu acara (Deryansha) dibuang. Kalau AI gagal
+   dua kali, episode itu **ditunda** ke putaran berikutnya dengan peringatan di log, tidak
+   dimasukkan setengah jadi.
+7. **Tayangan** semua episode diperbarui. Judul episode otomatis ikut berubah kalau judulnya di
+   YouTube diganti, tetapi alamat halamannya tetap karena `slug` disimpan. Judul, tanggal, dan
+   durasi episode yang dimasukkan tangan tidak diubah.
+8. Video yang hilang dari API (dihapus atau dijadikan privat) hanya dicatat sebagai peringatan.
+   Tidak ada episode yang dihapus otomatis.
+9. `data/episodes.json` hanya ditulis kalau ada yang berubah. Sebelum commit, situs dibangun dan
+   diaudit; kalau gagal, tidak ada yang di-commit. Yang di-commit hanya berkas itu, atas nama
+   `github-actions[bot]`, lalu Vercel membangun situs dari commit tersebut.
+
+Laporan tiap putaran (episode baru, nama dari AI yang dibuang, episode yang ditunda atau tidak
+masuk, video yang hilang, biaya AI) ada di ringkasan run dan di artifact `episode-<run_id>` yang
+disimpan 14 hari.
+
+Kuota YouTube: satu putaran biasa memakai sekitar 4 unit dari jatah gratis 10.000 unit per hari
+(1 unit per panggilan, paling banyak 50 video per panggilan). AI dipanggil sekali per episode
+baru; biayanya tercatat di laporan.
+
+### Data
+
+Baris episode otomatis punya `slug` dan `otomatis: true`. Episode yang dimasukkan tangan tidak
+punya `slug`; alamatnya dihitung dari judul saat build (`src/slug.mjs`), jadi judul episode lama
+jangan diubah. `diperbarui` di kepala berkas = waktu putaran terakhir yang menulis.
+
+- Mengoreksi kanal, narasumber, atau program: sunting barisnya di `data/episodes.json` lewat
+  commit. Otomasi tidak menimpa ketiganya.
+- Mengunci judul episode otomatis yang sudah dirapikan tangan: hapus `"otomatis": true` dari
+  barisnya. `slug` tetap, dan sejak itu hanya tayangannya yang diperbarui.
+- Video panjang yang bukan episode (misalnya profil merek): tambahkan id-nya ke `DIKECUALIKAN` di
+  `otomasi/lib/episode.mjs` beserta alasannya.
+- Menarik episode yang sudah masuk: hapus barisnya dari `data/episodes.json` **dan** tambahkan
+  id-nya ke `DIKECUALIKAN`, dalam satu commit. Tanpa langkah kedua, episode itu bisa masuk lagi.
+
+### Saklar, secrets, variabel episode
+
+| Nama | Jenis | Isi |
+|---|---|---|
+| `OTOMASI_EPISODE` | variabel | `aktif` = jadwal harian berjalan dan commit; nilai lain atau kosong = jadwal tidak jalan (uji kering manual tetap bisa) |
+| `YOUTUBE_API_KEY` | secret | wajib; kunci API Google Cloud untuk YouTube Data API v3 |
+| `OPENROUTER_API_KEY` | secret | sama dengan berita otomatis; tanpa kunci ini episode baru ditunda, tayangan tetap diperbarui |
+| `OPENROUTER_MODEL` | variabel | opsional, sama dengan berita otomatis |
+
+Membuat kunci YouTube: di Google Cloud Console, buka APIs & Services > Library dan aktifkan
+**YouTube Data API v3**, lalu Credentials > Create credentials > API key. Batasi kunci itu ke
+YouTube Data API v3 saja (API restrictions). Pembatasan alamat IP tidak bisa dipakai karena alamat
+runner GitHub berganti-ganti. Simpan di GitHub lewat Settings > Secrets and variables > Actions >
+New repository secret dengan nama `YOUTUBE_API_KEY`, atau lewat terminal (kunci ditempel di isian
+tersembunyi):
+
+```powershell
+gh secret set YOUTUBE_API_KEY --repo komunika-mi/kasisolusi-portal
+```
+
+Menyalakan dan mematikan jadwal:
+
+```powershell
+gh variable set OTOMASI_EPISODE --repo komunika-mi/kasisolusi-portal --body aktif
+gh variable set OTOMASI_EPISODE --repo komunika-mi/kasisolusi-portal --body mati
+```
+
+### Uji kering episode
+
+Actions > Episode YouTube > Run workflow. Kotak "kering" sudah tercentang: tidak ada yang ditulis,
+hasilnya di ringkasan run dan artifact. Centang juga "bandingkan" untuk mencocokkan hasil otomasi
+dengan 52 episode 16 Sep-1 Des 2026 yang dimasukkan tangan: daftar video, tanggal, durasi, kanal,
+dan narasumber. Mode ini memanggil AI sekali per episode, jadi 52 kali.
+
+Di laptop, kunci diisi sebagai variabel lingkungan sesi terminal (jangan ditulis ke berkas di repo):
+
+```bash
+node otomasi/episode.mjs --kering
+node otomasi/episode.mjs --kering --bandingkan --keluaran .scratch/episode
+cd otomasi && npm test     # semua uji, termasuk uji/episode.test.mjs (butuh npm ci sekali untuk uji berita)
+```
+
+### Kebijakan YouTube API
+
+- Kebijakan YouTube API Services: data yang diambil lewat API (judul, tayangan, durasi) harus
+  disegarkan atau dihapus paling lambat 30 hari, dan video yang sudah dihapus pemiliknya harus ikut
+  diperbarui atau dihapus dalam 30 hari. Jadwal harian memenuhi syarat pertama. Kalau jadwal
+  dimatikan lebih dari 30 hari, data tayangan melewati batas itu.
+- Video yang hilang muncul sebagai peringatan di run. Episodenya perlu ditarik tangan (lihat Data)
+  paling lambat 30 hari.
+- Kebijakan yang sama mewajibkan situs punya kebijakan privasi yang menyebut pemakaian YouTube API
+  Services dan menautkan Kebijakan Privasi Google. Per 2 Des 2026 situs belum punya halaman
+  privasi; ini menunggu keputusan pemilik.
+
+Status 2 Des 2026: kode terpasang, jadwal belum menyala (`OTOMASI_EPISODE` belum diisi), menunggu
+kunci YouTube dan uji kering dengan "bandingkan".
 
 ## Catatan
 

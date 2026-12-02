@@ -22,6 +22,7 @@ import {
 } from './src/ui.mjs';
 import { kbiMain, schoolsBlock, programBlock, detailMain } from './src/kbi.mjs';
 import { bacaBeritaOtomatis, waktuTerbit } from './src/berita-otomatis.mjs';
+import { slugEpisode } from './src/slug.mjs';
 // Hanya dibaca halaman /cara-kami-menulis supaya kalimat soal sumber media ikut pengaturan pipeline.
 import { SUMBER_MEDIA } from './otomasi/lib/konfigurasi.mjs';
 
@@ -30,13 +31,8 @@ const DIST = join(ROOT, 'dist');
 const NOW = new Date();
 
 /* ---------------------------------------------------------------- utils */
-const slugify = (s) =>
-  s.toLowerCase()
-    .replace(/["'’“”]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, 72)
-    .replace(/-+$/g, '');
+// Sama persis dengan fungsi lama di berkas ini; dipindah supaya otomasi episode memakai yang sama.
+const slugify = slugEpisode;
 
 const written = [];
 async function page(path, html) {
@@ -59,8 +55,10 @@ ${body}
 </html>`;
 
 /* ---------------------------------------------------------------- data */
+// Episode yang ditambah otomasi menyimpan slug sendiri (judulnya bisa ikut berubah di YouTube,
+// alamatnya tidak). Episode lama tanpa field slug tetap diturunkan dari judul.
 const EPISODES = episodes
-  .map((e) => ({ ...e, slug: slugify(e.title) }))
+  .map((e) => ({ ...e, slug: e.slug || slugify(e.title) }))
   .sort((a, b) => (a.date < b.date ? 1 : -1));
 const epById = Object.fromEntries(EPISODES.map((e) => [e.id, e]));
 
