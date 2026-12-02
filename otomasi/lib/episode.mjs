@@ -4,7 +4,9 @@
 //
 // Keputusan pemilik (2 Des 2026):
 // - judul = judul asli YouTube, HANYA emoji dibuang;
-// - kanal dan narasumber diisi AI; nama hanya dipakai kalau tertulis di judul atau deskripsi;
+// - kanal diisi AI; narasumber dari baris "🗣️" di deskripsi (diubah setelah uji banding pertama:
+//   AI melewatkan nama dan menyalin gelar). AI hanya cadangan kalau baris itu tidak ada, dan
+//   namanya wajib tertulis di judul atau deskripsi;
 // - dicek sekali sehari pukul 21.10 WIB;
 // - video di bawah 20 menit tidak dimasukkan (episode terpendek dari 121 episode: 32 menit,
 //   profil merek Mykonos 12 menit).
@@ -106,6 +108,80 @@ export function gabungNama(nama) {
   const n = nama.filter(Boolean);
   if (n.length <= 1) return n[0] || '';
   return `${n.slice(0, -1).join(', ')} & ${n[n.length - 1]}`;
+}
+
+// ------------------------------------------------------------------ nama dari baris 🗣️
+
+// Deskripsi video Kasisolusi dibuka dengan baris "🗣️: nama tamu" (8 dari 8 video yang dicek
+// 2 Des 2026; kadang tanpa titik dua). Baris itu sumber utama nama narasumber. Gaya penulisan
+// mengikuti 52 episode yang dimasukkan tangan: tanpa sapaan (Bpk, Bapak, Ibu), tanpa gelar
+// doktor "Dr." dan gelar di belakang nama; dr., drg., Prof., dan Coach tetap.
+const BICARA = /^\s*\u{1F5E3}️?\s*:?\s*(.*)$/u;
+// Gelar di belakang nama: S.H., M.Sc., Sp.KJ, Subsp.AR, PhD, MMRS, AIFO-K, MR.
+const GELAR = /^(?:(?:\p{Lu}\.){2,}|\p{Lu}\p{Ll}?\.\p{Lu}\p{L}{0,3}\.?|(?:Sub)?[Ss]p\.\S+|Ph\.?D\.?|\p{Lu}{2,6}(?:-\p{Lu}{1,3})?\.?|(?:Lc|Ak|Jr)\.)$/u;
+// "Dr." huruf besar = gelar doktor (dibuang); "dr." = dokter (tetap).
+const SAPAAN = /^(?:(?:Bpk|BPK|Bapak|Pak|Ibu|Bu|Sdr|Sdri)\.?\s+|(?:Dr|Drs|Dra|Ir|apt)\.\s*)/u;
+const PENDIRI = /^(?:Co-?founder|Founder|Pendiri|CEO|Owner)\s+(?:(?:of|dari)\s+)?(.+)$/iu;
+const PERAN = /^(?:Ketua|Kepala|Direktur|Dosen|Pakar|Ahli|Kuasa|Psikolog|Psikiater|Praktisi|Konsultan|Pengacara|Advokat|Notaris|Menteri|Wakil|Manajer|Manager|Komisaris|Anggota|Staf|Penulis|Kreator|Influencer|Spesialis|Peneliti|Pengamat|Analis)\b/iu;
+const PEMISAH_PERAN = /\s+[-–—|]\s+/u;
+const tanpaKurung = (s) => String(s ?? '').replace(/\s*\([^)]*\)/g, '');
+const semuaGelar = (s) => s.split(' ').every((t) => GELAR.test(t));
+
+/** Isi baris "🗣️: ..." pertama di deskripsi, tanpa emoji dan titik dua; '' kalau tidak ada. */
+export function barisBicara(deskripsi) {
+  for (const b of String(deskripsi ?? '').split(/\r?\n/)) {
+    const m = BICARA.exec(b);
+    if (m && m[1].trim()) return rapat(m[1]);
+  }
+  return '';
+}
+
+/** Satu nama bergaya data tangan: sapaan, gelar doktor, keterangan dalam kurung, dan gelar di belakang nama dibuang. */
+export function rapikanNama(nama) {
+  let s = rapat(tanpaKurung(rapat(nama))).replace(/^Prof\.\s*(?:(?:Dr|Drs|Ir|apt)\.\s*)+/u, 'Prof. ');
+  for (let sebelum = ''; sebelum !== s;) { sebelum = s; s = s.replace(SAPAAN, ''); }
+  const t = s.split(' ').filter(Boolean);
+  while (t.length > 1 && GELAR.test(t[t.length - 1].replace(/[,;:]+$/, ''))) t.pop();
+  return t.join(' ').replace(/[\s,;:]+$/, '').replace(/(\p{L}{3,})\.$/u, '$1');
+}
+
+function namaSah(n) {
+  const inti = n.replace(/^(?:(?:dr|drg|Prof)\.\s*|Coach\s+)+/u, '');
+  return n.length <= 60 && /^(?:\p{Lu}|drg?\.)/u.test(n) && /\p{L}{2,}/u.test(inti) && !/https?:|www\.|@/iu.test(n);
+}
+
+/**
+ * Nama narasumber dari isi baris 🗣️. Nama dipisah "&" dan koma. Keterangan setelah " - " atau
+ * " | ", keterangan dalam kurung, dan kalimat sesudah nama ("PhD. Beliau merupakan:") dibuang.
+ * Bagian berupa gelar (S.H., Sp.KJ) atau jabatan (Kuasa hukum) dibuang; "Founder X" menjadi
+ * "(X)" di belakang nama sebelumnya. Pemandu acara (Deryansha) tidak dihitung.
+ */
+export function namaDariBaris(baris) {
+  const hasil = [];
+  for (const bagian of rapat(baris).split(/\s*&\s*/)) {
+    const isi = tanpaKurung(bagian).split(PEMISAH_PERAN)[0]
+      .replace(/\.\s+(?=\p{Lu}\p{Ll}+\s+\p{Ll})[\s\S]*$/u, '.');
+    let terakhir = -1;
+    isi.split(',').map(rapat).filter(Boolean).forEach((s, i) => {
+      if (i > 0) {
+        if (semuaGelar(s)) return;
+        const p = PENDIRI.exec(s);
+        if (p) {
+          if (terakhir >= 0 && !hasil[terakhir].includes('(')) hasil[terakhir] += ` (${rapat(p[1]).replace(/[\s.,;:]+$/, '')})`;
+          return;
+        }
+        if (PERAN.test(s)) return;
+      }
+      const n = rapikanNama(s);
+      if (namaSah(n) && !BUKAN_NARASUMBER.some((re) => re.test(n))) {
+        hasil.push(n);
+        terakhir = hasil.length - 1;
+      } else {
+        terakhir = -1;
+      }
+    });
+  }
+  return hasil.filter((n, i) => hasil.findIndex((x) => x.toLowerCase() === n.toLowerCase()) === i);
 }
 
 // ------------------------------------------------------------------ menyaring calon

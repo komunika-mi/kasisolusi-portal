@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import {
   bersihkanJudul, detikIso, tanggalWib, programDariJudul, saringNarasumber, gabungNama,
   calonBaru, nilaiVideo, barisBaru, perbaruiLama, sisipkan, slugTerpakai, teksJsonEpisode,
-  DIKECUALIKAN, DURASI_MIN_DETIK, MUNDUR_HARI, geserTanggal,
+  DIKECUALIKAN, DURASI_MIN_DETIK, MUNDUR_HARI, geserTanggal, barisBicara, namaDariBaris, rapikanNama,
 } from '../lib/episode.mjs';
 import { daftarTabVideos, detailVideo, playlistTabVideos } from '../lib/youtube-api.mjs';
 import { periksaJawaban, buatPengisiAi } from '../lib/episode-ai.mjs';
@@ -62,6 +62,52 @@ test('narasumber: hanya nama yang tertulis di sumber, ejaan sumber', () => {
   assert.equal(saringNarasumber(['x'.repeat(81)], 'x'.repeat(100)).ditolak[0].alasan, 'terlalu panjang');
   // Spasi ganda di sumber tidak menggagalkan pencocokan.
   assert.deepEqual(saringNarasumber(['Salim Dower'], 'bersama  Salim   Dower').lolos, ['Salim Dower']);
+});
+
+test('baris 🗣️: baris pertama yang berisi, dengan atau tanpa titik dua', () => {
+  assert.equal(barisBicara('🗣️: Alvain Iman\n\nIsi lain'), 'Alvain Iman');
+  assert.equal(barisBicara('Pembuka\r\n🗣️ Iwan, Founder Konsep Karnus\r\nIsi'), 'Iwan, Founder Konsep Karnus');
+  assert.equal(barisBicara('🗣:  Reinat Fuad  &  Coach Rene'), 'Reinat Fuad & Coach Rene'); // tanpa FE0F
+  assert.equal(barisBicara('🗣️:\n🗣️: Budi Santoso'), 'Budi Santoso');
+  assert.equal(barisBicara('Bersama 🗣️: bukan di awal baris'), '');
+  assert.equal(barisBicara('tanpa baris'), '');
+  assert.equal(barisBicara(undefined), '');
+});
+
+test('nama dari baris 🗣️: gaya data tangan', () => {
+  // Baris asli dari deskripsi YouTube Kasisolusi, Sep-Des 2026.
+  const kasus = [
+    ['Reinat Fuad & Coach Rene', ['Reinat Fuad', 'Coach Rene']],
+    ['Mamat Alkatiri, Anggi Arfiansyah, drg. Rahmat Hidayat, MMRS, Sp.Pros.', ['Mamat Alkatiri', 'Anggi Arfiansyah', 'drg. Rahmat Hidayat']],
+    ['Athalla Naufal, dr. Razak Husin, Sp.An, Subsp.M.N.(K) & dr. Jaka Fatria Yudhistira, Sp.OT, Subsp.P.L.(K) AIFO-K', ['Athalla Naufal', 'dr. Razak Husin', 'dr. Jaka Fatria Yudhistira']],
+    ['Iwan, Founder Konsep Karnus & Prof.apt. Muchtaridi, PhD. Beliau merupakan:', ['Iwan (Konsep Karnus)', 'Prof. Muchtaridi']],
+    ['Iwan, Founder Konsep Karnus & dr. Edy Subagiyo MR', ['Iwan (Konsep Karnus)', 'dr. Edy Subagiyo']],
+    ['Bpk Damianus Renjaan - Kuasa hukum & Dr. Asep Iwan Iriawan, S.H., M.H. - Ahli hukum pidana dan hukum islam.', ['Damianus Renjaan', 'Asep Iwan Iriawan']],
+    ['dr. Jefry Albari Tribowo, Sp.And, FECSM', ['dr. Jefry Albari Tribowo']],
+    ['Dr. Faizal Hafied S.H., M.H.', ['Faizal Hafied']],
+    ['dr. Isa Multazam Noor, Sp.KJ, Subsp.AR(K), M.Sc.', ['dr. Isa Multazam Noor']],
+    ['Iwan Benny Purwowidodo, STP', ['Iwan Benny Purwowidodo']],
+    ['Bapak Novriansyah & Bapak Fitrah Bukhari', ['Novriansyah', 'Fitrah Bukhari']],
+    ['Rendra (Dosen Affiliate) & Agus Yulianto', ['Rendra', 'Agus Yulianto']],
+  ];
+  for (const [baris, harapan] of kasus) assert.deepEqual(namaDariBaris(baris), harapan, baris);
+  // Pemandu acara dibuang, nama kembar dihapus, peran setelah koma bukan nama.
+  assert.deepEqual(namaDariBaris('Deryansha & Budi Santoso'), ['Budi Santoso']);
+  assert.deepEqual(namaDariBaris('Budi Santoso & budi santoso'), ['Budi Santoso']);
+  assert.deepEqual(namaDariBaris('Sari Dewi, Psikolog Klinis'), ['Sari Dewi']);
+  assert.deepEqual(namaDariBaris(''), []);
+});
+
+test('rapikan nama: sapaan, gelar doktor, gelar di belakang, kurung', () => {
+  assert.equal(rapikanNama('Prof.apt. Muchtaridi, PhD.'), 'Prof. Muchtaridi');
+  assert.equal(rapikanNama('Prof. Dr. Ir. Budi Santoso, M.Sc.'), 'Prof. Budi Santoso');
+  assert.equal(rapikanNama('Bapak Dr. Novriansyah (Ketua)'), 'Novriansyah');
+  assert.equal(rapikanNama('Alvain Iman.'), 'Alvain Iman');
+  // Inisial, gelar dokter, dan sapaan yang bukan gelar tidak disentuh.
+  assert.equal(rapikanNama('A. Fuadi'), 'A. Fuadi');
+  assert.equal(rapikanNama('dr. Tirta'), 'dr. Tirta');
+  assert.equal(rapikanNama('Coach Rene'), 'Coach Rene');
+  assert.equal(rapikanNama('Dr.'), '');
 });
 
 test('gabung nama mengikuti pola field guest', () => {
@@ -239,10 +285,24 @@ test('API: videos.list per 50 id, galat tanpa kunci di pesan', async () => {
 test('jawaban AI: kanal wajib sah, nama wajib tertulis', () => {
   const sumber = { judul: 'Tidur 2 Jam demi Cuan?', deskripsi: 'Bersama dr. Jefry Albari Tribowo.' };
   assert.deepEqual(periksaJawaban({ kanal: 'GayaHidup', narasumber: ['dr. Jefry Albari Tribowo', 'dr. Tirta'] }, sumber), {
-    kanal: 'gayahidup', narasumber: ['dr. Jefry Albari Tribowo'], ditolak: [{ nama: 'dr. Tirta', alasan: 'tidak tertulis di judul atau deskripsi' }],
+    kanal: 'gayahidup', narasumber: ['dr. Jefry Albari Tribowo'], ditolak: [{ nama: 'dr. Tirta', alasan: 'tidak tertulis di judul atau deskripsi' }], sumberNama: 'ai',
   });
   assert.match(periksaJawaban({ kanal: 'kesehatan', narasumber: [] }, sumber).galat, /kanal tidak dikenal/);
   assert.match(periksaJawaban(null, sumber).galat, /kanal tidak dikenal/);
+});
+
+test('jawaban AI: nama dari baris 🗣️ menang; nama AI cadangan ikut dirapikan', () => {
+  const dgnBaris = { judul: 'Utang Negara', deskripsi: '🗣️: Bapak Novriansyah & Bapak Fitrah Bukhari\n\nTonton sampai habis.' };
+  assert.deepEqual(periksaJawaban({ kanal: 'ekonomi', narasumber: ['Bapak Novriansyah', 'Budi Karya'] }, dgnBaris), {
+    kanal: 'ekonomi', narasumber: ['Novriansyah', 'Fitrah Bukhari'], ditolak: [], sumberNama: 'baris',
+  });
+  // Baris 🗣️ tanpa nama yang sah: kembali ke nama dari AI.
+  const barisKosong = { judul: 'Ngobrol bareng Salim Dower', deskripsi: '🗣️: (menyusul)' };
+  assert.deepEqual(periksaJawaban({ kanal: 'bisnis', narasumber: ['Salim Dower'] }, barisKosong).narasumber, ['Salim Dower']);
+  const tanpaBaris = { judul: 'Hukum Waris', deskripsi: 'Bersama Dr. Faizal Hafied S.H., M.H. dan Bapak Novriansyah.' };
+  assert.deepEqual(periksaJawaban({ kanal: 'keuangan', narasumber: ['Dr. Faizal Hafied S.H., M.H.', 'Bapak Novriansyah', 'Novriansyah'] }, tanpaBaris), {
+    kanal: 'keuangan', narasumber: ['Faizal Hafied', 'Novriansyah'], ditolak: [], sumberNama: 'ai',
+  });
 });
 
 test('pengisi AI: coba ulang sekali kalau jawaban tidak sah, lalu menyerah', async () => {
@@ -256,4 +316,23 @@ test('pengisi AI: coba ulang sekali kalau jawaban tidak sah, lalu menyerah', asy
   assert.ok(Math.abs(ai.biayaUsd - 0.0002) < 1e-12);
   const f2 = async () => jawab('bukan json');
   await assert.rejects(buatPengisiAi('k', { fetchFn: f2 }).isi({ judul: 'x', deskripsi: '' }), /AI gagal mengisi kanal/);
+});
+
+test('pengisi AI: batas token 8000, percobaan kedua mendahulukan model berikutnya', async () => {
+  const badan = [];
+  const f = async (_url, opsi) => {
+    badan.push(JSON.parse(opsi.body));
+    const choices = badan.length === 1
+      ? [{ finish_reason: 'length', message: { content: '' } }]
+      : [{ finish_reason: 'stop', message: { content: '{"kanal":"bisnis","narasumber":["Reinat"]}' } }];
+    return { ok: true, status: 200, json: async () => ({ model: 'm', choices, usage: { cost: 0 } }) };
+  };
+  const hasil = await buatPengisiAi('k', { fetchFn: f }).isi({ judul: 'People Pleaser', deskripsi: '🗣️: Reinat Fuad & Coach Rene' });
+  assert.equal(badan.length, 2);
+  assert.ok(badan.every((b) => b.max_tokens === 8000));
+  assert.deepEqual(badan[1].models, [...badan[0].models.slice(1), badan[0].models[0]]);
+  assert.notEqual(badan[1].models[0], badan[0].models[0]);
+  assert.equal(hasil.kanal, 'bisnis');
+  assert.deepEqual(hasil.narasumber, ['Reinat Fuad', 'Coach Rene']);
+  assert.equal(hasil.sumberNama, 'baris');
 });

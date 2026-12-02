@@ -445,19 +445,25 @@ Sekali sehari pukul **21.10 WIB** (episode tayang pukul 20.00 WIB).
    dibiarkan. ©, ®, dan ™ tetap.
 5. **Program** dari kata di judul: TalkJil, KasiMonolog, Coach Kasisolusi. Selain itu Kasisolusi
    Podcast.
-6. **Kanal dan narasumber** diisi AI (model OpenRouter yang sama dengan berita otomatis) dari judul
-   dan deskripsi video. Kanal wajib salah satu dari enam kanal situs. Nama narasumber hanya dipakai
-   kalau tertulis di judul atau deskripsi, dan pemandu acara (Deryansha) dibuang. Kalau AI gagal
-   dua kali, episode itu **ditunda** ke putaran berikutnya dengan peringatan di log, tidak
-   dimasukkan setengah jadi.
-7. **Tayangan** semua episode diperbarui. Judul episode otomatis ikut berubah kalau judulnya di
+6. **Narasumber** diambil dari baris 🗣️ di awal deskripsi video, misalnya
+   `🗣️: Reinat Fuad & Coach Rene`. Nama dipisah pada `&` dan koma. Yang dibuang: sapaan (Bapak,
+   Bpk, Ibu), gelar Dr., Drs., dan Ir. di depan nama, gelar di belakang nama (S.H., M.H., Sp.KJ,
+   PhD), keterangan dalam kurung, dan keterangan peran setelah tanda pisah (`- Kuasa hukum`).
+   dr., drg., dan Prof. tetap ditulis. "Founder X" setelah koma ditulis `Nama (X)`. Pemandu
+   acara (Deryansha) dibuang. Kalau baris 🗣️ tidak ada, nama diambil dari jawaban AI, hanya kalau
+   tertulis di judul atau deskripsi, lalu dirapikan dengan aturan yang sama.
+7. **Kanal** diisi AI (model OpenRouter yang sama dengan berita otomatis) dari judul dan deskripsi
+   video, dan wajib salah satu dari enam kanal situs. Kalau jawaban AI terpotong atau tidak sah,
+   percobaan kedua mendahulukan model berikutnya. Kalau dua kali gagal, episode itu **ditunda** ke
+   putaran berikutnya dengan peringatan di log, tidak dimasukkan setengah jadi.
+8. **Tayangan** semua episode diperbarui. Judul episode otomatis ikut berubah kalau judulnya di
    YouTube diganti, tetapi alamat halamannya tetap karena `slug` disimpan. Judul, tanggal, dan
    durasi episode yang dimasukkan tangan tidak diubah.
-8. Video yang hilang dari API (dihapus atau dijadikan privat) hanya dicatat sebagai peringatan.
+9. Video yang hilang dari API (dihapus atau dijadikan privat) hanya dicatat sebagai peringatan.
    Tidak ada episode yang dihapus otomatis.
-9. `data/episodes.json` hanya ditulis kalau ada yang berubah. Sebelum commit, situs dibangun dan
-   diaudit; kalau gagal, tidak ada yang di-commit. Yang di-commit hanya berkas itu, atas nama
-   `github-actions[bot]`, lalu Vercel membangun situs dari commit tersebut.
+10. `data/episodes.json` hanya ditulis kalau ada yang berubah. Sebelum commit, situs dibangun dan
+    diaudit; kalau gagal, tidak ada yang di-commit. Yang di-commit hanya berkas itu, atas nama
+    `github-actions[bot]`, lalu Vercel membangun situs dari commit tersebut.
 
 Laporan tiap putaran (episode baru, nama dari AI yang dibuang, episode yang ditunda atau tidak
 masuk, video yang hilang, biaya AI) ada di ringkasan run dan di artifact `episode-<run_id>` yang
@@ -514,7 +520,9 @@ gh variable set OTOMASI_EPISODE --repo komunika-mi/kasisolusi-portal --body mati
 Actions > Episode YouTube > Run workflow. Kotak "kering" sudah tercentang: tidak ada yang ditulis,
 hasilnya di ringkasan run dan artifact. Centang juga "bandingkan" untuk mencocokkan hasil otomasi
 dengan 52 episode 16 Sep-1 Des 2026 yang dimasukkan tangan: daftar video, tanggal, durasi, kanal,
-dan narasumber. Mode ini memanggil AI sekali per episode, jadi 52 kali.
+dan narasumber. Mode ini memanggil AI sekali per episode, jadi 52 kali. `laporan.json` mode ini
+juga menyimpan baris 🗣️ setiap episode (`banding.nama`), jadi aturan nama bisa diuji ulang di
+laptop tanpa memanggil AI lagi.
 
 Di laptop, kunci diisi sebagai variabel lingkungan sesi terminal (jangan ditulis ke berkas di repo):
 
@@ -531,13 +539,17 @@ cd otomasi && npm test     # semua uji, termasuk uji/episode.test.mjs (butuh npm
   diperbarui atau dihapus dalam 30 hari. Jadwal harian memenuhi syarat pertama. Kalau jadwal
   dimatikan lebih dari 30 hari, data tayangan melewati batas itu.
 - Video yang hilang muncul sebagai peringatan di run. Episodenya perlu ditarik tangan (lihat Data)
-  paling lambat 30 hari.
+  paling lambat 30 hari. Pengecualian: dua video RANS yang kini privat (`7doCoP3KGVw`,
+  `d1sfVRVwZ3o`) tetap di situs atas keputusan pemilik 2 Des 2026. Datanya dimasukkan tangan
+  sebelum otomasi berjalan, bukan diambil lewat API. Peringatan untuk keduanya akan muncul di
+  setiap putaran.
 - Kebijakan yang sama mewajibkan situs punya kebijakan privasi yang menyebut pemakaian YouTube API
   Services dan menautkan Kebijakan Privasi Google. Per 2 Des 2026 situs belum punya halaman
   privasi; ini menunggu keputusan pemilik.
 
-Status 2 Des 2026: kode terpasang, jadwal belum menyala (`OTOMASI_EPISODE` belum diisi), menunggu
-kunci YouTube dan uji kering dengan "bandingkan".
+Status 2 Des 2026: kunci YouTube tersimpan. Uji banding pertama: kanal 43 dari 52 sama, narasumber
+37 dari 52 sama atau hampir sama. Aturan nama dan definisi kanal sudah diperbaiki, dan jadwal
+dinyalakan setelah uji banding ulang lolos. Status terkini: lihat isi variabel `OTOMASI_EPISODE`.
 
 ## Catatan
 

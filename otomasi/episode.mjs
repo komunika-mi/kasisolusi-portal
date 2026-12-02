@@ -20,7 +20,7 @@ import { buatPengisiAi } from './lib/episode-ai.mjs';
 import {
   calonBaru, nilaiVideo, barisBaru, perbaruiLama, sisipkan, slugTerpakai, teksJsonEpisode,
   tanggalTerbaru, tanggalWib, detikIso, bersihkanJudul, gabungNama, DIKECUALIKAN, DURASI_MIN_DETIK,
-  MUNDUR_HARI,
+  MUNDUR_HARI, barisBicara,
 } from './lib/episode.mjs';
 import { log, sejajar, wib } from './lib/alat.mjs';
 
@@ -83,7 +83,7 @@ async function utama() {
     if (!ai) { tertunda.push({ id: c.id, judul, alasan: 'OPENROUTER_API_KEY belum diisi' }); continue; }
     try {
       const isi = await ai.isi({ judul: v.snippet.title, deskripsi: v.snippet.description || '' });
-      baru.push({ baris: barisBaru(v, isi), ditolakNama: isi.ditolak, model: isi.model });
+      baru.push({ baris: barisBaru(v, isi), ditolakNama: isi.ditolak, model: isi.model, sumberNama: isi.sumberNama });
       log(`Baru: ${judul} | kanal ${isi.kanal} | ${gabungNama(isi.narasumber) || 'tanpa narasumber'}`);
     } catch (e) {
       tertunda.push({ id: c.id, judul, alasan: `${e.message}; dicoba lagi di putaran berikutnya` });
@@ -104,7 +104,7 @@ async function utama() {
   }
 
   const laporan = { kering: KERING, daftarDibaca: daftar.length, jumlahEpisode: episodes.length, tayanganBerubah: pl.tayanganBerubah,
-    baru: baru.map((b) => ({ ...b.baris, ditolakNama: b.ditolakNama, model: b.model })), tertunda, tidakMasuk,
+    baru: baru.map((b) => ({ ...b.baris, ditolakNama: b.ditolakNama, model: b.model, sumberNama: b.sumberNama })), tertunda, tidakMasuk,
     hilang: pl.hilang, judulBerubah: pl.judulBerubah, biayaAiUsd: ai?.biayaUsd || 0, banding };
   tulisLaporan(laporan);
   for (const id of pl.hilang) console.log(`::warning::Video ${id} tidak ditemukan di YouTube API (privat atau dihapus). Kebijakan YouTube API: data video yang dihapus harus diperbarui atau dihapus dalam 30 hari.`);
@@ -137,34 +137,41 @@ async function bandingkan({ lama, daftar, detail, ai, dalamBanding }) {
   }
   let kanalSama = 0;
   const ringkasNama = { sama: 0, sebagian: 0, kosong: 0, beda: 0 };
+  const sumberNama = { baris: 0, ai: 0 };
   const rincian = [];
+  // Baris 🗣️ semua episode pembanding ikut disimpan (artifact 14 hari), supaya aturan nama bisa
+  // diuji ulang di laptop tanpa memanggil AI lagi.
+  const nama = [];
   if (ai) {
     const hasil = await sejajar(tangan, 3, async (e) => {
       const d = detail.get(e.id);
-      if (!d) return { e, galat: 'tidak ada di API' };
+      if (!d) return { e, baris: '', galat: 'tidak ada di API' };
+      const baris = barisBicara(d.snippet.description || '');
       try {
-        return { e, isi: await ai.isi({ judul: d.snippet.title, deskripsi: d.snippet.description || '' }) };
+        return { e, baris, isi: await ai.isi({ judul: d.snippet.title, deskripsi: d.snippet.description || '' }) };
       } catch (err) {
-        return { e, galat: err.message };
+        return { e, baris, galat: err.message };
       }
     });
-    for (const { e, isi, galat } of hasil) {
+    for (const { e, baris, isi, galat } of hasil) {
+      nama.push({ id: e.id, baris, sumber: isi?.sumberNama || '', otomatis: isi ? gabungNama(isi.narasumber) : '', tangan: e.guest || '' });
       if (galat) { rincian.push({ id: e.id, judul: e.title, galat }); continue; }
       if (isi.kanal === e.kanal) kanalSama++;
+      sumberNama[isi.sumberNama]++;
       const namaAi = gabungNama(isi.narasumber);
       const kecil = (s) => String(s || '').toLowerCase();
       let nilaiNama = 'beda';
-      if (!isi.narasumber.length) nilaiNama = 'kosong';
+      if (!isi.narasumber.length) nilaiNama = e.guest ? 'kosong' : 'sama';
       else if (kecil(namaAi) === kecil(e.guest)) nilaiNama = 'sama';
-      else if (isi.narasumber.every((n) => kecil(e.guest).includes(kecil(n)) || kecil(n).includes(kecil(e.guest)))) nilaiNama = 'sebagian';
+      else if (e.guest && isi.narasumber.every((n) => kecil(e.guest).includes(kecil(n)) || kecil(n).includes(kecil(e.guest)))) nilaiNama = 'sebagian';
       ringkasNama[nilaiNama]++;
       if (isi.kanal !== e.kanal || nilaiNama !== 'sama') {
-        rincian.push({ id: e.id, judul: e.title, kanalTangan: e.kanal, kanalAi: isi.kanal, namaTangan: e.guest || '', namaAi, nilaiNama, namaDibuang: isi.ditolak });
+        rincian.push({ id: e.id, judul: e.title, kanalTangan: e.kanal, kanalAi: isi.kanal, namaTangan: e.guest || '', namaAi, nilaiNama, sumberNama: isi.sumberNama, namaDibuang: isi.ditolak });
       }
     }
   }
   return { jumlahTangan: tangan.length, jumlahApi: api.length, kurang, lebih, bedaTanggal, bedaDurasi,
-    aiDijalankan: Boolean(ai), kanalSama, ringkasNama, rincian };
+    aiDijalankan: Boolean(ai), kanalSama, ringkasNama, sumberNama, rincian, nama };
 }
 
 // ------------------------------------------------------------------ laporan
@@ -217,9 +224,10 @@ function tulisLaporan(l) {
     for (const x of b.bedaDurasi) md.push(`  - ${x.id}: tangan ${x.tangan} detik, API ${x.api} detik`);
     if (b.aiDijalankan) {
       md.push(`- Kanal AI sama dengan isian tangan: ${b.kanalSama} dari ${b.jumlahTangan}`);
-      md.push(`- Narasumber AI: sama persis ${b.ringkasNama.sama}, sebagian ${b.ringkasNama.sebagian}, kosong ${b.ringkasNama.kosong}, beda ${b.ringkasNama.beda}`);
+      md.push(`- Narasumber otomatis: sama persis ${b.ringkasNama.sama}, sebagian ${b.ringkasNama.sebagian}, kosong ${b.ringkasNama.kosong}, beda ${b.ringkasNama.beda}`);
+      md.push(`- Sumber nama: baris 🗣️ ${b.sumberNama.baris}, AI ${b.sumberNama.ai}`);
       if (b.rincian.length) {
-        md.push('', '| Id | Judul | Kanal tangan | Kanal AI | Narasumber tangan | Narasumber AI | Nilai |', '|---|---|---|---|---|---|---|');
+        md.push('', '| Id | Judul | Kanal tangan | Kanal AI | Narasumber tangan | Narasumber otomatis | Nilai |', '|---|---|---|---|---|---|---|');
         for (const r of b.rincian) {
           md.push(r.galat
             ? `| ${r.id} | ${sel(r.judul)} | | | | | galat: ${sel(r.galat)} |`
