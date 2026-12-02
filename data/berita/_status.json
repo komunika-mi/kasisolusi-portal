@@ -2,11 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-17": {
-   "berita": 6,
-   "tips": 2,
-   "biayaUsd": 0.050409
-  },
   "2026-11-18": {
    "berita": 6,
    "tips": 2,
@@ -85,6 +80,12 @@
    "tips": 0,
    "evergreen": 2,
    "biayaUsd": 0.051556
+  },
+  "2026-12-02": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 2,
+   "biayaUsd": 0.041188
   }
  },
  "kunci": {
@@ -93,6 +94,12 @@
    "hasil": "terbit",
    "slug": "mau-impor-bahan-baku-untuk-ekspor-kenali-fasilitas-kite",
    "judul": "Fasilitas Kemudahan Impor Tujuan Ekspor (KITE)"
+  },
+  "https://beacukai.go.id/impor-untuk-dipakai": {
+   "t": "2026-12-02",
+   "hasil": "terbit",
+   "slug": "impor-untuk-dipakai-tahapan-dari-pib-sampai-barang-keluar",
+   "judul": "Prosedur Impor Barang untuk Dipakai"
   },
   "https://beacukai.go.id/klinik-ekspor": {
    "t": "2026-11-24",
@@ -112,23 +119,29 @@
    "slug": "mau-ekspor-barang-ini-alur-prosedurnya-di-bea-cukai",
    "judul": "Prosedur Ekspor Barang lewat Bea Cukai"
   },
+  "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-TAP/default.aspx": {
+   "t": "2026-12-02",
+   "hasil": "ditolak",
+   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (19% untaian 8 kata sama, terpanjang 50 kata); tulis ulang dengan kata-kata sendiri",
+   "judul": "QRIS TAP, Membayar Cukup dengan Menempelkan Ponsel"
+  },
   "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx": {
    "t": "2026-11-26",
    "hasil": "terbit",
    "slug": "mau-terima-qris-ini-ketentuan-biaya-dari-bank-indonesia",
    "judul": "Mengenal QRIS untuk Pembayaran Usaha"
   },
+  "https://bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-memastikan-pembayaran-qris-benar-benar-masuk.aspx": {
+   "t": "2026-12-02",
+   "hasil": "terbit",
+   "slug": "7-langkah-pastikan-uang-qris-benar-benar-masuk",
+   "judul": "Cara Memastikan Pembayaran QRIS Benar-Benar Masuk"
+  },
   "https://bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-membuat-QRIS.aspx": {
    "t": "2026-11-24",
    "hasil": "terbit",
    "slug": "4-langkah-daftar-qris-satu-kode-untuk-semua-aplikasi-pembayaran",
    "judul": "Langkah Mendaftar QRIS sebagai Merchant"
-  },
-  "https://bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825326.aspx": {
-   "t": "2026-11-17",
-   "hasil": "terbit",
-   "slug": "pelindungan-konsumen-digital-diperkuat-bi-luncurkan-geber-pk-2027",
-   "judul": "Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya"
   },
   "https://bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx": {
    "t": "2026-12-01",
@@ -148,18 +161,6 @@
    "slug": "mau-sertifikat-halal-gratis-sehati-2026-cek-kriteria-umk",
    "judul": "Kriteria Pelaku UMK Penerima Sertifikat Halal Gratis"
   },
-  "https://bpjph.halal.go.id/main/read/bpjph-dorong-asn-berperan-sebagai-penggerak-pertumbuhan-industri-halal": {
-   "t": "2026-11-17",
-   "hasil": "terbit",
-   "slug": "asn-diminta-pilih-produk-halal-peluang-baru-untuk-umkm",
-   "judul": "BPJPH Dorong ASN Berperan sebagai Penggerak Pertumbuhan Industri Halal"
-  },
-  "https://bpjph.halal.go.id/main/read/bpjph-terima-audiensi-dprd-kota-padang-bahas-percepatan-sertifikasi-halal-menuju-padang-kota-gastronomi": {
-   "t": "2026-11-17",
-   "hasil": "terbit",
-   "slug": "pelaku-umkm-padang-perda-percepatan-sertifikasi-halal-sedang-dikaji",
-   "judul": "BPJPH Terima Audiensi DPRD Kota Padang, Bahas Percepatan Sertifikasi Halal Menuju Padang Kota Gastronomi"
-  },
   "https://bpjph.halal.go.id/main/read/buka-ui-halal-expo-kepala-bpjph-ajak-stakeholder-perkuat-ekosistem-halal-menuju-indonesia-pusat-halal-dunia": {
    "t": "2026-11-18",
    "hasil": "ditolak",
@@ -172,12 +173,6 @@
    "slug": "ekosistem-halal-diperkuat-bpjph-siapkan-1-35-juta-sertifikat-gratis",
    "judul": "Kemenko Pangan: Penguatan Ekosistem Halal Strategis bagi Ketahanan Pangan dan Ekonomi Nasional"
   },
-  "https://bpjph.halal.go.id/main/read/pascainsiden-warung-mie-and-babi-tepi-sawah-bpjph-dan-pemkab-sukoharjo-perkuat-pembinaan-jaminan-produk-halal": {
-   "t": "2026-11-17",
-   "hasil": "terbit",
-   "slug": "jualan-makanan-mengandung-babi-ini-aturan-keterangan-tidak-halal",
-   "judul": "Pascainsiden Warung Mie & Babi Tepi Sawah, BPJPH dan Pemkab Sukoharjo Perkuat Pembinaan Jaminan Produk Halal"
-  },
   "https://bpjph.halal.go.id/read/bpjph-dorong-implementasi-moderasi-beragama-untuk-ekosistem-halal-yang-inklusif": {
    "t": "2026-11-23",
    "hasil": "terbit",
@@ -189,6 +184,18 @@
    "hasil": "terbit",
    "slug": "data-usaha-anda-di-sistem-halal-digital-bpjph-perkuat-keamanannya",
    "judul": "BPJPH Gandeng BSSN Perkuat Keamanan Informasi dan Budaya Siber Pegawai"
+  },
+  "https://bpjph.halal.go.id/read/bpjph-halal-bukan-sekadar-kewajiban-tetapi-tuntutan-pasar-global": {
+   "t": "2026-12-02",
+   "hasil": "terbit",
+   "slug": "sertifikasi-halal-dinilai-buka-peluang-pasar-global-bagi-pelaku-usaha",
+   "judul": "Halal Bukan Sekadar Kewajiban, tetapi Tuntutan Pasar Global"
+  },
+  "https://bpjph.halal.go.id/read/kepala-bpjph-standar-halal-indonesia-perkuat-rantai-pasok-produk-halal-global": {
+   "t": "2026-12-02",
+   "hasil": "terbit",
+   "slug": "standar-halal-indonesia-masuk-rantai-pasok-peluang-baru-umkm",
+   "judul": "Kepala BPJPH: Standar Halal Indonesia Perkuat Rantai Pasok Produk Halal Global"
   },
   "https://bpjph.halal.go.id/read/kepala-bpjph-umkm-banggalah-tampilkan-label-halal-untuk-tingkatkan-kepercayaan-dan-daya-saing-produk": {
    "t": "2026-11-26",
@@ -274,6 +281,12 @@
    "alasan": "model menilai tidak layak: BAHAN menceritakan kunjungan edukasi dan eksplorasi karier siswa SMA Manbaul Ulum Boarding School ke DJKI, bukan soal...",
    "judul": "DJKI Kenalkan Kekayaan Intelektual kepada Manba’ul Ulum Boarding School"
   },
+  "https://dgip.go.id/artikel/detail-artikel-berita/djki-matangkan-persiapan-program-pembiayaan-umk-berbasis-kekayaan-intelektual": {
+   "t": "2026-12-02",
+   "hasil": "terbit",
+   "slug": "merek-terdaftar-bisa-buka-akses-pembiayaan-djki-matangkan-skema",
+   "judul": "DJKI Matangkan Persiapan Program Pembiayaan UMK Berbasis Kekayaan Intelektual"
+  },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-optimalkan-pendampingan-merek-kolektif-lewat-simako": {
    "t": "2026-11-20",
    "hasil": "terbit",
@@ -303,12 +316,6 @@
    "hasil": "terbit",
    "slug": "merek-toko-mirip-milik-orang-lain-ini-yang-dilakukan-djki",
    "judul": "DJKI Verifikasi Dugaan Pelanggaran Merek MAHKOTA di Lima Tautan"
-  },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-verifikasi-permohonan-penutupan-situs-dugaan-pelanggaran-merek-geni-energi": {
-   "t": "2026-11-17",
-   "hasil": "terbit",
-   "slug": "merek-kata-belum-didaftar-situs-geni-energi-belum-bisa-ditutup",
-   "judul": "DJKI Verifikasi Permohonan Penutupan Situs Dugaan Pelanggaran Merek Geni Energi"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/indonesia-tekankan-bantuan-teknis-wipo-harus-berdampak-nyata-bagi-penguatan-kekayaan-intelektual": {
    "t": "2026-11-19",
@@ -587,12 +594,6 @@
    "slug": "waspadai-investasi-berjangka-ilegal-bappebti-perkuat-literasi",
    "judul": "Bappebti Perkuat Perlindungan Masyarakat dan Dorong Penerapan PPh Final"
   },
-  "https://kemendag.go.id/berita/siaran-pers/business-matching-kemendag-januari-oktober-2026-catat-transaksi-usd-36161-juta-dan-libatkan-1433-pelaku-usaha": {
-   "t": "2026-11-17",
-   "hasil": "terbit",
-   "slug": "peluang-ekspor-umkm-terbuka-business-matching-catat-usd-361-61-juta",
-   "judul": "Business Matching Kemendag Januari–Oktober 2026, Catat Transaksi USD 361,61 Juta dan Libatkan 1.433 Pelaku Usaha"
-  },
   "https://kemendag.go.id/berita/siaran-pers/dorong-kepatuhan-importir-dan-lindungi-pasar-dalam-negeri-kemendag-perkuat-pengawasan-post-border-berbasis-risiko": {
    "t": "2026-11-19",
    "hasil": "terbit",
@@ -634,12 +635,6 @@
    "hasil": "terbit",
    "slug": "logistik-efisien-kunci-ekspor-2027-perizinan-kini-satu-pintu",
    "judul": "Logistik Efisien Perkuat Daya Saing Ekspor 2027"
-  },
-  "https://kemendag.go.id/berita/siaran-pers/soda-abu-indonesia-terbebas-dari-aturan-kuota-impor-india-mendag-busan-ajak-tingkatkan-ekspor": {
-   "t": "2026-11-17",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (62% untaian 8 kata sama, terpanjang 143 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "Soda Abu Indonesia Terbebas dari Aturan Kuota Impor India, Mendag Busan Ajak Tingkatkan Ekspor"
   },
   "https://liputan6.com/bisnis/read/8337853/produk-usaha-mikro-masuk-ritel-modern-tanpa-biaya": {
    "t": "2026-11-18",
@@ -743,12 +738,6 @@
    "slug": "pembiayaan-umkm-mekaar-dijaga-pnm-raih-peringkat-tertinggi-fitch",
    "judul": "Raih Peringkat Tertinggi Fitch Rating, PNM Jaga Keberlanjutan Pemberdayaan Nasabah"
   },
-  "yt:-JPFQm0XyxE": {
-   "t": "2026-11-17",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: BAHAN ini adalah deskripsi episode podcast tentang bahaya judi online dan kecanduan, bukan soal UMKM, usaha, atau...",
-   "judul": "STOP JUDOL Sebelum Keluarga Lo Jadi Korban‼️Bongkar Pola Judol yang Bikin Kecanduan & Susah Berhenti"
-  },
   "yt:8GZaVO6oX1Q": {
    "t": "2026-11-20",
    "hasil": "ditolak",
@@ -766,12 +755,6 @@
    "hasil": "terbit",
    "slug": "cara-koh-king-jaga-omzet-tanpa-rakus-bisnis-tidak-gulung-tikar",
    "judul": "Bisnis Gulung Tikar Karena Boncos?! Contek 4 Cara Pebisnis Sukses Raih Omzet Milyaran Tanpa Rakus!"
-  },
-  "yt:OAmk3njXsaE": {
-   "t": "2026-11-17",
-   "hasil": "terbit",
-   "slug": "ubah-nasib-lewat-jualan-ilmu-sales-china-di-podcast-kasisolusi",
-   "judul": "JANGAN JUALAN SEBELUM NONTON INI! ILMU SALES TERBARU DARI CHINA YANG BIKIN AUTO CLOSING - James Gwee"
   },
   "yt:TaCHpWHmi6M": {
    "t": "2026-11-20",
@@ -814,12 +797,6 @@
    "hasil": "terbit",
    "slug": "dari-guru-honorer-ke-affiliate-tiktok-ini-kata-anggi-setya",
    "judul": "OMZET 1,3 MILIAR SEORANG MANTAN GURU HONORER JADI RAJA AFFILIATE ! TIKTOK UBAH NASIBNYA TOTAL"
-  },
-  "yt:v1ex4ozlfEs": {
-   "t": "2026-11-17",
-   "hasil": "terbit",
-   "slug": "ingin-kredit-motor-atau-mobil-tanpa-riba-simak-cara-syariahnya",
-   "judul": "BEGINI CARA KREDIT MOTOR & MOBIL SESUAI SYARIAH, TANPA RIBA, TANPA SITA - Founder Lariba Consulting"
   },
   "yt:wlRg0lHTx3c": {
    "t": "2026-11-19",
@@ -905,6 +882,10 @@
    "t": "2026-11-17",
    "slug": "ubah-nasib-lewat-jualan-ilmu-sales-china-di-podcast-kasisolusi"
   },
+  "31d3bfe6fefbc9d7d77fa79fdc6188693e46d0885853f766a64e2063bf980b24": {
+   "t": "2026-12-02",
+   "slug": "sertifikasi-halal-dinilai-buka-peluang-pasar-global-bagi-pelaku-usaha"
+  },
   "38c7ac665a5f6f15a38ceaa6930768bde7c5e374c44eb066ad0d6220f483445e": {
    "t": "2026-11-18",
    "slug": "masuk-ritel-modern-tanpa-biaya-awal-ini-program-kumitra"
@@ -985,6 +966,10 @@
    "t": "2026-11-20",
    "slug": "umkm-daerah-bisa-naik-kelas-lewat-program-tiktok-shop-dan-tokopedia"
   },
+  "4fb4237fc66017aca51f14974aabe2011552c868772428d5a68920e7e16b0506": {
+   "t": "2026-12-02",
+   "slug": "merek-terdaftar-bisa-buka-akses-pembiayaan-djki-matangkan-skema"
+  },
   "50ad6c2bfcc5645db440eb11ff97a0e149f86cb064daf80badbb83146b835aa8": {
    "t": "2026-11-19",
    "slug": "kreator-dan-umkm-diusulkan-dapat-pelatihan-ai-di-sidang-wipo"
@@ -1044,6 +1029,10 @@
   "67d78ed2223288d0250b45a2ebbde53a0a82518300e80ffafabe3d47cf890f2c": {
    "t": "2026-12-01",
    "slug": "peluang-umkm-tembus-pasar-global-lewat-sinergi-bi-kemendag"
+  },
+  "69dc97097405ea2d4094d71cea2c133ea301ba8d082c383a219575a81fa5fdd0": {
+   "t": "2026-12-02",
+   "slug": "standar-halal-indonesia-masuk-rantai-pasok-peluang-baru-umkm"
   },
   "6bca951c7eb3c8b9cd257ccbc4a32436e471aee644109d457f50c8fa087fce9e": {
    "t": "2026-11-24",
@@ -1201,6 +1190,10 @@
    "t": "2026-11-30",
    "slug": "rantai-nilai-halal-jateng-menguat-umkm-bisa-tembus-pasar-lebih-luas"
   },
+  "c15af3b0a0839ea94ef27910a8cf33b124eb3a3477d7982f826e478fb51cda5d": {
+   "t": "2026-12-02",
+   "slug": "impor-untuk-dipakai-tahapan-dari-pib-sampai-barang-keluar"
+  },
   "c3c093802e3b24210e7f2907d58e6e297565155c1cee017c11383e1b2a2c1a1a": {
    "t": "2026-11-17",
    "slug": "peluang-ekspor-umkm-terbuka-business-matching-catat-usd-361-61-juta"
@@ -1296,6 +1289,10 @@
   "f9d961eb57622dd9d52e91722a8cb691ec5310311bd587c142d71414b4368e72": {
    "t": "2026-11-22",
    "slug": "ekraf-kawal-riset-blockchain-untuk-lindungi-karya-kreator"
+  },
+  "ff0dfff7d329a03115bd513d39e755e6fdd35eed8f7aeb2a4e6fd6dc7e7f6369": {
+   "t": "2026-12-02",
+   "slug": "7-langkah-pastikan-uang-qris-benar-benar-masuk"
   },
   "ff6c0993a8833411f3ee3aa060f9e088a8dcc163973522fc5a63d864c8e15e24": {
    "t": "2026-11-19",
