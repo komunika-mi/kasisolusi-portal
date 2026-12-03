@@ -1,0 +1,117 @@
+{
+  "slug": "8-hal-soal-spt-masa-ppn-yang-perlu-diketahui-pemilik-usaha",
+  "title": "8 Hal soal SPT Masa PPN yang Perlu Diketahui Pemilik Usaha",
+  "dek": "Pemilik usaha yang sudah dikukuhkan sebagai PKP wajib menyampaikan SPT Masa PPN setiap masa pajak. Ini hal yang perlu dipahami, dari lampiran sampai bukti penerimaan elektronik.",
+  "kanal": "keuangan",
+  "date": "2026-12-03",
+  "dibuat": "2026-12-03T20:29:44+07:00",
+  "jenis": "evergreen",
+  "otomatis": true,
+  "kunci": "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pelaporan/spt-masa-ppn",
+  "img": "/assets/berita/8-hal-soal-spt-masa-ppn-yang-perlu-diketahui-pemilik-usaha.webp",
+  "imgAlt": "Ilustrasi suasana meja kerja usaha kecil yang rapi dengan berkas dan tanaman hijau",
+  "foto": "Ilustrasi AI",
+  "takeaways": [
+    "SPT Masa PPN dipakai untuk melaporkan pengkreditan pajak masukan terhadap pajak keluaran dan pembayaran pajak dalam suatu masa pajak.",
+    "PKP pedagang eceran yang memakai pedoman pengkreditan pajak masukan hanya melaporkan induk SPT dan 4 lampiran, yaitu Formulir A1, A2, B3, dan C.",
+    "Lewat Coretax, draf SPT Masa PPN dibuat otomatis setiap tanggal 1 dan faktur pajak yang disetujui langsung ter-posting ke SPT."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Pemilik usaha yang sudah dikukuhkan sebagai Pengusaha Kena Pajak (PKP) punya kewajiban tambahan, yaitu menyampaikan SPT Masa PPN. Menurut laman resmi Direktorat Jenderal Pajak, SPT Masa PPN berfungsi sebagai sarana untuk melaporkan dan mempertanggungjawabkan penghitungan jumlah Pajak Pertambahan Nilai (PPN) dan Pajak Penjualan atas Barang Mewah (PPnBM) yang terutang. Pelaporan ini dilakukan setiap masa pajak, bukan sekali setahun."
+    },
+    {
+      "type": "h2",
+      "text": "1. Pahami fungsi SPT Masa PPN"
+    },
+    {
+      "type": "p",
+      "text": "SPT ini dipakai untuk melaporkan pengkreditan pajak masukan terhadap pajak keluaran berdasarkan faktur pajak atau dokumen yang dipersamakan. Selain itu, SPT Masa PPN juga menjadi sarana melaporkan pembayaran atau pelunasan pajak yang telah dilaksanakan sendiri maupun melalui pihak lain dalam suatu masa pajak."
+    },
+    {
+      "type": "h2",
+      "text": "2. Kenali struktur lampiran bagi PKP pedagang eceran"
+    },
+    {
+      "type": "p",
+      "text": "Bagi WP OP usahawan yang omzetnya tidak melebihi jumlah tertentu dan memakai pedoman penghitungan pengkreditan pajak masukan, misalnya PKP pedagang eceran, struktur lampirannya lebih sederhana. Laporannya hanya terdiri atas induk SPT dan 4 lampiran, yaitu Formulir A1, Formulir A2, Formulir B3, dan Formulir C."
+    },
+    {
+      "type": "h2",
+      "text": "3. Laporkan seluruh faktur pajak keluaran"
+    },
+    {
+      "type": "p",
+      "text": "WP OP usahawan wajib melaporkan seluruh faktur pajak keluaran di dalam Formulir A2. Pelaporan itu dilakukan pada masa pajak yang sama dengan tanggal pembuatan faktur pajaknya."
+    },
+    {
+      "type": "h2",
+      "text": "4. Kreditkan pajak masukan tanpa menunggu penjual"
+    },
+    {
+      "type": "p",
+      "text": "Pengkreditan pajak masukan oleh pihak pembeli tidak bergantung pada apakah faktur tersebut sudah dilaporkan oleh pihak penjual di dalam SPT-nya. Pajak masukan dikreditkan pada masa pajak yang sama atau masa pajak berikutnya sesuai ketentuan. Faktur pajak masukan yang tidak dikreditkan atau mendapat fasilitas tetap harus dilaporkan pada Formulir B3."
+    },
+    {
+      "type": "h2",
+      "text": "5. Betulkan SPT bila ada faktur pengganti atau batal"
+    },
+    {
+      "type": "p",
+      "text": "Apabila WP OP usahawan melakukan pembetulan berupa faktur pajak pengganti atau pembatalan faktur, dan faktur yang lama sudah telanjur dilaporkan, wajib pajak harus melakukan pembetulan SPT Masa PPN pada masa pajak dilaporkannya faktur yang diganti atau dibatalkan. Pembetulan atau pembatalan faktur dapat dilakukan sepanjang SPT Masa PPN terkait masih dapat disampaikan atau dilakukan pembetulan berdasarkan ketentuan yang berlaku."
+    },
+    {
+      "type": "h2",
+      "text": "6. Bulatkan angka ke rupiah penuh"
+    },
+    {
+      "type": "p",
+      "text": "Seluruh jumlah dasar pengenaan pajak, PPN, dan PPnBM yang tercantum dalam SPT Masa PPN serta faktur pajak wajib diisi dengan pembulatan ke dalam rupiah penuh. Angka kurang dari 0,50 dibulatkan ke bawah, sedangkan angka 0,50 atau lebih dibulatkan ke atas."
+    },
+    {
+      "type": "h2",
+      "text": "7. Siapkan SPT lewat Coretax"
+    },
+    {
+      "type": "p",
+      "text": "Pada aplikasi Coretax, tahap persiapan meliputi pengelolaan e-Faktur. Wajib pajak usahawan membuat faktur pajak keluaran atas penyerahan barang atau jasa. Sistem juga memfasilitasi pembuatan faktur pajak pengganti, pembatalan faktur, penerbitan retur, hingga pembuatan dokumen lain yang dipersamakan dengan faktur pajak, misalnya untuk keperluan ekspor. Nomor seri faktur pajak tersedia secara otomatis."
+    },
+    {
+      "type": "p",
+      "text": "Untuk pajak masukan, data faktur pajak dari lawan transaksi selalu tersedia dan dapat dilihat pihak pembeli. Wajib pajak usahawan dapat langsung mengkreditkannya melalui sub-menu Input Tax. Data e-Faktur yang telah disetujui akan ter-posting otomatis ke dalam SPT PPN, baik untuk pajak keluaran maupun pajak masukan."
+    },
+    {
+      "type": "p",
+      "text": "Coretax juga membuat draf SPT Masa PPN secara otomatis setiap tanggal 1. Wajib pajak dapat membuatnya secara manual di menu Tax Return dengan memilih jenis pajak VAT dan menentukan masa pajaknya. Formulir SPT Masa PPN sudah diredesain lebih terstandarisasi. Wajib pajak cukup mereviu total nominal transaksi pada bagian Delivery of Goods and Services dan Acquisition of Goods and Services yang datanya terisi otomatis dari e-Faktur, lalu mengecek bagian Underpayment/Overpayment VAT Calculation untuk melihat status kurang bayar, lebih bayar, atau nihil. Dokumen kelengkapan dapat diunggah dalam format XML, dan wajib pajak mengisi jabatan penandatangan SPT."
+    },
+    {
+      "type": "h2",
+      "text": "8. Lunasi, kirim, lalu simpan bukti penerimaan"
+    },
+    {
+      "type": "p",
+      "text": "Jika SPT berstatus kurang bayar, wajib pajak wajib memilih metode pelunasan sebelum mengirim SPT. Pilihannya adalah melunasi memakai saldo deposit atau menerbitkan kode billing. Setelah lunas, wajib pajak menekan tombol Bayar dan Lapor untuk mengirim SPT. Jika lebih bayar, wajib pajak dapat memilih opsi kompensasi atau restitusi, baik pengembalian pendahuluan maupun restitusi biasa."
+    },
+    {
+      "type": "p",
+      "text": "Setelah SPT dikirim, sistem DJP melakukan validasi otomatis berdasarkan sumber data utama eksternal dan kepatuhan prosedur. Setelah SPT berhasil divalidasi dan dikirim, dokumen bergeser ke menu SPT Dilaporkan. Sistem kemudian menerbitkan bukti penerimaan elektronik yang sah dan dapat diunduh dalam format PDF."
+    },
+    {
+      "type": "h2",
+      "text": "Yang perlu disiapkan pelaku usaha"
+    },
+    {
+      "type": "p",
+      "text": "Sebelum masa pajak berakhir, pastikan data faktur pajak keluaran dan masukan sudah rapi. Cek kembali lampiran yang dipakai sesuai jenis usaha Anda, lalu cocokkan status SPT sebelum mengirimnya. Simpan bukti penerimaan elektronik sebagai arsip. Karena ketentuan dan tampilan aplikasi pajak dapat berubah, selalu cek ketentuan terbaru di laman resmi Direktorat Jenderal Pajak, yaitu pajak.go.id, atau tanyakan kepada petugas pajak."
+    }
+  ],
+  "sumber": [
+    {
+      "label": "Direktorat Jenderal Pajak (pajak.go.id): Kewajiban SPT Masa PPN bagi Pemilik Usaha yang Sudah PKP",
+      "url": "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pelaporan/spt-masa-ppn"
+    }
+  ],
+  "penulis": "deepseek/deepseek-v4.1-flash",
+  "ilustrasi": "openai:gpt-image-2.6-flare"
+}
