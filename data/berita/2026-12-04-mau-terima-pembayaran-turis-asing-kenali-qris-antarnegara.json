@@ -1,0 +1,113 @@
+{
+  "slug": "mau-terima-pembayaran-turis-asing-kenali-qris-antarnegara",
+  "title": "Mau Terima Pembayaran Turis Asing? Kenali QRIS Antarnegara",
+  "dek": "Bank Indonesia menjelaskan QRIS Antarnegara memudahkan merchant menerima pembayaran dari turis negara mitra. Merchant tetap menerima Rupiah dan tidak dikenakan biaya tambahan.",
+  "kanal": "bisnis",
+  "date": "2026-12-04",
+  "dibuat": "2026-12-04T15:43:57+07:00",
+  "jenis": "evergreen",
+  "otomatis": true,
+  "kunci": "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Antarnegara/default.aspx",
+  "img": "/assets/berita/mau-terima-pembayaran-turis-asing-kenali-qris-antarnegara.webp",
+  "imgAlt": "Ilustrasi kode QR di meja kasir toko untuk menerima pembayaran dari wisatawan asing.",
+  "foto": "Ilustrasi AI",
+  "takeaways": [
+    "QRIS Antarnegara memungkinkan merchant Indonesia menerima pembayaran dari wisatawan negara mitra tanpa mendaftar baru.",
+    "Merchant menerima dana dalam Rupiah sesuai nominal tagihan dan tidak dikenakan biaya tambahan untuk transaksi QRIS Antarnegara.",
+    "Limit transaksi QRIS Antarnegara sama dengan QRIS domestik, yaitu Rp10.000.000 per transaksi."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Bank Indonesia melalui laman resminya menjelaskan bahwa QRIS Antarnegara merupakan layanan pembayaran digital untuk transaksi lintas negara. Layanan ini mempermudah wisatawan dan pelaku usaha saat bertransaksi. Wisatawan asal Indonesia yang sedang di luar negeri dapat membayar di merchant mitra dengan memindai kode QR. Di sisi lain, turis mancanegara yang berkunjung ke Indonesia juga bisa memakai QRIS di merchant yang sudah menerima QRIS Antarnegara."
+    },
+    {
+      "type": "h2",
+      "text": "1. Fungsi dan tujuan QRIS Antarnegara"
+    },
+    {
+      "type": "p",
+      "text": "Dalam bagian FAQ, Bank Indonesia menyebut QRIS Antarnegara sebagai interkoneksi antara standar QR code Indonesia dan QR code negara lain. Kerja sama ini diinisiasi dan ditetapkan bank sentral, dengan model bisnis yang melibatkan industri di kedua negara."
+    },
+    {
+      "type": "p",
+      "text": "Tujuan utamanya memudahkan perdagangan dan pariwisata, terutama untuk UMKM. Layanan ini juga disebut memperkuat stabilitas makroekonomi lewat pemakaian mata uang lokal dalam transaksi bilateral. Selain itu, pengguna transaksi lintas negara mendapat lebih banyak pilihan. Efisiensi transaksi dan inklusi ekonomi serta keuangan digital juga ikut terdorong."
+    },
+    {
+      "type": "h2",
+      "text": "2. Negara yang sudah terhubung"
+    },
+    {
+      "type": "p",
+      "text": "Menurut laman itu, QRIS Antarnegara kini melayani transaksi lintas negara di Thailand, Malaysia, Singapura, Jepang, Korea Selatan, dan Tiongkok. Transaksi itu dilakukan wisatawan dari Indonesia dan juga turis mancanegara."
+    },
+    {
+      "type": "p",
+      "text": "Tiap negara mitra punya standar QR sendiri. Thailand memakai PromptPay, Malaysia memakai DuitNow QR, Singapura memakai NETS QR, dan Jepang memakai JPQR Global. Untuk Tiongkok, laman itu menyebut UnionPay, Alipay, serta Unified QR yang memuat logo UnionPay atau Alipay."
+    },
+    {
+      "type": "h2",
+      "text": "3. Cara turis asing membayar di Indonesia"
+    },
+    {
+      "type": "p",
+      "text": "Wisatawan mancanegara bisa memakai QRIS di seluruh merchant QRIS yang ada di Indonesia. Langkahnya: buka aplikasi pembayaran, pindai QRIS, isi nominal dalam Rupiah, konfirmasi tujuan dan nominal dalam mata uang negara asal, masukkan PIN, lalu transaksi selesai."
+    },
+    {
+      "type": "p",
+      "text": "Bagi merchant Indonesia, layanan ini memudahkan penerimaan pembayaran dari wisatawan mancanegara. Merchant bisa memanfaatkan QRIS yang sudah ada untuk menerima dana dari wisatawan negara mitra. Menurut laman itu, transaksi ini sudah dilayani oleh sebagian besar PJP QRIS. Namun, merchant disarankan mengecek lagi ke PJP masing-masing apakah bisa menerima pembayaran QRIS Antarnegara."
+    },
+    {
+      "type": "h2",
+      "text": "4. Dana yang diterima dan biaya"
+    },
+    {
+      "type": "p",
+      "text": "Walau pembayaran dilakukan dalam mata uang asing, merchant menerima dana dalam Rupiah sesuai nominal tagihan. Tidak ada biaya tambahan yang dibebankan ke merchant saat menerima transaksi QRIS Antarnegara."
+    },
+    {
+      "type": "p",
+      "text": "FAQ di laman itu menyebut besaran dan biaya bagi merchant Indonesia sama dengan transaksi QRIS domestik. Skemanya memakai Merchant Discount Rate (MDR) yang ditetapkan Bank Indonesia. Transaksi masuk secara real-time setelah berhasil. Notifikasi dari aplikasi pembayaran langsung diterima pembayar dan merchant saat transaksi berhasil."
+    },
+    {
+      "type": "h2",
+      "text": "5. Batas transaksi dan keamanan"
+    },
+    {
+      "type": "p",
+      "text": "Batas transaksi QRIS Antarnegara mengikuti batas QRIS dalam negeri, yakni Rp10.000.000 per transaksi."
+    },
+    {
+      "type": "p",
+      "text": "Menurut laman itu, keamanan QRIS Antarnegara menjadi salah satu hal yang dinilai dalam uji coba. Usai uji coba, penyelenggara harus lolos penilaian manajemen risiko, perlindungan konsumen, kesiapan operasional, serta keamanan dan keandalan sistem. Semua itu harus dipenuhi sebelum mendapat persetujuan Bank Indonesia. Aplikasi PJP wajib dilengkapi fitur keamanan guna mendeteksi dan mencegah fraud."
+    },
+    {
+      "type": "p",
+      "text": "Pengguna dan merchant perlu memahami cara pakai QRIS Antarnegara agar aman. Cek apakah QRIS yang dipindai benar-benar milik merchant tempat Anda bertransaksi. Setelah membayar, konsumen dan merchant sebaiknya memeriksa notifikasi transaksi di aplikasi. Kalau mencurigai penipuan atau ada kendala, hubungi PJP terkait tanpa menunda."
+    },
+    {
+      "type": "h2",
+      "text": "Yang perlu disiapkan pelaku usaha"
+    },
+    {
+      "type": "p",
+      "text": "Untuk mulai menerima pembayaran dari turis negara mitra, pelaku usaha bisa memastikan QRIS yang dimiliki aktif dan terhubung dengan PJP yang mendukung QRIS Antarnegara. Konfirmasi ke PJP masing-masing karena tidak semua penyedia mungkin sudah mengaktifkan layanan ini untuk merchant Anda."
+    },
+    {
+      "type": "p",
+      "text": "Pahami alur pembayaran, mulai dari pemindaian QRIS, konfirmasi nominal, sampai notifikasi transaksi. Pastikan nama merchant pada QRIS sesuai dengan usaha Anda supaya pelanggan yakin saat bertransaksi."
+    },
+    {
+      "type": "p",
+      "text": "Ketentuan dan daftar negara mitra bisa berubah. Pelaku usaha dianjurkan mengecek informasi terbaru di laman resmi Bank Indonesia. Jangan hanya mengandalkan informasi lama atau pesan berantai."
+    }
+  ],
+  "sumber": [
+    {
+      "label": "Bank Indonesia (bi.go.id): QRIS Antarnegara untuk Menerima Pembayaran dari Turis Asing",
+      "url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Antarnegara/default.aspx"
+    }
+  ],
+  "penulis": "deepseek/deepseek-v4.1-flash",
+  "ilustrasi": "openai:gpt-image-2.6-flare"
+}
