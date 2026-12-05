@@ -85,10 +85,10 @@
    "biayaUsd": 0.070282
   },
   "2026-12-05": {
-   "berita": 3,
+   "berita": 4,
    "tips": 0,
-   "evergreen": 1,
-   "biayaUsd": 0.031563
+   "evergreen": 3,
+   "biayaUsd": 0.045599
   }
  },
  "kunci": {
@@ -103,6 +103,12 @@
    "hasil": "terbit",
    "slug": "impor-untuk-dipakai-tahapan-dari-pib-sampai-barang-keluar",
    "judul": "Prosedur Impor Barang untuk Dipakai"
+  },
+  "https://beacukai.go.id/keberatan-penetapan-nilai-pabean": {
+   "t": "2026-12-05",
+   "hasil": "terbit",
+   "slug": "tidak-puas-penetapan-nilai-pabean-ini-cara-ajukan-keberatan",
+   "judul": "Mengajukan Keberatan atas Penetapan Nilai Pabean"
   },
   "https://beacukai.go.id/klinik-ekspor": {
    "t": "2026-11-24",
@@ -237,6 +243,12 @@
    "slug": "manfaat-jaminan-sosial-bpjs-ketenagakerjaan-untuk-pekerja-lepas",
    "judul": "Perlindungan Jaminan Sosial bagi Mitra Ojol"
   },
+  "https://bpjsketenagakerjaan.go.id/artikel/17417/artikel-jenis-kecelakaan-yang-dijamin-oleh-jkk-bpjs-ketenagakerjaan.bpjs": {
+   "t": "2026-12-05",
+   "hasil": "terbit",
+   "slug": "3-jenis-kecelakaan-kerja-yang-ditanggung-program-jkk",
+   "judul": "Jenis Kecelakaan yang Dijamin Program JKK"
+  },
   "https://bpjsketenagakerjaan.go.id/artikel/17422/artikel-beda-jht-dan-jp,-cari-tahu-informasi-selengkapnya-yuk!.bpjs": {
    "t": "2026-12-04",
    "hasil": "terbit",
@@ -332,6 +344,12 @@
    "hasil": "terbit",
    "slug": "merek-buatan-ai-makin-umum-djki-perkuat-pemeriksa-merek",
    "judul": "Hadapi Tantangan AI dan Ekonomi Digital, DJKI Perkuat Kapasitas Pemeriksa Merek"
+  },
+  "https://dgip.go.id/artikel/detail-artikel-berita/indonesia-dorong-transparansi-lisensi-hak-cipta-dalam-pelatihan-ai-di-wipo": {
+   "t": "2026-12-05",
+   "hasil": "terbit",
+   "slug": "karya-dipakai-latih-ai-indonesia-dorong-aturan-lisensi",
+   "judul": "Indonesia Dorong Transparansi Lisensi Hak Cipta dalam Pelatihan AI di WIPO"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/perda-kekayaan-intelektual-di-maluku-ditargetkan-rampung-2027": {
    "t": "2026-12-05",
@@ -825,6 +843,10 @@
    "t": "2026-11-26",
    "slug": "mau-terima-qris-ini-ketentuan-biaya-dari-bank-indonesia"
   },
+  "1cd5bad60c7d985d3aa3890e629108f91ab176c5c2755ce586a06d251e224657": {
+   "t": "2026-12-05",
+   "slug": "tidak-puas-penetapan-nilai-pabean-ini-cara-ajukan-keberatan"
+  },
   "1f7e0498f255703f7e2ee37a8121606ba2bdb0e408db1c96507b84c627839be6": {
    "t": "2026-11-29",
    "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya"
@@ -1137,6 +1159,10 @@
    "t": "2026-11-29",
    "slug": "ekraf-jadi-mesin-pertumbuhan-baru-ini-peluang-pelaku-usaha"
   },
+  "a590919646d356f16a231c321c32e86f9a045d8c6811d4826b901febd4e9c3b6": {
+   "t": "2026-12-05",
+   "slug": "karya-dipakai-latih-ai-indonesia-dorong-aturan-lisensi"
+  },
   "a63e8c62d5d1ff579bf7e84a81da3488c035e331d8f43d091a4f9e1e8e1aecca": {
    "t": "2026-11-26",
    "slug": "pembiayaan-umkm-mekaar-dijaga-pnm-raih-peringkat-tertinggi-fitch"
@@ -1280,6 +1306,10 @@
   "ebb7ecd9b74f0a697a3359b08f501f645ecc3ed0a42af6e7205d804980c0c886": {
    "t": "2026-11-24",
    "slug": "4-langkah-daftar-qris-satu-kode-untuk-semua-aplikasi-pembayaran"
+  },
+  "ec4e96780e3185a09eab2838b22b44fd91b517c8ed193f652dfb3aef481f8506": {
+   "t": "2026-12-05",
+   "slug": "3-jenis-kecelakaan-kerja-yang-ditanggung-program-jkk"
   },
   "ec89cc0c78c1383a7b936e0cacaaa3ac0c98f05833281cf4920bf1da13cec44e": {
    "t": "2026-11-18",
