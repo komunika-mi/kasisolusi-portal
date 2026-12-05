@@ -2,11 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-20": {
-   "berita": 6,
-   "tips": 2,
-   "biayaUsd": 0.055563
-  },
   "2026-11-21": {
    "berita": 6,
    "tips": 0,
@@ -88,6 +83,12 @@
    "tips": 0,
    "evergreen": 2,
    "biayaUsd": 0.070282
+  },
+  "2026-12-05": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 1,
+   "biayaUsd": 0.031563
   }
  },
  "kunci": {
@@ -108,6 +109,13 @@
    "hasil": "terbit",
    "slug": "mau-ekspor-ini-5-layanan-klinik-ekspor-bea-cukai-untuk-umkm",
    "judul": "Klinik Ekspor Bea Cukai untuk UMKM"
+  },
+  "https://beacukai.go.id/pemeriksaan-pabean": {
+   "t": "2026-12-05",
+   "hasil": "gagal",
+   "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
+   "judul": "Pemeriksaan Dokumen dan Fisik Barang Impor oleh Bea Cukai",
+   "coba": 1
   },
   "https://beacukai.go.id/registrasi-kepabeanan": {
    "t": "2026-11-29",
@@ -150,6 +158,12 @@
    "hasil": "terbit",
    "slug": "4-langkah-daftar-qris-satu-kode-untuk-semua-aplikasi-pembayaran",
    "judul": "Langkah Mendaftar QRIS sebagai Merchant"
+  },
+  "https://bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-penggunaan-fitur-bifast.aspx": {
+   "t": "2026-12-05",
+   "hasil": "terbit",
+   "slug": "usaha-sering-transfer-ke-banyak-pihak-kenali-3-fitur-bi-fast-ini",
+   "judul": "Tiga Fitur BI-FAST untuk Transfer Massal, Penagihan, dan Debit Otomatis"
   },
   "https://bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx": {
    "t": "2026-12-01",
@@ -247,12 +261,6 @@
    "slug": "mau-daftarkan-usaha-dan-pekerja-ke-bpjs-ketenagakerjaan-ini-caranya",
    "judul": "Cara Mendaftar Peserta BPJS Ketenagakerjaan"
   },
-  "https://cnbcindonesia.com/entrepreneur/20261119130843-25-786610/tiktok-shop-indonesia-berdayakan-umkm-lewat-program-ini": {
-   "t": "2026-11-20",
-   "hasil": "terbit",
-   "slug": "umkm-daerah-bisa-naik-kelas-lewat-program-tiktok-shop-dan-tokopedia",
-   "judul": "TikTok Shop Indonesia Berdayakan UMKM Lewat Program Ini"
-  },
   "https://cnbcindonesia.com/news/20261121180754-4-787207/genjot-ekonomi-daerah-mendagri-imbau-pemda-lakukan-ini": {
    "t": "2026-11-22",
    "hasil": "terbit",
@@ -277,6 +285,12 @@
    "slug": "merek-kosmetik-belum-didaftar-djki-ingatkan-risiko-sengketa",
    "judul": "Cegah Sengketa, DJKI Ajak Pelaku Usaha Kosmetik Daftarkan Merek"
   },
+  "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-bahas-penguatan-komersialisasi-indikasi-geografis-dan-pelatihan-jurnalis-dalam-rencana-kerja-2027": {
+   "t": "2026-12-05",
+   "hasil": "terbit",
+   "slug": "produk-indikasi-geografis-diekspor-curah-djki-bidik-pasar-premium",
+   "judul": "DJKI dan WIPO Bahas Penguatan Komersialisasi Indikasi Geografis dan Pelatihan Jurnalis dalam Rencana Kerja 2027"
+  },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-ikuti-workshop-wipo-green-ip-bahas-klaim-lingkungan-pada-merek": {
    "t": "2026-11-26",
    "hasil": "terbit",
@@ -288,12 +302,6 @@
    "hasil": "terbit",
    "slug": "merek-terdaftar-bisa-buka-akses-pembiayaan-djki-matangkan-skema",
    "judul": "DJKI Matangkan Persiapan Program Pembiayaan UMK Berbasis Kekayaan Intelektual"
-  },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-optimalkan-pendampingan-merek-kolektif-lewat-simako": {
-   "t": "2026-11-20",
-   "hasil": "terbit",
-   "slug": "satu-merek-untuk-banyak-umkm-djki-fasilitasi-lewat-simako",
-   "judul": "DJKI Optimalkan Pendampingan Merek Kolektif Lewat SIMAKO"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-perkuat-sinergi-lintas-kementerian-dan-perbankan-untuk-dorong-pembiayaan-umk-berbasis-kekayaan-intelektual": {
    "t": "2026-12-03",
@@ -325,11 +333,23 @@
    "slug": "merek-buatan-ai-makin-umum-djki-perkuat-pemeriksa-merek",
    "judul": "Hadapi Tantangan AI dan Ekonomi Digital, DJKI Perkuat Kapasitas Pemeriksa Merek"
   },
+  "https://dgip.go.id/artikel/detail-artikel-berita/perda-kekayaan-intelektual-di-maluku-ditargetkan-rampung-2027": {
+   "t": "2026-12-05",
+   "hasil": "terbit",
+   "slug": "maluku-siapkan-perda-ki-pelindungan-merek-umkm-jadi-fokus",
+   "judul": "Perda Kekayaan Intelektual di Maluku Ditargetkan Rampung 2027"
+  },
   "https://dgip.go.id/menu-utama/desain-industri/pengenalan": {
    "t": "2026-12-03",
    "hasil": "terbit",
    "slug": "7-hal-soal-pendaftaran-desain-industri-yang-perlu-diketahui",
    "judul": "Mengenal Perlindungan Desain Industri"
+  },
+  "https://dgip.go.id/menu-utama/desain-industri/syarat-prosedur": {
+   "t": "2026-12-05",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: Topik BAHAN ini, yakni syarat dan prosedur permohonan pendaftaran desain industri di Direktorat Jenderal Kekayaan...",
+   "judul": "Syarat Permohonan Desain Industri"
   },
   "https://dgip.go.id/menu-utama/hak-cipta/pengenalan": {
    "t": "2026-11-29",
@@ -373,17 +393,17 @@
    "slug": "pemerintah-konsolidasikan-lima-kementerian-apa-dampaknya-untuk-umkm",
    "judul": "Tindak Lanjuti Perpres No. 98/2026, Menko Airlangga Konsolidasikan Lima Kementerian, Percepat Transformasi Ekonomi dan Perluas Akses Pasar Global"
   },
+  "https://ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun": {
+   "t": "2026-12-05",
+   "hasil": "terbit",
+   "slug": "harbolnas-2026-dibuka-target-transaksi-rp40-triliun",
+   "judul": "Dukung Daya Beli Masyarakat dan Perluas Pasar Produk Lokal, Harbolnas 2026 Resmi Dibuka dengan Target Transaksi Rp40 Triliun"
+  },
   "https://ekraf.go.id/news/aktivasi-creative-hub-jimbaran-hub-bali-dukung-ekosistem-kreatif-daerah-berdaya": {
    "t": "2026-11-21",
    "hasil": "terbit",
    "slug": "pelaku-ekraf-bali-dapat-tujuh-program-di-creative-hub-jimbaran",
    "judul": "Aktivasi Creative Hub Jimbaran Hub Bali: Dukung Ekosistem Kreatif Daerah Berdaya Saing"
-  },
-  "https://ekraf.go.id/news/aktivasi-desa-kreatif-bali-dorong-talenta-film-dan-gim-lokal": {
-   "t": "2026-11-20",
-   "hasil": "terbit",
-   "slug": "pelaku-gim-papan-dan-film-lokal-bali-dapat-pelatihan-desa-kreatif",
-   "judul": "Aktivasi Desa Kreatif Bali Dorong Talenta Film dan Gim Lokal Mendunia"
   },
   "https://ekraf.go.id/news/aktivasi-desa-kreatif-kementerian-ekraf-gelombang-baru-kuliner-dari": {
    "t": "2026-11-28",
@@ -421,17 +441,18 @@
    "slug": "150-pelajar-smk-aceh-dibekali-keterampilan-ai-untuk-dunia-kerja",
    "judul": "Hadapi Era AI, Kementerian Ekraf Bekali 150 Pelajar Aceh Keterampilan Teknologi"
   },
-  "https://ekraf.go.id/news/ideind-bali-2026-dukung-jenama-lokal-menuju-pasar": {
-   "t": "2026-11-20",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (16% untaian 8 kata sama, terpanjang 39 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "IDE.IND Bali 2026: Dukung Jenama Lokal Menuju Pasar Nasional"
-  },
   "https://ekraf.go.id/news/ideind-culinary-showcase-dan-workshop-angkat-kuliner-lampung-naik": {
    "t": "2026-12-01",
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (17% untaian 8 kata sama, terpanjang 53 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "IDE.IND Culinary Showcase dan Workshop Angkat Kuliner Lampung Naik Kelas"
+  },
+  "https://ekraf.go.id/news/indonesia-debut-di-atf-2026-singapura-bawa-konten-lokal-tembus": {
+   "t": "2026-12-05",
+   "hasil": "gagal",
+   "alasan": "OpenRouter: balasan kosong",
+   "judul": "Indonesia Debut di ATF 2026 Singapura, Bawa Konten Lokal Tembus Asia",
+   "coba": 1
   },
   "https://ekraf.go.id/news/indonesia-inisiasi-resolusi-pbb-ketiga-tentang-ekonomi": {
    "t": "2026-11-29",
@@ -505,12 +526,6 @@
    "slug": "santri-dayah-aceh-jaya-disiapkan-jadi-kreator-program-ekraf-disusun",
    "judul": "Menteri Ekraf Ajak Santri Aceh Jaya Jadi Kreator Masa Depan"
   },
-  "https://ekraf.go.id/news/menteri-ekraf-buka-peluang-penguatan-talenta-kreatif-siswa-labschool": {
-   "t": "2026-11-20",
-   "hasil": "terbit",
-   "slug": "ekraf-jajaki-kolaborasi-talenta-kreatif-pelajar-ini-peluangnya",
-   "judul": "Menteri Ekraf Buka Peluang Penguatan Talenta Kreatif Siswa Labschool Kebayoran"
-  },
   "https://ekraf.go.id/news/menteri-ekraf-gandeng-universitas-teuku-umar-kembangkan-ekosistem-ekonomi-kreatif": {
    "t": "2026-11-26",
    "hasil": "gagal",
@@ -566,12 +581,6 @@
    "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya",
    "judul": "Wamen Ekraf: Inovasi dan Kolaborasi Kunci Jenama Indonesia Bersaing di Pasar Global"
   },
-  "https://finance.detik.com/berita-ekonomi-bisnis/d-8762130/misbakhun-ungkap-sejumlah-pr-besar-untuk-ekonomi-ri": {
-   "t": "2026-11-20",
-   "hasil": "terbit",
-   "slug": "komisi-xi-percepat-penghapusan-utang-umkm-ini-pr-ekonomi-ri",
-   "judul": "Misbakhun Ungkap Sejumlah PR Besar untuk Ekonomi RI"
-  },
   "https://finance.detik.com/berita-ekonomi-bisnis/d-8762325/hipmi-usul-plafon-kur-naik-jadi-rp-2-m": {
    "t": "2026-11-22",
    "hasil": "terbit",
@@ -625,12 +634,6 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (21% untaian 8 kata sama, terpanjang 41 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Penguatan Perlindungan Konsumen Ciptakan Perdagangan Berdaya Saing"
-  },
-  "https://liputan6.com/bisnis/read/8338617/dirut-pnm-kindaris-raih-penghargaan-tokoh-katalisator-kemandirian-pengusaha-ultra-mikro": {
-   "t": "2026-11-20",
-   "hasil": "terbit",
-   "slug": "modal-bukan-segalanya-pendampingan-bawa-dirut-pnm-raih-penghargaan",
-   "judul": "Dirut PNM Kindaris Raih Penghargaan Tokoh Katalisator Kemandirian Pengusaha Ultra Mikro"
   },
   "https://liputan6.com/bisnis/read/8339748/pengusaha-muda-bakal-dapat-akses-kur-perumahan": {
    "t": "2026-11-21",
@@ -729,22 +732,10 @@
    "judul": "Raih Peringkat Tertinggi Fitch Rating, PNM Jaga Keberlanjutan Pemberdayaan Nasabah"
   },
   "yt:8GZaVO6oX1Q": {
-   "t": "2026-11-20",
+   "t": "2026-12-05",
    "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: BAHAN hanya berisi deskripsi resmi satu episode Podcast Kasisolusi yang membahas perjalanan pribadi dan konsep...",
+   "alasan": "model menilai tidak layak: Bahan merupakan episode Podcast Kasisolusi tentang perjalanan hidup, reframing, overthinking, procrastination, mental...",
    "judul": "Penyesalan Terbesar Anak: Baru Mengerti Pesan Terakhir Ayah Saat Sudah Tiada"
-  },
-  "yt:TaCHpWHmi6M": {
-   "t": "2026-11-20",
-   "hasil": "terbit",
-   "slug": "pemimpin-merasa-paling-benar-ini-bahayanya-menurut-muhammad-ismail",
-   "judul": "Bahaya Terbesar Seorang Pemimpin: Bukan Krisis, Tapi Merasa Paling Benar"
-  },
-  "yt:ZdkEEoNWAhs": {
-   "t": "2026-11-20",
-   "hasil": "terbit",
-   "slug": "sering-overthinking-ini-kata-adjie-santosoputro-soal-menghadapinya",
-   "judul": "Adjie Santosoputro: Cara Menghadapi Overthinking Tanpa Melawannya‼️"
   },
   "yt:ZfWrEdhTzCQ": {
    "t": "2026-12-03",
@@ -1014,6 +1005,10 @@
    "t": "2026-12-02",
    "slug": "standar-halal-indonesia-masuk-rantai-pasok-peluang-baru-umkm"
   },
+  "6b04bdd95ac571009078ed1ac6dbd71680ccaff16a7b52679141f1c2ef3b32d0": {
+   "t": "2026-12-05",
+   "slug": "produk-indikasi-geografis-diekspor-curah-djki-bidik-pasar-premium"
+  },
   "6bca951c7eb3c8b9cd257ccbc4a32436e471aee644109d457f50c8fa087fce9e": {
    "t": "2026-11-24",
    "slug": "aset-tak-berwujud-bisa-buka-akses-pembiayaan-ini-kata-wipo"
@@ -1085,6 +1080,10 @@
   "8c3ae8fd00f5d5498e4ab4fdb11f34795e09d7b939b1f9c9437e9b5f11d8c738": {
    "t": "2026-11-19",
    "slug": "konten-receh-bisa-jadi-aset-ini-kata-leonico-bintangkuri"
+  },
+  "8c8e5e8bcd0da8aff7f186b579341247cec37be0c2c3c87c2f3284379efd8568": {
+   "t": "2026-12-05",
+   "slug": "harbolnas-2026-dibuka-target-transaksi-rp40-triliun"
   },
   "8fbea0b98918e6f2807cdffad1200071a5ae3cee31c32815d8886a759ee78ee4": {
    "t": "2026-12-03",
@@ -1218,6 +1217,10 @@
    "t": "2026-11-28",
    "slug": "curiga-uang-tunai-palsu-ini-langkah-yang-dianjurkan-bank-indonesia"
   },
+  "ca5a6a5ff1e871bb10ad1ad7bbc9ab42c34c79694ea8cc6bba210c7ce91dda49": {
+   "t": "2026-12-05",
+   "slug": "usaha-sering-transfer-ke-banyak-pihak-kenali-3-fitur-bi-fast-ini"
+  },
   "cc1e77a1653a03131957baa88f96a2708cbb9550474d5fcc4af0706bb481885f": {
    "t": "2026-11-22",
    "slug": "mendagri-minta-pemda-gali-potensi-umkm-demi-ekspor-daerah"
@@ -1253,6 +1256,10 @@
   "d9306aebbb5dbba617a311442b5b649b47704df19331a931f550ddbec81be038": {
    "t": "2026-11-25",
    "slug": "sertifikasi-halal-masuk-agenda-pembangunan-lampung-ini-peluang-umkm"
+  },
+  "dbfbc01504bc8b62aefb36fd79666059b9cab1740de0671cde85cb817deb552c": {
+   "t": "2026-12-05",
+   "slug": "maluku-siapkan-perda-ki-pelindungan-merek-umkm-jadi-fokus"
   },
   "dc586dddcb82e8b5cc8dfc1fc0f4a5b02addd4642e7e22f12758feab35485bcb": {
    "t": "2026-12-04",
