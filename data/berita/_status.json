@@ -86,10 +86,10 @@
    "biayaUsd": 0.045599
   },
   "2026-12-06": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.040924
+   "berita": 6,
+   "tips": 1,
+   "evergreen": 3,
+   "biayaUsd": 0.066593
   }
  },
  "kunci": {
@@ -208,6 +208,12 @@
    "slug": "data-usaha-anda-di-sistem-halal-digital-bpjph-perkuat-keamanannya",
    "judul": "BPJPH Gandeng BSSN Perkuat Keamanan Informasi dan Budaya Siber Pegawai"
   },
+  "https://bpjph.halal.go.id/read/bpjph-gandeng-masjid-nasional-al-akbar-percepat-sertifikasi-halal-umk-untuk-perkuat-perlindungan-konsumen-di-jawa-timur": {
+   "t": "2026-12-06",
+   "hasil": "terbit",
+   "slug": "masjid-bisa-percepat-sertifikasi-halal-umk-ini-peluangnya",
+   "judul": "BPJPH Gandeng Masjid Nasional Al-Akbar, Percepat Sertifikasi Halal UMK untuk Perkuat Perlindungan Konsumen di Jawa Timur"
+  },
   "https://bpjph.halal.go.id/read/bpjph-halal-bukan-sekadar-kewajiban-tetapi-tuntutan-pasar-global": {
    "t": "2026-12-02",
    "hasil": "terbit",
@@ -267,6 +273,12 @@
    "hasil": "terbit",
    "slug": "mau-jadi-wirausaha-ini-8-hal-yang-perlu-diketahui",
    "judul": "Keuntungan dan Persiapan Sebelum Memulai Wirausaha"
+  },
+  "https://bpjsketenagakerjaan.go.id/artikel/18971/artikel-apa-itu-pds-ini-cara-agar-perusahaan-aman-dari-kategori-pds.bpjs": {
+   "t": "2026-12-06",
+   "hasil": "terbit",
+   "slug": "cara-usaha-terhindar-dari-kategori-pds-bpjs-ketenagakerjaan",
+   "judul": "Perusahaan Daftar Sebagian (PDS) dan Cara Menghindarinya"
   },
   "https://bpjsketenagakerjaan.go.id/cara-membayar-iuran.html": {
    "t": "2026-11-26",
@@ -485,6 +497,12 @@
    "slug": "resolusi-pbb-ketiga-soal-ekraf-diadopsi-ini-peluang-umkm",
    "judul": "Indonesia Inisiasi Resolusi PBB Ketiga tentang Ekonomi Kreatif"
   },
+  "https://ekraf.go.id/news/kementerian-ekraf-ajak-pelaku-kreatif-gorontalo-tembus-pasar": {
+   "t": "2026-12-06",
+   "hasil": "terbit",
+   "slug": "pelaku-kreatif-gorontalo-diajak-tembus-pasar-nasional",
+   "judul": "Kementerian Ekraf Ajak Pelaku Kreatif Gorontalo Tembus Pasar Nasional"
+  },
   "https://ekraf.go.id/news/kementerian-ekraf-bawa-12-ip-lokal-go-internasional-lewat-jaff-market": {
    "t": "2026-12-01",
    "hasil": "terbit",
@@ -569,6 +587,12 @@
    "hasil": "terbit",
    "slug": "pemerintah-ajak-umkm-pakai-ai-untuk-layani-pelanggan-24-jam",
    "judul": "Pemerintah Ajak Pelaku UMKM Gandeng AI sebagai Asisten Bisnis Digital"
+  },
+  "https://ekraf.go.id/news/ratusan-kreator-muda-adu-inovasi-di-panggung-gimersia-playday": {
+   "t": "2026-12-06",
+   "hasil": "terbit",
+   "slug": "peluang-kreator-gim-lokal-unjuk-karya-di-gimersia-playday-2026",
+   "judul": "Ratusan Kreator Muda Adu Inovasi di Panggung Gimersia Playday Bandung"
   },
   "https://ekraf.go.id/news/santri-fest-2026-hadirkan-ruang-kreativitas-dan-kewirausahaan-bagi-santri": {
    "t": "2026-11-26",
@@ -738,6 +762,12 @@
    "alasan": "model menilai tidak layak: Bahan merupakan episode Podcast Kasisolusi tentang perjalanan hidup, reframing, overthinking, procrastination, mental...",
    "judul": "Penyesalan Terbesar Anak: Baru Mengerti Pesan Terakhir Ayah Saat Sudah Tiada"
   },
+  "yt:AYF9AoMDirI": {
+   "t": "2026-12-06",
+   "hasil": "terbit",
+   "slug": "modal-hp-tanpa-personal-branding-affiliate-rp70-juta-per-bulan",
+   "judul": "Modal HP & Tanpa Personal Branding, Penjualan Affiliate Rp70 Juta/Bulan⁉️Bongkar Triknya di Sini"
+  },
   "yt:ZfWrEdhTzCQ": {
    "t": "2026-12-03",
    "hasil": "ditolak",
@@ -805,6 +835,10 @@
   "0f521d6c34b571e90b3dcebbdbbcbd86dd7540424a2e1cb5325ca5874b324989": {
    "t": "2026-12-04",
    "slug": "pelatihan-upcycling-ekraf-35-penjahit-malang-siap-tembus-ekspor"
+  },
+  "132e0ca2099e10d299236f960718ae54ee24eae5ce5c2b38ae646770eda1526e": {
+   "t": "2026-12-06",
+   "slug": "masjid-bisa-percepat-sertifikasi-halal-umk-ini-peluangnya"
   },
   "1474c3f1760f108bcdbd08d59a33156d43d2f1116c7d6d0c27058d7cf0154808": {
    "t": "2026-12-06",
@@ -918,6 +952,10 @@
    "t": "2026-11-27",
    "slug": "omzet-usaha-membesar-kapan-perlu-dikukuhkan-sebagai-pkp"
   },
+  "48bd7c64620716a662317fd8fa092ab3fd05406e46942cfc526b9551195d15a1": {
+   "t": "2026-12-06",
+   "slug": "modal-hp-tanpa-personal-branding-affiliate-rp70-juta-per-bulan"
+  },
   "49d24bde774f341a706e3db34e0729a25e163510ef0f651e5aac95a361156d18": {
    "t": "2026-11-24",
    "slug": "waspadai-investasi-berjangka-ilegal-bappebti-perkuat-literasi"
@@ -949,6 +987,10 @@
   "4bc45fd3a9d3ea2d25202df7012f594c7c2c67db2d99b7c22cd3fbcb18c642aa": {
    "t": "2026-11-20",
    "slug": "umkm-daerah-bisa-naik-kelas-lewat-program-tiktok-shop-dan-tokopedia"
+  },
+  "4f53060e9304cac8f9208d3f06bf791d3d2a0eb52ddd6c62b0c3fa5cc0a65a5c": {
+   "t": "2026-12-06",
+   "slug": "cara-usaha-terhindar-dari-kategori-pds-bpjs-ketenagakerjaan"
   },
   "4fb4237fc66017aca51f14974aabe2011552c868772428d5a68920e7e16b0506": {
    "t": "2026-12-02",
@@ -1090,6 +1132,10 @@
    "t": "2026-12-04",
    "slug": "50-founder-startup-terpilih-ekraf-tech-summit-2026-perkuat-jejaring"
   },
+  "86f75d3c0d9e250e5e4fc99a8128cf5d4221fd7a38556db2a032b006c824bde5": {
+   "t": "2026-12-06",
+   "slug": "peluang-kreator-gim-lokal-unjuk-karya-di-gimersia-playday-2026"
+  },
   "88f0b0b01875dbbd4575dd7d0a61781724063efa3e2de882308ca642c57c3e01": {
    "t": "2026-11-19",
    "slug": "kokopit-balikpapan-tembus-taiwan-ekspor-perdana-rp138-juta"
@@ -1193,6 +1239,10 @@
   "b4068615670288dbfcb9dc5d130c647ee0a5ad3f629c2b63e66453cd74f7889d": {
    "t": "2026-12-06",
    "slug": "dua-pengakuan-unesco-buka-peluang-ekraf-dan-umkm-ponorogo"
+  },
+  "b4c3b26414ee6d3f902c01ee70255018d89cad52959b6b84028e4f6d5aaa6632": {
+   "t": "2026-12-06",
+   "slug": "pelaku-kreatif-gorontalo-diajak-tembus-pasar-nasional"
   },
   "b52cf4a436a6982bb1d1b28760553a8de327d4eedc2c0fe10aaa9987652993d2": {
    "t": "2026-11-17",
