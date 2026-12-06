@@ -1,0 +1,93 @@
+{
+  "slug": "qris-tuntas-tarik-tunai-transfer-dan-setor-tunai-begini-caranya",
+  "title": "QRIS TUNTAS: Tarik Tunai, Transfer, dan Setor Tunai, Begini Caranya",
+  "dek": "Bank Indonesia mengembangkan fitur QRIS TUNTAS yang memungkinkan tarik tunai, transfer, dan setor tunai dengan memindai QRIS. Fitur ini menawarkan biaya lebih murah dan mendukung inklusi keuangan.",
+  "kanal": "keuangan",
+  "date": "2026-12-06",
+  "dibuat": "2026-12-06T11:01:07+07:00",
+  "jenis": "evergreen",
+  "otomatis": true,
+  "kunci": "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Tuntas/default.aspx",
+  "img": "/assets/berita/qris-tuntas-tarik-tunai-transfer-dan-setor-tunai-begini-caranya.webp",
+  "imgAlt": "Ilustrasi pola kotak dan garis biru putih yang menggambarkan konektivitas digital.",
+  "foto": "Ilustrasi AI",
+  "takeaways": [
+    "QRIS TUNTAS memungkinkan tarik tunai, transfer, dan setor tunai dengan memindai QRIS di ATM, CDM, atau agen.",
+    "Biaya transaksi QRIS TUNTAS lebih murah dibandingkan layanan serupa, dengan tarif mulai Rp2.000 hingga Rp6.500 per transaksi.",
+    "Pelaku usaha dapat memanfaatkan QRIS TUNTAS untuk memperluas akses keuangan, termasuk menjadi agen bagi masyarakat di daerah pelosok."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Menurut laman resmi Bank Indonesia, QRIS TUNTAS adalah fitur pengembangan QRIS yang memungkinkan pengguna melakukan transfer dana antarpengguna QRIS, tarik tunai, dan setor tunai. Layanan ini dapat digunakan di ATM, Cash Deposit Machine (CDM), atau agen QRIS TUNTAS dengan memindai QRIS melalui aplikasi pembayaran. QRIS TUNTAS terinterkoneksi antar Penyedia Jasa Pembayaran (PJP) bank dan lembaga selain bank."
+    },
+    {
+      "type": "h2",
+      "text": "1. Apa itu QRIS TUNTAS"
+    },
+    {
+      "type": "p",
+      "text": "Bank Indonesia menjelaskan bahwa QRIS TUNTAS dikembangkan untuk mendukung inklusi ekonomi dan keuangan digital, khususnya bagi unbanked dan underserved people. Fitur ini juga bertujuan memastikan efisiensi di sisi pengguna dan merchant serta efektivitas penyelenggaraan layanan oleh industri. Selain itu, QRIS TUNTAS mengakomodasi interkoneksi dan interoperabilitas bank dan lembaga selain bank dalam memfasilitasi akun simpanan bank dan uang elektronik server-based."
+    },
+    {
+      "type": "quote",
+      "text": "QRIS TUNTAS merupakan salah satu pengembangan inovasi fitur QRIS untuk mendukung inklusi ekonomi dan keuangan digital yang memungkinkan pengguna untuk dapat melakukan transfer dana antarpengguna QRIS, serta tarik tunai dan setor tunai di Anjungan Tunai Mandiri (ATM)/Cash Deposit Machine (CDM) atau agen QRIS TUNTAS dengan cara memindai QRIS menggunakan aplikasi pembayaran secara terinterkoneksi antar Penyedia Jasa Pembayaran (PJP) Bank dan Lembaga Selain Bank."
+    },
+    {
+      "type": "h2",
+      "text": "2. Fitur tarik tunai, transfer, dan setor tunai"
+    },
+    {
+      "type": "p",
+      "text": "QRIS TUNTAS memiliki fitur tarik tunai, transfer, dan setor tunai. Pertama, fitur tarik tunai. Pengguna dapat menarik uang melalui ATM atau agen QRIS TUNTAS dengan memindai QRIS pada terminal ATM atau merchant QRIS yang menjadi agen. Kedua, fitur transfer. Pengguna dapat mentransfer dana dengan memindai QRIS milik penerima, baik antar PJP bank maupun antar PJP bank dan PJP lembaga selain bank. Ketiga, fitur setor tunai. Pengguna dapat menyetor uang di terminal ATM, CDM, atau agen QRIS TUNTAS dengan menampilkan QRIS pengguna untuk dipindai agen, atau memindai QRIS di terminal."
+    },
+    {
+      "type": "h2",
+      "text": "3. Sumber dana dan syarat pengguna"
+    },
+    {
+      "type": "p",
+      "text": "QRIS TUNTAS dapat ditransaksikan menggunakan sumber dana berupa akun simpanan bank maupun uang elektronik server-based. Fitur ini dilengkapi notifikasi bagi pengguna. Menurut Bank Indonesia, pengguna akun uang elektronik server-based perlu memastikan akun yang digunakan telah berstatus teregistrasi dengan identitas pengguna yang valid. Pengguna juga harus memiliki akun sumber dana pada PJP QRIS TUNTAS."
+    },
+    {
+      "type": "h2",
+      "text": "4. Biaya transaksi QRIS TUNTAS"
+    },
+    {
+      "type": "p",
+      "text": "Bank Indonesia menetapkan biaya tarik tunai QRIS TUNTAS sebesar Rp6.500 per transaksi untuk transaksi on us (intra PJP) melalui agen, dan transaksi off us (antar PJP). Transaksi on us via ATM tidak dikenakan biaya. Biaya ini lebih murah dibandingkan biaya tarik tunai off us di ATM yang sebesar Rp7.500 atau tarik tunai melalui agen yang berkisar Rp10.000 hingga Rp20.000. Biaya transfer QRIS TUNTAS sebesar Rp2.500 per transaksi. Namun, untuk transaksi dengan nominal sampai dengan Rp100 ribu dikenakan biaya Rp2.000 per transaksi. Biaya ini dikenakan untuk transaksi off us, sedangkan transaksi on us tidak dikenakan biaya. Biaya setor tunai QRIS TUNTAS sebesar Rp5.000 per transaksi untuk transaksi on us melalui agen, dan transaksi off us. Transaksi on us via ATM tidak dikenakan biaya. Biaya ini lebih murah dibandingkan setor tunai melalui agen yang berkisar Rp10.000 hingga Rp20.000."
+    },
+    {
+      "type": "h2",
+      "text": "5. Batas nominal dan jadwal implementasi"
+    },
+    {
+      "type": "p",
+      "text": "Batas nominal transaksi QRIS TUNTAS mengikuti kebijakan batas nominal transaksi QRIS yang berlaku. Saat ini batas nominal transaksi QRIS adalah Rp10 juta per transaksi. Implementasi QRIS TUNTAS bagi PJP yang siap dilakukan secepat-cepatnya 1 September 2023 dan selambat-lambatnya 30 November 2023. Peluncuran QRIS TUNTAS melalui uji coba oleh industri dalam Ruang Uji Coba Inovasi Teknologi Sistem Pembayaran Bank Indonesia. Peserta uji coba terdiri dari 16 Penyedia Jasa Pembayaran dan Penyelenggara Infrastruktur Sistem Pembayaran."
+    },
+    {
+      "type": "h2",
+      "text": "6. Manfaat untuk pelaku usaha dan masyarakat kecil"
+    },
+    {
+      "type": "p",
+      "text": "QRIS TUNTAS dapat mendukung aktivitas perekonomian dengan mendorong inklusi melalui perluasan akses tarik tunai, transfer, dan setor tunai secara lebih cepat, mudah, murah, aman, dan andal. Jangkauannya ke seluruh wilayah Indonesia, termasuk daerah pelosok atau wilayah Terdepan, Terluar, dan Terpencil (3T). Bagi pelaku usaha, QRIS TUNTAS dapat dimanfaatkan untuk memperluas layanan keuangan. Misalnya, pekerja harian seperti buruh lepas atau pengemudi ojek online yang belum memiliki rekening bank dapat mentransfer dana dari pendapatan yang diterima dengan uang elektronik server-based kepada keluarganya di desa. Masyarakat di pedesaan yang jauh dari kantor cabang bank atau ATM dapat melakukan tarik tunai atau setor tunai di agen QRIS TUNTAS dengan biaya murah."
+    },
+    {
+      "type": "h2",
+      "text": "Yang perlu disiapkan pelaku usaha"
+    },
+    {
+      "type": "p",
+      "text": "Bagi pelaku usaha yang ingin memanfaatkan QRIS TUNTAS, pastikan memiliki akun simpanan bank atau uang elektronik server-based pada PJP QRIS TUNTAS. Jika menggunakan uang elektronik server-based, pastikan akun telah teregistrasi dengan identitas yang valid. Pelaku usaha juga dapat mempertimbangkan menjadi agen QRIS TUNTAS jika memenuhi persyaratan. Untuk informasi terbaru mengenai syarat, biaya, dan ketersediaan fitur, selalu cek laman resmi Bank Indonesia. Ketentuan dan syarat dapat berubah sewaktu-waktu."
+    }
+  ],
+  "sumber": [
+    {
+      "label": "Bank Indonesia (bi.go.id): QRIS Tuntas untuk Tarik Tunai, Transfer, dan Setor Tunai",
+      "url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Tuntas/default.aspx"
+    }
+  ],
+  "penulis": "deepseek/deepseek-v4.1-flash",
+  "ilustrasi": "openai:gpt-image-2.6-flare"
+}

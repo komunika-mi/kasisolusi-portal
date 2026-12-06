@@ -2,11 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-21": {
-   "berita": 6,
-   "tips": 0,
-   "biayaUsd": 0.037365
-  },
   "2026-11-22": {
    "berita": 6,
    "tips": 0,
@@ -89,6 +84,12 @@
    "tips": 0,
    "evergreen": 3,
    "biayaUsd": 0.045599
+  },
+  "2026-12-06": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 2,
+   "biayaUsd": 0.040924
   }
  },
  "kunci": {
@@ -146,6 +147,12 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (19% untaian 8 kata sama, terpanjang 50 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "QRIS TAP, Membayar Cukup dengan Menempelkan Ponsel"
+  },
+  "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Tuntas/default.aspx": {
+   "t": "2026-12-06",
+   "hasil": "terbit",
+   "slug": "qris-tuntas-tarik-tunai-transfer-dan-setor-tunai-begini-caranya",
+   "judul": "QRIS Tuntas untuk Tarik Tunai, Transfer, dan Setor Tunai"
   },
   "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx": {
    "t": "2026-11-26",
@@ -321,12 +328,6 @@
    "alasan": "model menilai tidak layak: Topik bahan sama dengan artikel Kasisolusi yang sudah terbit, yaitu skema pembiayaan UMKM berbasis kekayaan...",
    "judul": "DJKI Perkuat Sinergi Lintas Kementerian dan Perbankan untuk Dorong Pembiayaan UMK Berbasis Kekayaan Intelektual"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-rekomendasikan-penutupan-situs-pelanggar-merek-pi-kang-shuang": {
-   "t": "2026-11-21",
-   "hasil": "terbit",
-   "slug": "reseller-resmi-tak-perlu-takut-djki-verifikasi-sebelum-tutup-situs",
-   "judul": "DJKI Rekomendasikan Penutupan Situs Pelanggar Merek Pi Kang Shuang"
-  },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-susun-target-pnbp-2028-optimalkan-potensi-layanan-kekayaan-intelektual": {
    "t": "2026-12-01",
    "hasil": "terbit",
@@ -381,6 +382,12 @@
    "slug": "mau-catatkan-hak-cipta-ini-dokumen-dan-langkah-resminya",
    "judul": "Dokumen dan Langkah Mencatatkan Hak Cipta"
   },
+  "https://dgip.go.id/menu-utama/indikasi-geografis/pengenalan": {
+   "t": "2026-12-06",
+   "hasil": "terbit",
+   "slug": "jarang-diketahui-indikasi-geografis-bisa-lindungi-produk-khas-daerah",
+   "judul": "Mengenal Indikasi Geografis untuk Produk Khas Daerah"
+  },
   "https://dgip.go.id/menu-utama/merek/biaya": {
    "t": "2026-11-25",
    "hasil": "terbit",
@@ -417,11 +424,11 @@
    "slug": "harbolnas-2026-dibuka-target-transaksi-rp40-triliun",
    "judul": "Dukung Daya Beli Masyarakat dan Perluas Pasar Produk Lokal, Harbolnas 2026 Resmi Dibuka dengan Target Transaksi Rp40 Triliun"
   },
-  "https://ekraf.go.id/news/aktivasi-creative-hub-jimbaran-hub-bali-dukung-ekosistem-kreatif-daerah-berdaya": {
-   "t": "2026-11-21",
+  "https://ekon.go.id/publikasi/detail/7287/dua-pengakuan-unesco-perkuat-reog-ponorogo-sebagai-penggerak-ekonomi-kreatif-dan-pariwisata-daerah": {
+   "t": "2026-12-06",
    "hasil": "terbit",
-   "slug": "pelaku-ekraf-bali-dapat-tujuh-program-di-creative-hub-jimbaran",
-   "judul": "Aktivasi Creative Hub Jimbaran Hub Bali: Dukung Ekosistem Kreatif Daerah Berdaya Saing"
+   "slug": "dua-pengakuan-unesco-buka-peluang-ekraf-dan-umkm-ponorogo",
+   "judul": "Dua Pengakuan UNESCO Perkuat Reog Ponorogo sebagai Penggerak Ekonomi Kreatif dan Pariwisata Daerah"
   },
   "https://ekraf.go.id/news/aktivasi-desa-kreatif-kementerian-ekraf-gelombang-baru-kuliner-dari": {
    "t": "2026-11-28",
@@ -429,11 +436,11 @@
    "slug": "kuliner-sabang-naik-kelas-ekraf-latih-olahan-pangan-lokal",
    "judul": "Aktivasi Desa Kreatif Kementerian Ekraf, Gelombang Baru Kuliner dari Sabang"
   },
-  "https://ekraf.go.id/news/aktivasi-desa-kreatif-sanur-kembangkan-talenta-dan-usaha": {
-   "t": "2026-11-21",
+  "https://ekraf.go.id/news/animasi-desa-timun-dan-tankgo-tembus-pasar-global-lewat-ajang-atf-2026-di": {
+   "t": "2026-12-06",
    "hasil": "terbit",
-   "slug": "pelatihan-desa-kreatif-sanur-talenta-media-dan-kuliner-naik-kelas",
-   "judul": "Aktivasi Desa Kreatif Sanur Kembangkan Talenta dan Usaha Lokal"
+   "slug": "peluang-pelaku-animasi-tembus-pasar-global-di-atf-2026-singapura",
+   "judul": "Animasi Desa Timun dan TankGO! Tembus Pasar Global Lewat Ajang ATF 2026 di Singapura"
   },
   "https://ekraf.go.id/news/cerita-para-kreator-muda-bali-ubah-hobi-jadi-peluang-ekonomi": {
    "t": "2026-11-23",
@@ -478,12 +485,6 @@
    "slug": "resolusi-pbb-ketiga-soal-ekraf-diadopsi-ini-peluang-umkm",
    "judul": "Indonesia Inisiasi Resolusi PBB Ketiga tentang Ekonomi Kreatif"
   },
-  "https://ekraf.go.id/news/inisiatif-creafin-perluas-akses-permodalan-pelaku-usaha-ekraf-di": {
-   "t": "2026-11-21",
-   "hasil": "terbit",
-   "slug": "cari-modal-usaha-kreatif-creafin-di-denpasar-buka-jalannya",
-   "judul": "Inisiatif CreaFIN Perluas Akses Permodalan Pelaku Usaha Ekraf di Bali"
-  },
   "https://ekraf.go.id/news/kementerian-ekraf-bawa-12-ip-lokal-go-internasional-lewat-jaff-market": {
    "t": "2026-12-01",
    "hasil": "terbit",
@@ -495,12 +496,6 @@
    "hasil": "terbit",
    "slug": "modal-usaha-kreatif-lewat-crowdfunding-syariah-ekraf-buka-akses",
    "judul": "Kementerian Ekraf Buka Akses Pendanaan Berbasis Crowdfunding lewat AKSES 2026"
-  },
-  "https://ekraf.go.id/news/kementerian-ekraf-dan-hipmi-perkuat-wirausaha-kreatif-di": {
-   "t": "2026-11-21",
-   "hasil": "terbit",
-   "slug": "wirausaha-kreatif-daerah-dapat-ruang-lewat-sinergi-ekraf-dan-hipmi",
-   "judul": "Kementerian Ekraf dan HIPMI Perkuat Wirausaha Kreatif di Daerah"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-dongkrak-nilai-jual-fesyen-daur-ulang-di": {
    "t": "2026-12-04",
@@ -623,6 +618,12 @@
    "slug": "ai-dipakai-jualan-online-pelaku-usaha-wajib-beri-tahu-konsumen",
    "judul": "Indonesia Dorong Tata Kelola AI yang Berorientasi Perlindungan Konsumen"
   },
+  "https://kemendag.go.id/berita/siaran-pers/keberlanjutan-jadi-peluang-strategis-ekspor-indonesia": {
+   "t": "2026-12-06",
+   "hasil": "terbit",
+   "slug": "tren-keberlanjutan-buka-peluang-ekspor-ini-produk-yang-dilirik",
+   "judul": "Keberlanjutan Jadi Peluang Strategis Ekspor Indonesia"
+  },
   "https://kemendag.go.id/berita/siaran-pers/kemendag-buka-peluang-ekspor-jasa-manajemen-fasilitas-ke-pasar-teluk": {
    "t": "2026-11-26",
    "hasil": "terbit",
@@ -635,12 +636,6 @@
    "alasan": "model menilai tidak layak: Topik bahan ini sudah pernah dibahas Kasisolusi dalam artikel berjudul \"Peluang UMKM Tembus Pasar Global Lewat Sinergi...",
    "judul": "Kemendag dan Bank Indonesia Terus Memperkuat Sinergi Mengembangkan UMKM"
   },
-  "https://kemendag.go.id/berita/siaran-pers/kemendag-dorong-umkm-pangan-olahan-go-global-lewat-bimtek-citra-produk-ekspor": {
-   "t": "2026-11-21",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (22% untaian 8 kata sama, terpanjang 48 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "Kemendag Dorong UMKM Pangan Olahan Go Global Lewat Bimtek Citra Produk Ekspor"
-  },
   "https://kemendag.go.id/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027": {
    "t": "2026-11-26",
    "hasil": "terbit",
@@ -652,12 +647,6 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (21% untaian 8 kata sama, terpanjang 41 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Penguatan Perlindungan Konsumen Ciptakan Perdagangan Berdaya Saing"
-  },
-  "https://liputan6.com/bisnis/read/8339748/pengusaha-muda-bakal-dapat-akses-kur-perumahan": {
-   "t": "2026-11-21",
-   "hasil": "terbit",
-   "slug": "butuh-modal-jadi-kontraktor-kur-perumahan-buka-akses-untuk-umkm",
-   "judul": "Pengusaha Muda Bakal Dapat Akses KUR Perumahan"
   },
   "https://liputan6.com/bisnis/read/8339926/ieu-cepa-kuota-ekspor-cpo-bebas-bea-meningkat-dokumen-umkm-lebih-mudah": {
    "t": "2026-11-22",
@@ -682,12 +671,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Topik BAHAN sudah dibahas di artikel Kasisolusi yang terbit: Mau Ajukan Dana Bergulir LPDB? Cek Syarat Koperasi Ini.",
    "judul": "Tanya Jawab Pembiayaan Dana Bergulir LPDB"
-  },
-  "https://pajak.go.id/id/siaran-pers/gandeng-hipmi-sulsel-kanwil-djp-sulselbartra-sosialiasikan-kebijakan-penghapusan-sanksi": {
-   "t": "2026-11-21",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik BAHAN sudah pernah dibahas Kasisolusi lewat artikel \"Sanksi Pajak Bisa Dihapus 100 Persen, Tenggat 31 Desember...",
-   "judul": "Gandeng HIPMI Sulsel, Kanwil DJP Sulselbartra Sosialiasikan Kebijakan Penghapusan Sanksi Administrasi Perpajakan kepada Pengusaha Muda di Kota Makassar"
   },
   "https://pajak.go.id/id/siaran-pers/pajak-jaktim-undang-sektor-keuangan-sikapi-aturan-terbaru": {
    "t": "2026-11-27",
@@ -811,6 +794,10 @@
    "t": "2026-11-22",
    "slug": "petani-dan-umkm-bisa-jualan-ke-eropa-lewat-ieu-cepa"
   },
+  "0b68551b8dee3de93a253f47583e780190606ef7ed6e2abca9adabafc9e8b441": {
+   "t": "2026-12-06",
+   "slug": "qris-tuntas-tarik-tunai-transfer-dan-setor-tunai-begini-caranya"
+  },
   "0d4b3fc403ff3e524df05f94c18bb287420732113e335c1a6a20fab83cb2ba97": {
    "t": "2026-11-25",
    "slug": "mau-ajukan-dana-bergulir-lpdb-cek-syarat-koperasi-ini"
@@ -818,6 +805,10 @@
   "0f521d6c34b571e90b3dcebbdbbcbd86dd7540424a2e1cb5325ca5874b324989": {
    "t": "2026-12-04",
    "slug": "pelatihan-upcycling-ekraf-35-penjahit-malang-siap-tembus-ekspor"
+  },
+  "1474c3f1760f108bcdbd08d59a33156d43d2f1116c7d6d0c27058d7cf0154808": {
+   "t": "2026-12-06",
+   "slug": "peluang-pelaku-animasi-tembus-pasar-global-di-atf-2026-singapura"
   },
   "1529ad47cd8d864cafdc3591e940e339ca80f783a9037e55064f861e9e8ce7db": {
    "t": "2026-11-27",
@@ -1079,6 +1070,10 @@
    "t": "2026-11-20",
    "slug": "ekraf-jajaki-kolaborasi-talenta-kreatif-pelajar-ini-peluangnya"
   },
+  "7fc623d5be5d19692c218b43161e28060f1c7b85d373cadad83f88cd938b9557": {
+   "t": "2026-12-06",
+   "slug": "jarang-diketahui-indikasi-geografis-bisa-lindungi-produk-khas-daerah"
+  },
   "820328414d864cfc3ffbee4e692783db22fd288aa3b9732be5c553c0001cb000": {
    "t": "2026-11-17",
    "slug": "jualan-makanan-mengandung-babi-ini-aturan-keterangan-tidak-halal"
@@ -1114,6 +1109,10 @@
   "901e1941a895473907692b0b610fa35ddac7fa9f05420485424532aa3add5409": {
    "t": "2026-11-22",
    "slug": "ekspor-umkm-lebih-mudah-dokumen-bisa-diurus-sendiri"
+  },
+  "90fa768bd069c8fcbecb1b55ceeae434fbb756ed76401b1ba76f775398545bdb": {
+   "t": "2026-12-06",
+   "slug": "tren-keberlanjutan-buka-peluang-ekspor-ini-produk-yang-dilirik"
   },
   "93756ae61105dd5493c75bebe97b00e3f53489ccc71f833b30930778a7cb6647": {
    "t": "2026-11-20",
@@ -1190,6 +1189,10 @@
   "af6e087c42f2e131653458d836f870d2873e1f465f2f5bd19d4745fae9a6d918": {
    "t": "2026-11-20",
    "slug": "pelaku-gim-papan-dan-film-lokal-bali-dapat-pelatihan-desa-kreatif"
+  },
+  "b4068615670288dbfcb9dc5d130c647ee0a5ad3f629c2b63e66453cd74f7889d": {
+   "t": "2026-12-06",
+   "slug": "dua-pengakuan-unesco-buka-peluang-ekraf-dan-umkm-ponorogo"
   },
   "b52cf4a436a6982bb1d1b28760553a8de327d4eedc2c0fe10aaa9987652993d2": {
    "t": "2026-11-17",
