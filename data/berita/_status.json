@@ -2,11 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-22": {
-   "berita": 6,
-   "tips": 0,
-   "biayaUsd": 0.057133
-  },
   "2026-11-23": {
    "berita": 3,
    "tips": 1,
@@ -90,6 +85,12 @@
    "tips": 1,
    "evergreen": 3,
    "biayaUsd": 0.066593
+  },
+  "2026-12-07": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 2,
+   "biayaUsd": 0.070516
   }
  },
  "kunci": {
@@ -274,6 +275,12 @@
    "slug": "mau-jadi-wirausaha-ini-8-hal-yang-perlu-diketahui",
    "judul": "Keuntungan dan Persiapan Sebelum Memulai Wirausaha"
   },
+  "https://bpjsketenagakerjaan.go.id/artikel/18623/artikel-telat-bayar-bpjs-ketenagakerjaan,-harus-bagaimana-ya": {
+   "t": "2026-12-07",
+   "hasil": "terbit",
+   "slug": "telat-bayar-iuran-bpjs-ketenagakerjaan-ini-tahapan-dan-sanksinya",
+   "judul": "Denda dan Sanksi bagi Perusahaan yang Telat Membayar Iuran"
+  },
   "https://bpjsketenagakerjaan.go.id/artikel/18971/artikel-apa-itu-pds-ini-cara-agar-perusahaan-aman-dari-kategori-pds.bpjs": {
    "t": "2026-12-06",
    "hasil": "terbit",
@@ -291,18 +298,6 @@
    "hasil": "terbit",
    "slug": "mau-daftarkan-usaha-dan-pekerja-ke-bpjs-ketenagakerjaan-ini-caranya",
    "judul": "Cara Mendaftar Peserta BPJS Ketenagakerjaan"
-  },
-  "https://cnbcindonesia.com/news/20261121180754-4-787207/genjot-ekonomi-daerah-mendagri-imbau-pemda-lakukan-ini": {
-   "t": "2026-11-22",
-   "hasil": "terbit",
-   "slug": "mendagri-minta-pemda-gali-potensi-umkm-demi-ekspor-daerah",
-   "judul": "Genjot Ekonomi Daerah, Mendagri Imbau Pemda Lakukan ini!"
-  },
-  "https://cnbcindonesia.com/news/20261122141021-4-787313/tak-cuma-korporasi-petani-umkm-ri-bisa-jualan-ke-eropa": {
-   "t": "2026-11-22",
-   "hasil": "terbit",
-   "slug": "petani-dan-umkm-bisa-jualan-ke-eropa-lewat-ieu-cepa",
-   "judul": "Tak Cuma Korporasi, Petani-UMKM RI Bisa Jualan ke Eropa"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/bukan-sekadar-pelindungan-wipo-dorong-pemanfaatan-kekayaan-intelektual-sebagai-aset-pembiayaan": {
    "t": "2026-11-24",
@@ -369,6 +364,12 @@
    "hasil": "terbit",
    "slug": "maluku-siapkan-perda-ki-pelindungan-merek-umkm-jadi-fokus",
    "judul": "Perda Kekayaan Intelektual di Maluku Ditargetkan Rampung 2027"
+  },
+  "https://dgip.go.id/faq/daftar-faq/hak-cipta/Hc-umum": {
+   "t": "2026-12-07",
+   "hasil": "terbit",
+   "slug": "ciptaan-apa-saja-yang-dilindungi-hak-cipta-dan-berapa-lama",
+   "judul": "Tanya Jawab Seputar Perlindungan Hak Cipta"
   },
   "https://dgip.go.id/menu-utama/desain-industri/pengenalan": {
    "t": "2026-12-03",
@@ -484,12 +485,24 @@
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (17% untaian 8 kata sama, terpanjang 53 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "IDE.IND Culinary Showcase dan Workshop Angkat Kuliner Lampung Naik Kelas"
   },
+  "https://ekraf.go.id/news/indonesia-bidik-investor-global-lewat-gerbang-new-asia-forum": {
+   "t": "2026-12-07",
+   "hasil": "terbit",
+   "slug": "peluang-pelaku-ekraf-bertemu-investor-global-di-new-asia-forum-2026",
+   "judul": "Indonesia Bidik Investor Global Lewat Gerbang New Asia Forum 2026"
+  },
   "https://ekraf.go.id/news/indonesia-debut-di-atf-2026-singapura-bawa-konten-lokal-tembus": {
    "t": "2026-12-05",
    "hasil": "gagal",
    "alasan": "OpenRouter: balasan kosong",
    "judul": "Indonesia Debut di ATF 2026 Singapura, Bawa Konten Lokal Tembus Asia",
    "coba": 1
+  },
+  "https://ekraf.go.id/news/indonesia-gelar-fia-rallycross-2026-pacu-ekosistem-modifikasi": {
+   "t": "2026-12-07",
+   "hasil": "terbit",
+   "slug": "debut-fia-rallycross-2026-bengkel-modifikasi-bisa-naik-kelas",
+   "judul": "Indonesia Gelar FIA Rallycross 2026, Pacu Ekosistem Modifikasi Otomotif"
   },
   "https://ekraf.go.id/news/indonesia-inisiasi-resolusi-pbb-ketiga-tentang-ekonomi": {
    "t": "2026-11-29",
@@ -545,11 +558,17 @@
    "slug": "ekraf-kawal-showcase-blue-peluang-baru-pekerja-kreatif",
    "judul": "Kementerian Ekraf Kawal Kolaborasi Ade Govinda dan Gloria di Showcase Blue"
   },
-  "https://ekraf.go.id/news/langkah-lima-jenama-fesyen-binaan-ekraf-dalam-road-to-in2motionfest-x": {
-   "t": "2026-11-22",
+  "https://ekraf.go.id/news/kementerian-ekraf-pacu-inovasi-ip-radio-padang-demi-perluas-jangkauan": {
+   "t": "2026-12-07",
    "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (9% untaian 8 kata sama, terpanjang 36 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "Langkah Lima Jenama Fesyen Binaan Ekraf dalam Road to IN2MOTIONFEST X JMFW"
+   "alasan": "gagal penjaga dua kali: paragraf 19: kata tidak baku \"buat\"; pakai kata baku (menunggu, memberi, bertanya, supaya, untuk, hanya, membuat)",
+   "judul": "Kementerian Ekraf Pacu Inovasi IP Radio Padang demi Perluas Jangkauan Pasar"
+  },
+  "https://ekraf.go.id/news/kementerian-ekraf-pertemukan-pemerintah-dan-pelaku-industri-periklanan-jelang-iabf": {
+   "t": "2026-12-07",
+   "hasil": "terbit",
+   "slug": "regulasi-hingga-pajak-iklan-dibahas-di-road-to-iabf-2026",
+   "judul": "Kementerian Ekraf Pertemukan Pemerintah dan Pelaku Industri Periklanan Jelang IABF 2026"
   },
   "https://ekraf.go.id/news/menteri-ekraf-ajak-santri-aceh-jaya-jadi-kreator-masa": {
    "t": "2026-11-27",
@@ -564,23 +583,11 @@
    "judul": "Menteri Ekraf Gandeng Universitas Teuku Umar Kembangkan Ekosistem Ekonomi Kreatif Aceh",
    "coba": 1
   },
-  "https://ekraf.go.id/news/menteri-ekraf-kawal-implementasi-riset-blockchain-untuk-pelaku-ekonomi": {
-   "t": "2026-11-22",
-   "hasil": "terbit",
-   "slug": "ekraf-kawal-riset-blockchain-untuk-lindungi-karya-kreator",
-   "judul": "Menteri Ekraf Kawal Implementasi Riset Blockchain untuk Pelaku Ekonomi Kreatif"
-  },
   "https://ekraf.go.id/news/menteri-ekraf-musik-hyperlocal-punya-nilai": {
    "t": "2026-11-28",
    "hasil": "terbit",
    "slug": "ekraf-dorong-musik-daerah-jadi-sumber-pendapatan-ini-kata-menteri",
    "judul": "Menteri Ekraf: Musik \"Hyperlocal\" Punya Nilai Ekonomi"
-  },
-  "https://ekraf.go.id/news/menteri-ekraf-perluas-akses-pasar-produk-kreatif-indonesia-di-arab": {
-   "t": "2026-11-22",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (57% untaian 8 kata sama, terpanjang 61 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "Menteri Ekraf Perluas Akses Pasar Produk Kreatif Indonesia di Arab Saudi"
   },
   "https://ekraf.go.id/news/pemerintah-ajak-pelaku-umkm-gandeng-ai-sebagai-asisten-bisnis": {
    "t": "2026-11-26",
@@ -606,23 +613,17 @@
    "slug": "jago-masak-tidak-cukup-50-pelaku-kuliner-malang-dibekali-ilmu-bisnis",
    "judul": "Tak Cukup Jago Masak, Pelaku Kuliner Malang Dibekali Ilmu Bisnis Ekraf"
   },
-  "https://ekraf.go.id/news/terminal-3-bandara-soetta-disulap-jadi-etalase-16-jenama": {
-   "t": "2026-11-22",
-   "hasil": "terbit",
-   "slug": "16-jenama-lokal-tampil-di-bandara-soetta-ini-peluang-pelaku-ekraf",
-   "judul": "Terminal 3 Bandara Soetta Disulap Jadi Etalase 16 Jenama Lokal"
+  "https://ekraf.go.id/news/ubah-vokal-jadi-nilai-ekonomi-20-finalis-wvi-2026-siap-terjun-ke-pasar": {
+   "t": "2026-12-07",
+   "hasil": "ditolak",
+   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (24% untaian 8 kata sama, terpanjang 48 kata); tulis ulang dengan kata-kata sendiri",
+   "judul": "Ubah Vokal Jadi Nilai Ekonomi, 20 Finalis WVI 2026 Siap Terjun ke Pasar Global"
   },
   "https://ekraf.go.id/news/wamen-ekraf-inovasi-dan-kolaborasi-kunci-jenama-indonesia-bersaing-di-pasar": {
    "t": "2026-11-29",
    "hasil": "terbit",
    "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya",
    "judul": "Wamen Ekraf: Inovasi dan Kolaborasi Kunci Jenama Indonesia Bersaing di Pasar Global"
-  },
-  "https://finance.detik.com/berita-ekonomi-bisnis/d-8762325/hipmi-usul-plafon-kur-naik-jadi-rp-2-m": {
-   "t": "2026-11-22",
-   "hasil": "terbit",
-   "slug": "ingin-plafon-kur-lebih-besar-hipmi-usul-naik-jadi-rp-2-miliar",
-   "judul": "HIPMI Usul Plafon KUR Naik Jadi Rp 2 M"
   },
   "https://kemendag.go.id/berita/siaran-pers/bappebti-perkuat-perlindungan-masyarakat-dan-dorong-penerapan-pph-final": {
    "t": "2026-11-24",
@@ -671,18 +672,6 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (21% untaian 8 kata sama, terpanjang 41 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Penguatan Perlindungan Konsumen Ciptakan Perdagangan Berdaya Saing"
-  },
-  "https://liputan6.com/bisnis/read/8339926/ieu-cepa-kuota-ekspor-cpo-bebas-bea-meningkat-dokumen-umkm-lebih-mudah": {
-   "t": "2026-11-22",
-   "hasil": "terbit",
-   "slug": "ekspor-umkm-lebih-mudah-dokumen-bisa-diurus-sendiri",
-   "judul": "IEU-CEPA: Kuota Ekspor CPO Bebas Bea Meningkat, Dokumen UMKM Lebih Mudah"
-  },
-  "https://liputan6.com/bisnis/read/8339997/pnm-realisasikan-pembiayaan-mekaar-bunga-8-di-yogyakarta-bantu-perempuan-kembangkan-usaha": {
-   "t": "2026-11-22",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik BAHAN sudah pernah dibahas Kasisolusi dalam artikel berjudul 'Biaya Pembiayaan Mekaar Turun Jadi 8 Persen, Modal...",
-   "judul": "PNM Realisasikan Pembiayaan Mekaar Bunga 8% di Yogyakarta, Bantu Perempuan Kembangkan Usaha"
   },
   "https://lpdb.go.id/alur-proses": {
    "t": "2026-11-25",
@@ -743,6 +732,12 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Isi BAHAN hanya siaran pers penghargaan tata kelola perusahaan (Annual Report Award 2025) yang diterima PT Permodalan...",
    "judul": "PNM Raih Annual Report Award 2025, Perkuat Komitmen Transparansi dan Tata Kelola Perusahaan"
+  },
+  "https://pnm.co.id/berita/pnm-raih-penghargaan-asean-corporate-reputation-leadership-dalam-apcr-2026": {
+   "t": "2026-12-07",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: Topiknya sama dengan artikel Kasisolusi yang sudah terbit, yaitu penghargaan yang diterima PNM atas pendampingan usaha...",
+   "judul": "PNM Raih Penghargaan ASEAN Corporate Reputation Leadership dalam APCR 2026"
   },
   "https://pnm.co.id/berita/pnm-raih-penghargaan-gold-rating-dari-assrat-2026": {
    "t": "2026-11-30",
@@ -836,6 +831,10 @@
    "t": "2026-12-04",
    "slug": "pelatihan-upcycling-ekraf-35-penjahit-malang-siap-tembus-ekspor"
   },
+  "111fed7d908fe2e5587a0809d6e548d52f9e3f98661199a6af2955cb4e4313da": {
+   "t": "2026-12-07",
+   "slug": "telat-bayar-iuran-bpjs-ketenagakerjaan-ini-tahapan-dan-sanksinya"
+  },
   "132e0ca2099e10d299236f960718ae54ee24eae5ce5c2b38ae646770eda1526e": {
    "t": "2026-12-06",
    "slug": "masjid-bisa-percepat-sertifikasi-halal-umk-ini-peluangnya"
@@ -883,6 +882,14 @@
   "27a01b1025b4796a150b4ee3b952c238e41827dd9d1f086a52ab8f118570d66b": {
    "t": "2026-11-16",
    "slug": "biaya-pembiayaan-mekaar-turun-jadi-8-persen-modal-usaha-makin-ringan"
+  },
+  "28e78a5d05eef8dc2c41148b8b95cd01b5aaefa3fd599040772734c7a4535a2e": {
+   "t": "2026-12-07",
+   "slug": "regulasi-hingga-pajak-iklan-dibahas-di-road-to-iabf-2026"
+  },
+  "2cdc0b7d55de5ab84e2081c5f03d0dec397209c4a8ac4cb1f9a6e78348ab0d20": {
+   "t": "2026-12-07",
+   "slug": "peluang-pelaku-ekraf-bertemu-investor-global-di-new-asia-forum-2026"
   },
   "2d2a2900e2d8fb8fe48047a1f926a70bdb57a5de635c63d99b0a4b90e5e81a3e": {
    "t": "2026-11-22",
@@ -1216,6 +1223,10 @@
    "t": "2026-11-29",
    "slug": "8-sifat-pelindungan-hak-cipta-yang-perlu-diketahui-pelaku-usaha"
   },
+  "a89ea0be1547b07102ab34de15ec1b9f3bee90c7244e9dde82a48a7b3c430852": {
+   "t": "2026-12-07",
+   "slug": "debut-fia-rallycross-2026-bengkel-modifikasi-bisa-naik-kelas"
+  },
   "aa19b80b89ea91dca2642d6a4c1b77b8e087898c053fbddcf277eecc71123f68": {
    "t": "2026-11-17",
    "slug": "merek-kata-belum-didaftar-situs-geni-energi-belum-bisa-ditutup"
@@ -1391,6 +1402,10 @@
   "f9d961eb57622dd9d52e91722a8cb691ec5310311bd587c142d71414b4368e72": {
    "t": "2026-11-22",
    "slug": "ekraf-kawal-riset-blockchain-untuk-lindungi-karya-kreator"
+  },
+  "fa2d457189931cc1ad1c6120ccf64be7d324ab37bde2f206ec96a78474212540": {
+   "t": "2026-12-07",
+   "slug": "ciptaan-apa-saja-yang-dilindungi-hak-cipta-dan-berapa-lama"
   },
   "ff0dfff7d329a03115bd513d39e755e6fdd35eed8f7aeb2a4e6fd6dc7e7f6369": {
    "t": "2026-12-02",
