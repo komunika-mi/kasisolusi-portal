@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-23": {
-   "berita": 3,
-   "tips": 1,
-   "biayaUsd": 0.03615,
-   "evergreen": 3
-  },
   "2026-11-24": {
    "berita": 3,
    "tips": 0,
@@ -91,6 +85,12 @@
    "tips": 0,
    "evergreen": 2,
    "biayaUsd": 0.070516
+  },
+  "2026-12-08": {
+   "berita": 2,
+   "tips": 1,
+   "evergreen": 2,
+   "biayaUsd": 0.028364
   }
  },
  "kunci": {
@@ -191,24 +191,6 @@
    "slug": "curiga-uang-tunai-palsu-ini-langkah-yang-dianjurkan-bank-indonesia",
    "judul": "Ciri Uang Rupiah Asli dan Cara Mengenali yang Palsu"
   },
-  "https://bpjph.halal.go.id/detail/ini-kriteria-pelaku-umk-yang-dapat-mengajukan-sertifikat-halal-gratis-program-sehati-2026": {
-   "t": "2026-11-23",
-   "hasil": "terbit",
-   "slug": "mau-sertifikat-halal-gratis-sehati-2026-cek-kriteria-umk",
-   "judul": "Kriteria Pelaku UMK Penerima Sertifikat Halal Gratis"
-  },
-  "https://bpjph.halal.go.id/read/bpjph-dorong-implementasi-moderasi-beragama-untuk-ekosistem-halal-yang-inklusif": {
-   "t": "2026-11-23",
-   "hasil": "terbit",
-   "slug": "label-halal-bukan-khusus-muslim-ini-penjelasan-bpjph",
-   "judul": "BPJPH Dorong Implementasi Moderasi Beragama untuk Ekosistem Halal yang Inklusif"
-  },
-  "https://bpjph.halal.go.id/read/bpjph-gandeng-bssn-perkuat-keamanan-informasi-dan-budaya-siber-pegawai": {
-   "t": "2026-11-23",
-   "hasil": "terbit",
-   "slug": "data-usaha-anda-di-sistem-halal-digital-bpjph-perkuat-keamanannya",
-   "judul": "BPJPH Gandeng BSSN Perkuat Keamanan Informasi dan Budaya Siber Pegawai"
-  },
   "https://bpjph.halal.go.id/read/bpjph-gandeng-masjid-nasional-al-akbar-percepat-sertifikasi-halal-umk-untuk-perkuat-perlindungan-konsumen-di-jawa-timur": {
    "t": "2026-12-06",
    "hasil": "terbit",
@@ -281,6 +263,12 @@
    "slug": "telat-bayar-iuran-bpjs-ketenagakerjaan-ini-tahapan-dan-sanksinya",
    "judul": "Denda dan Sanksi bagi Perusahaan yang Telat Membayar Iuran"
   },
+  "https://bpjsketenagakerjaan.go.id/artikel/18900/artikel-mengenal-sipp-online-bpjs-ketenagakerjaan-dan-cara-daftarnya.bpjs": {
+   "t": "2026-12-08",
+   "hasil": "terbit",
+   "slug": "begini-cara-daftar-sipp-online-bpjs-ketenagakerjaan-untuk-perusahaan",
+   "judul": "SIPP Online untuk Melaporkan Data Perusahaan ke BPJS Ketenagakerjaan"
+  },
   "https://bpjsketenagakerjaan.go.id/artikel/18971/artikel-apa-itu-pds-ini-cara-agar-perusahaan-aman-dari-kategori-pds.bpjs": {
    "t": "2026-12-06",
    "hasil": "terbit",
@@ -305,17 +293,17 @@
    "slug": "aset-tak-berwujud-bisa-buka-akses-pembiayaan-ini-kata-wipo",
    "judul": "Bukan Sekadar Pelindungan, WIPO Dorong Pemanfaatan Kekayaan Intelektual sebagai Aset Pembiayaan"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/cegah-sengketa-djki-ajak-pelaku-usaha-kosmetik-daftarkan-merek": {
-   "t": "2026-11-23",
-   "hasil": "terbit",
-   "slug": "merek-kosmetik-belum-didaftar-djki-ingatkan-risiko-sengketa",
-   "judul": "Cegah Sengketa, DJKI Ajak Pelaku Usaha Kosmetik Daftarkan Merek"
-  },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-bahas-penguatan-komersialisasi-indikasi-geografis-dan-pelatihan-jurnalis-dalam-rencana-kerja-2027": {
    "t": "2026-12-05",
    "hasil": "terbit",
    "slug": "produk-indikasi-geografis-diekspor-curah-djki-bidik-pasar-premium",
    "judul": "DJKI dan WIPO Bahas Penguatan Komersialisasi Indikasi Geografis dan Pelatihan Jurnalis dalam Rencana Kerja 2027"
+  },
+  "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-upayakan-angkat-pelindungan-kekayaan-intelektual-batik-cirebon-ke-tingkat-global": {
+   "t": "2026-12-08",
+   "hasil": "terbit",
+   "slug": "batik-cirebon-dibidik-mendunia-ini-cara-lindungi-karyanya",
+   "judul": "DJKI dan WIPO Upayakan Angkat Pelindungan Kekayaan Intelektual Batik Cirebon ke Tingkat Global"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-ikuti-workshop-wipo-green-ip-bahas-klaim-lingkungan-pada-merek": {
    "t": "2026-11-26",
@@ -328,6 +316,12 @@
    "hasil": "terbit",
    "slug": "merek-terdaftar-bisa-buka-akses-pembiayaan-djki-matangkan-skema",
    "judul": "DJKI Matangkan Persiapan Program Pembiayaan UMK Berbasis Kekayaan Intelektual"
+  },
+  "https://dgip.go.id/artikel/detail-artikel-berita/djki-matangkan-strategi-kekayaan-intelektual-untuk-dukung-pembangunan-nasional": {
+   "t": "2026-12-08",
+   "hasil": "terbit",
+   "slug": "djki-matangkan-strategi-ki-komersialisasi-jadi-tantangan",
+   "judul": "DJKI Matangkan Strategi Kekayaan Intelektual untuk Dukung Pembangunan Nasional"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-perkuat-sinergi-lintas-kementerian-dan-perbankan-untuk-dorong-pembiayaan-umk-berbasis-kekayaan-intelektual": {
    "t": "2026-12-03",
@@ -413,11 +407,11 @@
    "slug": "8-alasan-merek-anda-bisa-ditolak-saat-didaftarkan",
    "judul": "Jenis Merek dan Tanda yang Tidak Bisa Didaftarkan"
   },
-  "https://dgip.go.id/menu-utama/merek/syarat-prosedur": {
-   "t": "2026-11-23",
+  "https://dgip.go.id/menu-utama/paten/pengenalan": {
+   "t": "2026-12-08",
    "hasil": "terbit",
-   "slug": "mau-daftarkan-merek-ini-dokumen-dan-langkah-yang-perlu-disiapkan",
-   "judul": "Dokumen dan Langkah Mendaftarkan Merek"
+   "slug": "6-hal-soal-paten-dan-paten-sederhana-yang-perlu-diketahui-pelaku-usaha",
+   "judul": "Mengenal Paten dan Paten Sederhana"
   },
   "https://ekon.go.id/publikasi/detail/7243/perkuat-kolaborasi-dengan-platform-digital-pemerintah-dorong-umkm-jadi-pelaku-utama-ekonomi-digital-pasar-asean": {
    "t": "2026-11-24",
@@ -454,12 +448,6 @@
    "hasil": "terbit",
    "slug": "peluang-pelaku-animasi-tembus-pasar-global-di-atf-2026-singapura",
    "judul": "Animasi Desa Timun dan TankGO! Tembus Pasar Global Lewat Ajang ATF 2026 di Singapura"
-  },
-  "https://ekraf.go.id/news/cerita-para-kreator-muda-bali-ubah-hobi-jadi-peluang-ekonomi": {
-   "t": "2026-11-23",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: BAHAN membahas Aktivasi Creative Hub Kementerian Ekraf di Jimbaran Hub, Badung, Bali, yang sama dengan artikel...",
-   "judul": "Cerita Para Kreator Muda Bali Ubah Hobi Jadi Peluang Ekonomi Baru"
   },
   "https://ekraf.go.id/news/ekonomi-kreatif-jadi-sumber-pertumbuhan-baru-di-tengah-ketidakpastian": {
    "t": "2026-11-29",
@@ -715,12 +703,6 @@
    "slug": "mau-ubah-data-pajak-usaha-ini-7-hal-yang-perlu-diketahui",
    "judul": "Mengubah Data Wajib Pajak, dari Nomor HP sampai Alamat"
   },
-  "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pendaftaran/wajib-pajak-baru": {
-   "t": "2026-11-23",
-   "hasil": "terbit",
-   "slug": "punya-usaha-baru-ini-tahapan-mendaftar-npwp-orang-pribadi",
-   "judul": "Mendaftar NPWP bagi Orang Pribadi yang Menjalankan Usaha"
-  },
   "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pendaftaran/wajib-pajak-nonaktif": {
    "t": "2026-11-29",
    "hasil": "terbit",
@@ -775,6 +757,12 @@
    "alasan": "model menilai tidak layak: Deskripsi episode hanya memuat tema umum dan tidak merinci lima cara yang dijanjikan, sehingga artikel 200 kata tidak...",
    "judul": "Udah Viral Tapi Masih Miskin?! Kak Kev Bongkar 5 Cara Biar Kontenmu Dapet Cuan!"
   },
+  "yt:fe3Bzby3prQ": {
+   "t": "2026-12-08",
+   "hasil": "terbit",
+   "slug": "jual-emas-jangan-hanya-lihat-harga-ini-pesan-founder-tuku-emas",
+   "judul": "Kisah Jatuh Bangun Founder Tuku Emas‼️Jual Batu Akik, Gagal Bisnis F&B, Kini Punya Puluhan Cabang"
+  },
   "yt:gVC4xSDch0M": {
    "t": "2026-11-27",
    "hasil": "ditolak",
@@ -792,12 +780,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: BAHAN hanya judul dan deskripsi resmi episode Podcast Kasisolusi yang membahas pengalaman hukum, praktik ekonomi...",
    "judul": "Jusuf Hamka Blak-blakan soal Hotman Paris: \"Pengacara Profesional Jangan Modal Bacot Doang!\""
-  },
-  "yt:xpkxT0QPY4M": {
-   "t": "2026-11-23",
-   "hasil": "terbit",
-   "slug": "mau-buka-franchise-modal-rp35-juta-ini-kata-dennis-adhiswara",
-   "judul": "Modal Rp35 Juta Buka Franchise, Emang Bisa Untung⁉️ Dennis Adhiswara Bongkar Peluang & Risikonya!"
   },
   "yt:zJHsbcTxUAw": {
    "t": "2026-12-03",
@@ -855,6 +837,10 @@
    "t": "2026-11-17",
    "slug": "pelaku-umkm-padang-perda-percepatan-sertifikasi-halal-sedang-dikaji"
   },
+  "1945d23f6301a7832ca8253d25299253aaef18ce7df74afa3cc286a87644cd11": {
+   "t": "2026-12-08",
+   "slug": "jual-emas-jangan-hanya-lihat-harga-ini-pesan-founder-tuku-emas"
+  },
   "1a2047e64fa6f84ae7d4dd1f2fd490158026c1f2abb30a529c8298f2f1bce342": {
    "t": "2026-11-18",
    "slug": "dari-guru-honorer-ke-affiliate-tiktok-ini-kata-anggi-setya"
@@ -903,6 +889,10 @@
    "t": "2026-11-22",
    "slug": "ingin-plafon-kur-lebih-besar-hipmi-usul-naik-jadi-rp-2-miliar"
   },
+  "301b34732015590c3c9ec420ebcd1fede05a348080ee82b6eaf150157de82135": {
+   "t": "2026-12-08",
+   "slug": "begini-cara-daftar-sipp-online-bpjs-ketenagakerjaan-untuk-perusahaan"
+  },
   "314a0d341559e289b7a0b727d0119086a9656b129931be21ec639f3232df5d9a": {
    "t": "2026-11-17",
    "slug": "ubah-nasib-lewat-jualan-ilmu-sales-china-di-podcast-kasisolusi"
@@ -910,6 +900,10 @@
   "31d3bfe6fefbc9d7d77fa79fdc6188693e46d0885853f766a64e2063bf980b24": {
    "t": "2026-12-02",
    "slug": "sertifikasi-halal-dinilai-buka-peluang-pasar-global-bagi-pelaku-usaha"
+  },
+  "34966792bcab5ad31d5563d29497472cba0290a6e0ad52bfb98284d8f53a311b": {
+   "t": "2026-12-08",
+   "slug": "batik-cirebon-dibidik-mendunia-ini-cara-lindungi-karyanya"
   },
   "38c7ac665a5f6f15a38ceaa6930768bde7c5e374c44eb066ad0d6220f483445e": {
    "t": "2026-11-18",
@@ -934,6 +928,10 @@
   "3fc90047da04a54c7cf0de219f58a26f0cf5fbbb4d55f016a5fa6d40f4142616": {
    "t": "2026-11-16",
    "slug": "halal-for-all-digaungkan-bpjph-peluang-baru-bagi-pelaku-umk"
+  },
+  "407a5d9b6d85053e78c3fa340baeddcbf27bb798890f9344465697edb5045927": {
+   "t": "2026-12-08",
+   "slug": "6-hal-soal-paten-dan-paten-sederhana-yang-perlu-diketahui-pelaku-usaha"
   },
   "40f70fd2b7072666ce626465026b7d72a3e88dfeb8135c1d9021fefc66b18eb5": {
    "t": "2026-11-16",
@@ -1290,6 +1288,10 @@
   "c3c093802e3b24210e7f2907d58e6e297565155c1cee017c11383e1b2a2c1a1a": {
    "t": "2026-11-17",
    "slug": "peluang-ekspor-umkm-terbuka-business-matching-catat-usd-361-61-juta"
+  },
+  "c5dd85ca15dc67b2b987291bf90fbbf1ef54747e8e28207fdcecc1b5fcff0b7a": {
+   "t": "2026-12-08",
+   "slug": "djki-matangkan-strategi-ki-komersialisasi-jadi-tantangan"
   },
   "c64988764d158f1d9bdbeb391c57862e0b33e39628267b1d2354e89c440da304": {
    "t": "2026-11-26",
