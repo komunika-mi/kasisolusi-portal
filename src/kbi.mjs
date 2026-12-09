@@ -46,21 +46,24 @@ export function schoolsBlock({ h = 'h1', label, link = '' } = {}) {
 }
 
 /* ------------------------------------------------------------ Program Terdekat KBI */
+// Kartu `produk: true` (e-book, e-course) memakai kartu yang sama tanpa tanggal tutup, lencana
+// pendaftaran, dan harga.
 function programCard(p, now, h) {
-  const selesai = new Date(p.tutup) < now;
-  const badge = selesai
+  const selesai = p.tutup ? new Date(p.tutup) < now : false;
+  const badge = p.produk ? '' : selesai
     ? '<span class="pgm__badge pgm__badge--tutup" data-badge>Pendaftaran Ditutup</span>'
     : p.terbuka ? '<span class="pgm__badge" data-badge>Pendaftaran Dibuka</span>' : '<span class="pgm__badge" data-badge hidden></span>';
   const img = `<img src="/assets/kbi/poster-${p.poster}-1x1.webp" width="1080" height="1080" alt="${esc(p.alt)}" loading="lazy" decoding="async">`;
   const posterHref = tujuan(p.posterUrl);
+  const tujuanPoster = p.produk ? ' (Lynk.id, tab baru)' : ' (halaman pendaftaran, tab baru)';
   const poster = selesai
     ? `<span class="pgm__poster">${img}</span>`
-    : `<a class="pgm__poster" href="${esc(posterHref)}"${baru(p.posterUrl.url)}${luar(p.posterUrl.url) ? lacak('program', p.slug, 'poster') : ''} data-poster aria-label="Poster ${esc(p.title)}${luar(p.posterUrl.url) ? ' (halaman pendaftaran, tab baru)' : ''}">${img}</a>`;
+    : `<a class="pgm__poster" href="${esc(posterHref)}"${baru(p.posterUrl.url)}${luar(p.posterUrl.url) ? lacak('program', p.slug, 'poster') : ''} data-poster aria-label="${p.produk ? 'Sampul' : 'Poster'} ${esc(p.title)}${luar(p.posterUrl.url) ? tujuanPoster : ''}">${img}</a>`;
   const cta = selesai
     ? '<p class="pgm__tutup">Pendaftaran program ini sudah ditutup.</p>'
     : p.cta.map((c, i) => `<a class="btn ${i === 0 ? 'btn--blue' : 'btn--line'}" href="${esc(tujuan(c))}"${baru(c.url)}${luar(c.url) ? lacak('program', p.slug, 'cta') : ''}>${esc(c.label)} ${icon(luar(c.url) ? 'external' : 'arrow')}<span class="sr"> ${esc(p.title)}${luar(c.url) ? ' (tab baru)' : ''}</span></a>`).join('');
   return `
-      <article class="pgm rv" data-tutup="${p.tutup}">
+      <article class="pgm rv"${p.tutup ? ` data-tutup="${p.tutup}"` : ''}>
         ${poster}
         <div class="pgm__body">
           <div class="pgm__atas"><p class="pgm__school">${esc(p.school)}</p>${badge}</div>
@@ -69,9 +72,9 @@ function programCard(p, now, h) {
           <ul class="pgm__fakta">
             ${p.fakta.map((f) => `<li>${icon(f.ikon)}<span>${esc(f.teks)}</span></li>`).join('')}
           </ul>
-          <dl class="pgm__harga">
+          ${p.harga.length ? `<dl class="pgm__harga">
             ${p.harga.map((x) => `<div><dt>${esc(x.label)}</dt><dd>${esc(x.nilai)}</dd></div>`).join('')}
-          </dl>
+          </dl>` : ''}
           <div class="pgm__cta" id="daftar-${p.slug.replace(/_/g, '-')}" data-cta>${cta}</div>
           ${p.tutupLabel && !selesai ? `<p class="pgm__catatan" data-catatan>${esc(p.tutupLabel)}</p>` : ''}
         </div>

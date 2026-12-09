@@ -44,11 +44,14 @@ export const kbi = {
 // Produk pilihan di beranda. Susunan dari Ricky (WA 16 Nov 2026, dipasang hari itu): lima
 // produk pertama SAMA dengan Produk Edukasi di halaman KBI (diambil langsung dari data/kbi.mjs,
 // jadi ikut berubah bila susunan KBI berubah), urutannya mengikuti pesan Ricky, ditambah tiga
-// produk partner. Menggantikan susunan 23 Sep 2026 yang 6 dari 8 tautannya sudah mati.
+// produk lain. Menggantikan susunan 23 Sep 2026 yang 6 dari 8 tautannya sudah mati.
+// WA tim Kasisolusi 9 Des 2026: tiga produk partner (Rumus Anti Nganggur, Mahir Digital,
+// Belajar AI Anjas Maradita) diganti e-course Pak Dery, e-book Pak Dery, dan e-book Mas Havi,
+// urutannya mengikuti pesan itu. Tautan dipasang persis seperti dikirim; utm_source dan
+// utm_medium bawaan (kontenx, igdery) tertimpa standar UTM situs. Nama mengikuti sampul dan
+// halaman produknya (sampul e-book Mas Havi: "Jangan Dulu Resign!").
 // Sengaja tanpa harga karena harga dan promo di Lynk.id berubah-ubah; nama dirapikan dari huruf
 // kapital. Gambar = sampul produk dari cdn.lynkid.my.id, 600x600 WebP, disajikan lokal.
-// Mahir Digital: semua gambar produknya rusak (403) bahkan di halaman Lynk-nya sendiri
-// (dicek di peramban 16 Nov 2026), jadi kartunya memakai logo profil toko @mahirdigital.id.
 // Tautan disajikan dengan standar UTM situs (utm() di data/kbi.mjs) di build.mjs.
 const URUTAN_KBI = ['saat_aku_mengerti_diriku', 'saat_terpuruk_mereka_bangkit', 'creative_marketing_ideas', 'personal_branding_master_class', 'materi_affiliate_adli_hibatul'];
 export const produk = {
@@ -59,9 +62,9 @@ export const produk = {
       if (!p) throw new Error(`produk KBI ${slug} tidak ada di data/kbi.mjs`);
       return p;
     }),
-    { slug: 'rumus_anti_nganggur', jenis: 'Buku', nama: 'Rumus Anti Nganggur, oleh Coach Rene', url: 'https://lynk.id/lenterahatistore/2w1v6o3mkldv', img: '/assets/produk/rumus-anti-nganggur.webp' },
-    { slug: 'mahir_digital', jenis: 'Kelas Online', nama: 'Mahir Digital: Belajar Digital Marketing dari Gaptek sampai Bisa Praktik', url: 'https://lynk.id/mahirdigital.id/pYX5WRP', img: '/assets/produk/mahir-digital.webp' },
-    { slug: 'belajar_ai_anjas_maradita', jenis: 'Kelas Online', nama: 'Belajar Lengkap AI Tools Penghasil Cuan 2026 bersama Anjas Maradita', url: 'https://lynk.id/belajarai/NRr6Z5W', img: '/assets/produk/belajar-ai-anjas-maradita.webp' },
+    { slug: 'lunasin_utang_produk_digital', jenis: 'E-Course', nama: 'Lunasin Utang dari Produk Digital bersama Deryansha', url: 'https://lynk.id/a/5592810705/odv81jy43j4q', img: '/assets/produk/lunasin-utang-produk-digital.webp' },
+    { slug: 'produk_bagus_aja_gak_cukup', jenis: 'E-Book', nama: 'Produk Bagus Aja Gak Cukup! oleh Deryansha', url: 'https://lynk.id/kasisolusi/z78vjxg6xx62?utm_source=kontenx&utm_medium=igdery', img: '/assets/produk/produk-bagus-aja-gak-cukup.webp' },
+    { slug: 'jangan_dulu_resign', jenis: 'E-Book', nama: 'Jangan Dulu Resign! oleh Haviansha', url: 'https://lynk.id/a/8262660615/g693velm6l8v', img: '/assets/produk/jangan-dulu-resign.webp' },
   ],
 };
 

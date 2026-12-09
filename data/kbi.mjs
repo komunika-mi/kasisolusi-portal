@@ -47,26 +47,27 @@ export const kbiPage = {
     desc: 'Program pilihan bersama praktisi dengan jadwal dan kuota terbatas. Pilih kelas yang paling relevan dan daftar sekarang sebelum periode pendaftaran berakhir.',
     // `tutup` = saat pendaftaran dan klaim "akan datang" dimatikan otomatis (task 31).
     // `terbuka: true` hanya bila status pendaftaran sudah dicek di halaman pendaftarannya.
+    // WA tim Kasisolusi 9 Des 2026: kartu Affiliate Blueprint dan Mini MBA (pendaftarannya
+    // sudah tutup) diganti e-book Mas Havi dan e-course Pak Dery. Kartu `produk: true` tidak
+    // punya tanggal tutup dan sengaja tanpa harga, sama seperti kartu produk lain (harga dan
+    // promo di Lynk.id berubah-ubah). Tautan dipasang persis seperti dikirim; tautan /a/
+    // dialihkan Lynk.id ke halaman produk di toko Kasisolusi (dicek 9 Des 2026). Nama dan
+    // keterangan dari sampul dan halaman produknya. Sampul = gambar produk Lynk.id, 1080x1080.
     items: [
       {
-        slug: 'affiliate_blueprint',
-        school: 'Sales School',
-        title: 'Affiliate Blueprint',
-        sub: 'Cara Mulai, Bangun Audience, dan Monetisasi Konten',
-        poster: 'affiliate-blueprint',
-        alt: 'Poster Sales School Affiliate Blueprint bersama Adli Hibatul dan Deryansha',
+        slug: 'jangan_dulu_resign',
+        produk: true,
+        school: 'E-Book',
+        title: 'Jangan Dulu Resign!',
+        sub: 'Panduan Cuan dari Ngonten & Personal Branding Modal HP untuk Pemula',
+        poster: 'jangan-dulu-resign',
+        alt: 'Sampul e-book Jangan Dulu Resign! bersama Haviansha, CEO Kasikreasi',
         fakta: [
-          { ikon: 'kalender', teks: 'Sabtu, 31 Oktober 2026 · 09.00–12.00 WIB' },
-          { ikon: 'layar', teks: 'Online Webinar via Zoom' },
-          { ikon: 'mentor', teks: 'Adli Hibatul & Deryansha' },
+          { ikon: 'mentor', teks: 'Haviansha, CEO Kasikreasi' },
         ],
-        harga: [{ label: 'Investasi', nilai: 'Rp99.000' }],
-        tutup: '2026-10-31T12:00:00+07:00',
-        // Halaman kelas di Lynk.id menerima pemesanan ("Book Now", dicek 15 Okt 2026).
-        terbuka: true,
-        // Tautan kelas dari PIC (tracker H23, 14 Okt 2026).
-        cta: [{ label: 'Daftar Sekarang', url: 'https://lynk.id/kasisolusi/4pql1o8947lp', utm: 'program_affiliate_blueprint_cta' }],
-        posterUrl: { url: 'https://lynk.id/kasisolusi/4pql1o8947lp', utm: 'program_affiliate_blueprint_poster' },
+        harga: [],
+        cta: [{ label: 'Lihat di Lynk.id', url: 'https://lynk.id/a/8262660615/g693velm6l8v', utm: 'program_jangan_dulu_resign_cta' }],
+        posterUrl: { url: 'https://lynk.id/a/8262660615/g693velm6l8v', utm: 'program_jangan_dulu_resign_poster' },
       },
       {
         slug: 'strategi_investasi_2027',
@@ -76,7 +77,8 @@ export const kbiPage = {
         poster: 'strategi-investasi-2027',
         alt: 'Poster Investment School Strategi Investasi 2027 bersama Steven Anderson dan Deryansha',
         fakta: [
-          { ikon: 'kalender', teks: 'Sabtu, 12 Desember 2026 · 09.00–17.00 WIB' },
+          // Jadwal dipindah dari Sabtu, 12 Desember 2026 (WA tim Kasisolusi 9 Des 2026).
+          { ikon: 'kalender', teks: 'Sabtu, 23 Januari 2027 · 09.00–17.00 WIB' },
           { ikon: 'lokasi', teks: 'Hotel Aloft, Jl. KH. Wahid Hasyim, Jakarta, dan online via Zoom' },
           { ikon: 'mentor', teks: 'Steven Anderson & Deryansha' },
         ],
@@ -84,41 +86,26 @@ export const kbiPage = {
           { label: 'Offline Pass', nilai: 'Rp799.000' },
           { label: 'Online Pass', nilai: 'Rp499.000' },
         ],
-        tutup: '2026-12-12T17:00:00+07:00',
-        // Kedua halaman paket di Lynk.id menerima pemesanan (dicek 15 Okt 2026).
+        tutup: '2027-01-23T17:00:00+07:00',
+        // Kedua halaman paket di Lynk.id menerima pemesanan ("Book Now", dicek 9 Des 2026).
         terbuka: true,
         // Task 48: kartu, poster, dan CTA kelas Investment menuju halaman detail lebih dulu.
         cta: [{ label: 'Daftar Sekarang', url: '/kelas/strategi-investasi-2027' }],
         posterUrl: { url: '/kelas/strategi-investasi-2027' },
       },
       {
-        slug: 'mini_mba',
-        school: 'ITB Executive Education Program',
-        title: 'Mini MBA for Entrepreneur',
-        sub: 'Dari Founder Jadi Leader',
-        poster: 'mini-mba',
-        alt: 'Poster Mini MBA for Entrepreneur: Dari Founder Jadi Leader bersama Deryansha Azhary, Achmad Ghazali, dan Achmad Zaky. Perkiraan mulai 27-28 November 2026 di ITB Kampus Jakarta. Harga presale kelas online Rp3.500.000, kelas offline Rp7.000.000.',
-        // Jadwal, format, dan harga dari poster master yang dikirim PIC 14 Okt 2026 (task 27-28;
-        // PIC: "yang betul yang november"). Batas pendaftaran dari halaman SG Academy.
+        slug: 'lunasin_utang_produk_digital',
+        produk: true,
+        school: 'E-Course',
+        title: 'Lunasin Utang dari Produk Digital',
+        poster: 'lunasin-utang-produk-digital',
+        alt: 'Sampul e-course Melunasi Utang dengan Produk Digital bersama Deryansha',
         fakta: [
-          { ikon: 'kalender', teks: 'Perkiraan mulai 27–28 November 2026' },
-          { ikon: 'lokasi', teks: 'Offline/Hybrid di ITB Kampus Jakarta, atau kelas online' },
-          { ikon: 'mentor', teks: 'Deryansha Azhary, Achmad Ghazali, Achmad Zaky' },
+          { ikon: 'mentor', teks: 'Deryansha' },
         ],
-        harga: [
-          { label: 'Presale Online', nilai: 'Rp3.500.000' },
-          { label: 'Presale Offline', nilai: 'Rp7.000.000' },
-        ],
-        tutup: '2026-11-20T23:59:59+07:00',
-        tutupLabel: 'Pendaftaran sampai 20 November 2026',
-        terbuka: true,
-        cta: [
-          { label: 'Daftar Online', url: 'https://sgacademy.id/course/detail/42', utm: 'mini_mba_online_cta' },
-          { label: 'Daftar Offline', url: 'https://sgacademy.id/course/detail/35', utm: 'mini_mba_offline_cta' },
-        ],
-        // Poster tidak langsung keluar situs: dua format punya tujuan berbeda (task 29),
-        // jadi klik poster mengarah ke pilihan format di kartu yang sama.
-        posterUrl: { url: '#daftar-mini-mba' },
+        harga: [],
+        cta: [{ label: 'Lihat di Lynk.id', url: 'https://lynk.id/a/5592810705/odv81jy43j4q', utm: 'program_lunasin_utang_produk_digital_cta' }],
+        posterUrl: { url: 'https://lynk.id/a/5592810705/odv81jy43j4q', utm: 'program_lunasin_utang_produk_digital_poster' },
       },
     ],
   },
@@ -164,8 +151,13 @@ export const detailInvestment = {
   title: 'Strategi Investasi 2027',
   sub: 'Cara Bikin Aset Tetap Cuan di Berbagai Kondisi Market',
   poster: 'strategi-investasi-2027',
-  posterAlt: 'Poster resmi Kasisolusi Investment School: Strategi Investasi 2027 bersama Steven Anderson dan Deryansha, Sabtu 12 Desember 2026 di Hotel Aloft Jakarta. Offline Pass Rp799.000, Online Pass Rp499.000.',
-  tutup: '2026-12-12T17:00:00+07:00',
+  // Jadwal dipindah ke Sabtu, 23 Januari 2027 (WA tim Kasisolusi 9 Des 2026). Sampai poster
+  // baru datang, tanggal di gambar poster (dan versi 1x1-nya) ditimpa sementara: baris lama
+  // dihapus, baris baru ditulis dengan Montserrat Bold 31,8 px, rata kanan pada tepi kanan
+  // baris lama. Dicek 9 Des 2026: poster di halaman Lynk.id kelas ini menulis "Coming Soon"
+  // di tempat tanggal.
+  posterAlt: 'Poster resmi Kasisolusi Investment School: Strategi Investasi 2027 bersama Steven Anderson dan Deryansha, Sabtu 23 Januari 2027 di Hotel Aloft Jakarta. Offline Pass Rp799.000, Online Pass Rp499.000.',
+  tutup: '2027-01-23T17:00:00+07:00',
   // Slide 2/6 Lynk.id.
   tentang: {
     judul: '2027 Bukan Hanya Tentang Menebak Aset Mana yang Akan Naik.',
@@ -289,7 +281,7 @@ export const detailInvestment = {
   },
   // Dokumen PIC bagian 5.
   jadwal: {
-    tanggal: 'Sabtu, 12 Desember 2026',
+    tanggal: 'Sabtu, 23 Januari 2027',
     jam: '09.00–17.00 WIB',
     durasi: 'Total durasi terjadwal 8 jam, termasuk kemungkinan jeda istirahat.',
     lokasi: 'Hotel Aloft Wahid Hasyim',
