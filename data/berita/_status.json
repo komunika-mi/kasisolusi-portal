@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-24": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 3,
-   "biayaUsd": 0.032208
-  },
   "2026-11-25": {
    "berita": 1,
    "tips": 0,
@@ -91,6 +85,12 @@
    "tips": 1,
    "evergreen": 2,
    "biayaUsd": 0.028364
+  },
+  "2026-12-09": {
+   "berita": 2,
+   "tips": 0,
+   "evergreen": 2,
+   "biayaUsd": 0.026641
   }
  },
  "kunci": {
@@ -111,12 +111,6 @@
    "hasil": "terbit",
    "slug": "tidak-puas-penetapan-nilai-pabean-ini-cara-ajukan-keberatan",
    "judul": "Mengajukan Keberatan atas Penetapan Nilai Pabean"
-  },
-  "https://beacukai.go.id/klinik-ekspor": {
-   "t": "2026-11-24",
-   "hasil": "terbit",
-   "slug": "mau-ekspor-ini-5-layanan-klinik-ekspor-bea-cukai-untuk-umkm",
-   "judul": "Klinik Ekspor Bea Cukai untuk UMKM"
   },
   "https://beacukai.go.id/pemeriksaan-pabean": {
    "t": "2026-12-05",
@@ -167,12 +161,6 @@
    "slug": "7-langkah-pastikan-uang-qris-benar-benar-masuk",
    "judul": "Cara Memastikan Pembayaran QRIS Benar-Benar Masuk"
   },
-  "https://bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-membuat-QRIS.aspx": {
-   "t": "2026-11-24",
-   "hasil": "terbit",
-   "slug": "4-langkah-daftar-qris-satu-kode-untuk-semua-aplikasi-pembayaran",
-   "judul": "Langkah Mendaftar QRIS sebagai Merchant"
-  },
   "https://bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-penggunaan-fitur-bifast.aspx": {
    "t": "2026-12-05",
    "hasil": "terbit",
@@ -190,6 +178,12 @@
    "hasil": "terbit",
    "slug": "curiga-uang-tunai-palsu-ini-langkah-yang-dianjurkan-bank-indonesia",
    "judul": "Ciri Uang Rupiah Asli dan Cara Mengenali yang Palsu"
+  },
+  "https://bpjph.halal.go.id/read/bpjph-dorong-penguatan-sinergi-halal-global-lewat-kolaborasi-sains-inovasi-dan-harmonisasi-standar-halal-di-thailand-halal-assembly-2026": {
+   "t": "2026-12-09",
+   "hasil": "terbit",
+   "slug": "indonesia-peringkat-ke-9-eksportir-halal-ini-peluang-umkm",
+   "judul": "BPJPH Dorong Penguatan Sinergi Halal Global lewat Kolaborasi Sains, Inovasi, dan Harmonisasi Standar Halal di Thailand Halal Assembly 2026"
   },
   "https://bpjph.halal.go.id/read/bpjph-gandeng-masjid-nasional-al-akbar-percepat-sertifikasi-halal-umk-untuk-perkuat-perlindungan-konsumen-di-jawa-timur": {
    "t": "2026-12-06",
@@ -263,6 +257,12 @@
    "slug": "telat-bayar-iuran-bpjs-ketenagakerjaan-ini-tahapan-dan-sanksinya",
    "judul": "Denda dan Sanksi bagi Perusahaan yang Telat Membayar Iuran"
   },
+  "https://bpjsketenagakerjaan.go.id/artikel/18898/artikel-baru-pindah-kerja,-bagaimana-cara-migrasi-data-bpjs-ketenagakerjaan-ke-perusahaan-baru": {
+   "t": "2026-12-09",
+   "hasil": "terbit",
+   "slug": "pindah-kerja-begini-cara-migrasi-data-bpjs-ketenagakerjaan",
+   "judul": "Memindahkan Data BPJS Ketenagakerjaan Saat Pindah Kerja"
+  },
   "https://bpjsketenagakerjaan.go.id/artikel/18900/artikel-mengenal-sipp-online-bpjs-ketenagakerjaan-dan-cara-daftarnya.bpjs": {
    "t": "2026-12-08",
    "hasil": "terbit",
@@ -280,18 +280,6 @@
    "hasil": "terbit",
    "slug": "5-cara-bayar-iuran-bpjs-ketenagakerjaan-sesuai-segmen-pekerja",
    "judul": "Pilihan Cara Membayar Iuran BPJS Ketenagakerjaan"
-  },
-  "https://bpjsketenagakerjaan.go.id/cara-mendaftar-jadi-peserta.html": {
-   "t": "2026-11-24",
-   "hasil": "terbit",
-   "slug": "mau-daftarkan-usaha-dan-pekerja-ke-bpjs-ketenagakerjaan-ini-caranya",
-   "judul": "Cara Mendaftar Peserta BPJS Ketenagakerjaan"
-  },
-  "https://dgip.go.id/artikel/detail-artikel-berita/bukan-sekadar-pelindungan-wipo-dorong-pemanfaatan-kekayaan-intelektual-sebagai-aset-pembiayaan": {
-   "t": "2026-11-24",
-   "hasil": "terbit",
-   "slug": "aset-tak-berwujud-bisa-buka-akses-pembiayaan-ini-kata-wipo",
-   "judul": "Bukan Sekadar Pelindungan, WIPO Dorong Pemanfaatan Kekayaan Intelektual sebagai Aset Pembiayaan"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-bahas-penguatan-komersialisasi-indikasi-geografis-dan-pelatihan-jurnalis-dalam-rencana-kerja-2027": {
    "t": "2026-12-05",
@@ -359,6 +347,12 @@
    "slug": "maluku-siapkan-perda-ki-pelindungan-merek-umkm-jadi-fokus",
    "judul": "Perda Kekayaan Intelektual di Maluku Ditargetkan Rampung 2027"
   },
+  "https://dgip.go.id/artikel/detail-artikel-berita/ruu-hak-cipta-bahas-batas-penggunaan-karya-manusia-dalam-pelatihan-ai": {
+   "t": "2026-12-09",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: Topik bahan ini sama dengan artikel Kasisolusi yang sudah terbit, 'Karya Dipakai Latih AI? Indonesia Dorong Aturan...",
+   "judul": "RUU Hak Cipta Bahas Batas Penggunaan Karya Manusia dalam Pelatihan AI"
+  },
   "https://dgip.go.id/faq/daftar-faq/hak-cipta/Hc-umum": {
    "t": "2026-12-07",
    "hasil": "terbit",
@@ -407,17 +401,17 @@
    "slug": "8-alasan-merek-anda-bisa-ditolak-saat-didaftarkan",
    "judul": "Jenis Merek dan Tanda yang Tidak Bisa Didaftarkan"
   },
+  "https://dgip.go.id/menu-utama/paten/biaya": {
+   "t": "2026-12-09",
+   "hasil": "terbit",
+   "slug": "patenkan-inovasi-usaha-ini-tarif-khusus-untuk-usaha-mikro",
+   "judul": "Tarif Permohonan Paten Menurut PP 30 Tahun 2026"
+  },
   "https://dgip.go.id/menu-utama/paten/pengenalan": {
    "t": "2026-12-08",
    "hasil": "terbit",
    "slug": "6-hal-soal-paten-dan-paten-sederhana-yang-perlu-diketahui-pelaku-usaha",
    "judul": "Mengenal Paten dan Paten Sederhana"
-  },
-  "https://ekon.go.id/publikasi/detail/7243/perkuat-kolaborasi-dengan-platform-digital-pemerintah-dorong-umkm-jadi-pelaku-utama-ekonomi-digital-pasar-asean": {
-   "t": "2026-11-24",
-   "hasil": "terbit",
-   "slug": "peluang-umkm-masuk-pasar-digital-asean-makin-terbuka",
-   "judul": "Perkuat Kolaborasi dengan Platform Digital, Pemerintah Dorong UMKM Jadi Pelaku Utama Ekonomi Digital Pasar ASEAN"
   },
   "https://ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global": {
    "t": "2026-11-28",
@@ -436,6 +430,12 @@
    "hasil": "terbit",
    "slug": "dua-pengakuan-unesco-buka-peluang-ekraf-dan-umkm-ponorogo",
    "judul": "Dua Pengakuan UNESCO Perkuat Reog Ponorogo sebagai Penggerak Ekonomi Kreatif dan Pariwisata Daerah"
+  },
+  "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional": {
+   "t": "2026-12-09",
+   "hasil": "terbit",
+   "slug": "kemenko-perekonomian-dan-kementerian-ekraf-perkuat-hilirisasi-ki",
+   "judul": "Perkuat Sinergi Lintas Sektor dan Hilirisasi Berbasis Kekayaan Intelektual, Wamenko Dradjad Dorong Akselerasi Ekonomi Kreatif Nasional"
   },
   "https://ekraf.go.id/news/aktivasi-desa-kreatif-kementerian-ekraf-gelombang-baru-kuliner-dari": {
    "t": "2026-11-28",
@@ -612,12 +612,6 @@
    "hasil": "terbit",
    "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya",
    "judul": "Wamen Ekraf: Inovasi dan Kolaborasi Kunci Jenama Indonesia Bersaing di Pasar Global"
-  },
-  "https://kemendag.go.id/berita/siaran-pers/bappebti-perkuat-perlindungan-masyarakat-dan-dorong-penerapan-pph-final": {
-   "t": "2026-11-24",
-   "hasil": "terbit",
-   "slug": "waspadai-investasi-berjangka-ilegal-bappebti-perkuat-literasi",
-   "judul": "Bappebti Perkuat Perlindungan Masyarakat dan Dorong Penerapan PPh Final"
   },
   "https://kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara": {
    "t": "2026-11-27",
@@ -884,6 +878,10 @@
   "2e102b9089b63cc2ccb7e136b918dc406eac5ab54a289abb0078909a32e4334d": {
    "t": "2026-11-26",
    "slug": "5-hal-soal-lapor-spt-tahunan-untuk-pemilik-usaha"
+  },
+  "2e163283d84185353937f392c01812e381995edf76fd839d9dd82f860358aeab": {
+   "t": "2026-12-09",
+   "slug": "pindah-kerja-begini-cara-migrasi-data-bpjs-ketenagakerjaan"
   },
   "2e5221d38a2e970b2945dc92264917888261852f97370761340352885662f709": {
    "t": "2026-11-22",
@@ -1165,6 +1163,10 @@
    "t": "2026-12-06",
    "slug": "tren-keberlanjutan-buka-peluang-ekspor-ini-produk-yang-dilirik"
   },
+  "92dcea56b031a85f6b8e55d0c4d9f1f264d2a696a9741944c2e2e7b384bce4e5": {
+   "t": "2026-12-09",
+   "slug": "kemenko-perekonomian-dan-kementerian-ekraf-perkuat-hilirisasi-ki"
+  },
   "93756ae61105dd5493c75bebe97b00e3f53489ccc71f833b30930778a7cb6647": {
    "t": "2026-11-20",
    "slug": "pemimpin-merasa-paling-benar-ini-bahayanya-menurut-muhammad-ismail"
@@ -1229,6 +1231,10 @@
    "t": "2026-11-17",
    "slug": "merek-kata-belum-didaftar-situs-geni-energi-belum-bisa-ditutup"
   },
+  "ac989c1fbb7513169be308f7d4950f3a9229e307d061153b693601308556c606": {
+   "t": "2026-12-09",
+   "slug": "patenkan-inovasi-usaha-ini-tarif-khusus-untuk-usaha-mikro"
+  },
   "acd53864c1d254fe5d627e8dd86e00d5ae844ff0776e0fa9b66ead6cbe95fc30": {
    "t": "2026-11-20",
    "slug": "komisi-xi-percepat-penghapusan-utang-umkm-ini-pr-ekonomi-ri"
@@ -1256,6 +1262,10 @@
   "b52cf4a436a6982bb1d1b28760553a8de327d4eedc2c0fe10aaa9987652993d2": {
    "t": "2026-11-17",
    "slug": "ingin-kredit-motor-atau-mobil-tanpa-riba-simak-cara-syariahnya"
+  },
+  "b56532e949dced6e50b4aec057fd9bb9ac0f0b399629a8f01de4dd184a812520": {
+   "t": "2026-12-09",
+   "slug": "indonesia-peringkat-ke-9-eksportir-halal-ini-peluang-umkm"
   },
   "b64244a3f0b92f9bd86de576cc635f3476d763dadb3a34f2dd37f135d35d7dc6": {
    "t": "2026-12-04",
