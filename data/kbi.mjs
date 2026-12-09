@@ -74,7 +74,8 @@ export const kbiPage = {
         school: 'Investment School',
         title: 'Strategi Investasi 2027',
         sub: 'Cara Bikin Aset Tetap Cuan di Berbagai Kondisi Market',
-        poster: 'strategi-investasi-2027',
+        // Poster bertanggal 23 Januari 2027, lihat catatan di detailInvestment.
+        poster: 'strategi-investasi-2027-23-januari',
         alt: 'Poster Investment School Strategi Investasi 2027 bersama Steven Anderson dan Deryansha',
         fakta: [
           // Jadwal dipindah dari Sabtu, 12 Desember 2026 (WA tim Kasisolusi 9 Des 2026).
@@ -150,12 +151,17 @@ export const detailInvestment = {
   school: 'Kasisolusi Investment School',
   title: 'Strategi Investasi 2027',
   sub: 'Cara Bikin Aset Tetap Cuan di Berbagai Kondisi Market',
-  poster: 'strategi-investasi-2027',
   // Jadwal dipindah ke Sabtu, 23 Januari 2027 (WA tim Kasisolusi 9 Des 2026). Sampai poster
   // baru datang, tanggal di gambar poster (dan versi 1x1-nya) ditimpa sementara: baris lama
   // dihapus, baris baru ditulis dengan Montserrat Bold 31,8 px, rata kanan pada tepi kanan
   // baris lama. Dicek 9 Des 2026: poster di halaman Lynk.id kelas ini menulis "Coming Soon"
   // di tempat tanggal.
+  // Gambar poster yang isinya berubah WAJIB diberi nama berkas baru: /assets/ disajikan dengan
+  // Cache-Control immutable setahun (vercel.json), jadi nama lama tetap menampilkan gambar lama
+  // di browser yang pernah membukanya. Bila tools/olah-aset-kbi.py dijalankan ulang dengan
+  // berkas sumber poster-steven.png, poster asli (bertanggal 12 Desember) terbentuk lagi dengan
+  // nama lama; situs tidak memakainya.
+  poster: 'strategi-investasi-2027-23-januari',
   posterAlt: 'Poster resmi Kasisolusi Investment School: Strategi Investasi 2027 bersama Steven Anderson dan Deryansha, Sabtu 23 Januari 2027 di Hotel Aloft Jakarta. Offline Pass Rp799.000, Online Pass Rp499.000.',
   tutup: '2027-01-23T17:00:00+07:00',
   // Slide 2/6 Lynk.id.

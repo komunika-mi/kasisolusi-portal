@@ -66,8 +66,10 @@ def poster(nama, slug, gelap=True):
 
 
 def mentor(slug, kotak):
-    """Foto mentor (task 51) dipotong dari poster resmi kelas yang sudah diolah; CSS membulatkannya."""
-    im = Image.open(os.path.join(OUT, 'poster-strategi-investasi-2027.webp')).convert('RGB')
+    """Foto mentor (task 51) dipotong dari poster resmi kelas yang sudah diolah; CSS membulatkannya.
+    Sejak 9 Des 2026 memakai poster bertanggal 23 Januari 2027 (isi gambarnya sama kecuali baris
+    tanggal, jauh di bawah kotak foto), karena berkas poster bernama lama sudah dihapus dari repo."""
+    im = Image.open(os.path.join(OUT, 'poster-strategi-investasi-2027-23-januari.webp')).convert('RGB')
     im = im.crop(kotak).resize((320, 320), Image.LANCZOS)
     p = os.path.join(OUT, f'mentor-{slug}.webp')
     im.save(p, 'WEBP', quality=86, method=6)
