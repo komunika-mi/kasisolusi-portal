@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-25": {
-   "berita": 1,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.018265
-  },
   "2026-11-26": {
    "berita": 6,
    "tips": 0,
@@ -91,6 +85,12 @@
    "tips": 0,
    "evergreen": 2,
    "biayaUsd": 0.026641
+  },
+  "2026-12-10": {
+   "berita": 1,
+   "tips": 0,
+   "evergreen": 1,
+   "biayaUsd": 0.009945
   }
  },
  "kunci": {
@@ -215,12 +215,6 @@
    "slug": "rantai-nilai-halal-jateng-menguat-umkm-bisa-tembus-pasar-lebih-luas",
    "judul": "Penguatan Rantai Nilai Halal Buka Peluang Industri Jawa Tengah Tembus Pasar Lebih Luas"
   },
-  "https://bpjph.halal.go.id/read/perkuat-ekonomi-syariah-lampung-integrasikan-sertifikasi-halal-dalam-agenda-pembangunan-daerah": {
-   "t": "2026-11-25",
-   "hasil": "terbit",
-   "slug": "sertifikasi-halal-masuk-agenda-pembangunan-lampung-ini-peluang-umkm",
-   "judul": "Perkuat Ekonomi Syariah, Lampung Integrasikan Sertifikasi Halal dalam Agenda Pembangunan Daerah"
-  },
   "https://bpjph.halal.go.id/read/perkuat-halal-supply-chain-bpjph-kemenko-perekonomian-gelar-kunjungan-kerja-ke-pelaku-usaha": {
    "t": "2026-12-03",
    "hasil": "terbit",
@@ -268,6 +262,12 @@
    "hasil": "terbit",
    "slug": "begini-cara-daftar-sipp-online-bpjs-ketenagakerjaan-untuk-perusahaan",
    "judul": "SIPP Online untuk Melaporkan Data Perusahaan ke BPJS Ketenagakerjaan"
+  },
+  "https://bpjsketenagakerjaan.go.id/artikel/18903/artikel-yuk,-kenalan-dengan-plkk-bpjs-ketenagakerjaan!.bpjs": {
+   "t": "2026-12-10",
+   "hasil": "terbit",
+   "slug": "kecelakaan-kerja-kenali-plkk-bpjs-ketenagakerjaan-dan-cara-aksesnya",
+   "judul": "Berobat di PLKK Saat Mengalami Kecelakaan Kerja"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/18971/artikel-apa-itu-pds-ini-cara-agar-perusahaan-aman-dari-kategori-pds.bpjs": {
    "t": "2026-12-06",
@@ -347,6 +347,12 @@
    "slug": "maluku-siapkan-perda-ki-pelindungan-merek-umkm-jadi-fokus",
    "judul": "Perda Kekayaan Intelektual di Maluku Ditargetkan Rampung 2027"
   },
+  "https://dgip.go.id/artikel/detail-artikel-berita/permohonan-kekayaan-intelektual-tumbuh-16-persen-sepanjang-2026": {
+   "t": "2026-12-10",
+   "hasil": "terbit",
+   "slug": "catatkan-hak-cipta-kini-gratis-permohonan-ki-naik-16-03-persen",
+   "judul": "Permohonan Kekayaan Intelektual Tumbuh 16 Persen Sepanjang 2026"
+  },
   "https://dgip.go.id/artikel/detail-artikel-berita/ruu-hak-cipta-bahas-batas-penggunaan-karya-manusia-dalam-pelatihan-ai": {
    "t": "2026-12-09",
    "hasil": "ditolak",
@@ -358,6 +364,12 @@
    "hasil": "terbit",
    "slug": "ciptaan-apa-saja-yang-dilindungi-hak-cipta-dan-berapa-lama",
    "judul": "Tanya Jawab Seputar Perlindungan Hak Cipta"
+  },
+  "https://dgip.go.id/faq/daftar-faq/paten/paten-umum": {
+   "t": "2026-12-10",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: BAHAN membahas paten dan paten sederhana, topik yang sama dengan artikel evergreen '6 Hal soal Paten dan Paten...",
+   "judul": "Tanya Jawab Seputar Paten untuk Penemu dan Pelaku Usaha"
   },
   "https://dgip.go.id/menu-utama/desain-industri/pengenalan": {
    "t": "2026-12-03",
@@ -388,12 +400,6 @@
    "hasil": "terbit",
    "slug": "jarang-diketahui-indikasi-geografis-bisa-lindungi-produk-khas-daerah",
    "judul": "Mengenal Indikasi Geografis untuk Produk Khas Daerah"
-  },
-  "https://dgip.go.id/menu-utama/merek/biaya": {
-   "t": "2026-11-25",
-   "hasil": "terbit",
-   "slug": "mau-daftarkan-merek-ini-tarif-resmi-untuk-usaha-mikro-dan-kecil",
-   "judul": "Biaya Pendaftaran Merek bagi Usaha Mikro dan Kecil"
   },
   "https://dgip.go.id/menu-utama/merek/pengenalan": {
    "t": "2026-11-27",
@@ -655,12 +661,6 @@
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (21% untaian 8 kata sama, terpanjang 41 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Penguatan Perlindungan Konsumen Ciptakan Perdagangan Berdaya Saing"
   },
-  "https://lpdb.go.id/alur-proses": {
-   "t": "2026-11-25",
-   "hasil": "terbit",
-   "slug": "mau-ajukan-dana-bergulir-lpdb-cek-syarat-koperasi-ini",
-   "judul": "Syarat Koperasi Mengajukan Dana Bergulir LPDB"
-  },
   "https://lpdb.go.id/faq": {
    "t": "2026-11-27",
    "hasil": "ditolak",
@@ -775,6 +775,12 @@
    "alasan": "model menilai tidak layak: BAHAN hanya judul dan deskripsi resmi episode Podcast Kasisolusi yang membahas pengalaman hukum, praktik ekonomi...",
    "judul": "Jusuf Hamka Blak-blakan soal Hotman Paris: \"Pengacara Profesional Jangan Modal Bacot Doang!\""
   },
+  "yt:z3EgQAL7Tqs": {
+   "t": "2026-12-10",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: BAHAN membahas perlindungan anak dan kasus bullying, bukan soal UMKM, usaha, atau pekerja mandiri, sehingga di luar...",
+   "judul": "Bullying di Depan Mata, Kok Gak Ada yang Bantu⁉️ Ketua Komnas Anak Buka Suara soal Perlindungan Anak"
+  },
   "yt:zJHsbcTxUAw": {
    "t": "2026-12-03",
    "hasil": "ditolak",
@@ -854,6 +860,10 @@
   "1f7e0498f255703f7e2ee37a8121606ba2bdb0e408db1c96507b84c627839be6": {
    "t": "2026-11-29",
    "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya"
+  },
+  "25217b8337253508d5dc1948b46b952b4826e683fe35d149592afc4d3085fb06": {
+   "t": "2026-12-10",
+   "slug": "kecelakaan-kerja-kenali-plkk-bpjs-ketenagakerjaan-dan-cara-aksesnya"
   },
   "25c18a67ef515da8ffe21506069ca2598f364084ea5b035362d2f30ba97568ad": {
    "t": "2026-11-27",
@@ -1134,6 +1144,10 @@
   "85e7f10854613cff00db2a55d52b4494ee6992cc19aa8ba16482a7d2079e6cef": {
    "t": "2026-12-04",
    "slug": "50-founder-startup-terpilih-ekraf-tech-summit-2026-perkuat-jejaring"
+  },
+  "861639475dc57b7d4301d99eeec32acc5ebe1da20411be33e23deaa02dfb18b0": {
+   "t": "2026-12-10",
+   "slug": "catatkan-hak-cipta-kini-gratis-permohonan-ki-naik-16-03-persen"
   },
   "86f75d3c0d9e250e5e4fc99a8128cf5d4221fd7a38556db2a032b006c824bde5": {
    "t": "2026-12-06",
