@@ -43,8 +43,12 @@ export const kbiPage = {
 
   program: {
     label: 'Program Terdekat KBI',
-    title: 'Amankan Kursi Anda Sebelum Pendaftaran Ditutup.',
-    desc: 'Program pilihan bersama praktisi dengan jadwal dan kuota terbatas. Pilih kelas yang paling relevan dan daftar sekarang sebelum periode pendaftaran berakhir.',
+    // Judul dan keterangan diganti 10 Des 2026 (usulan kami, disetujui lewat WA) karena dua
+    // dari tiga kartunya kini e-book dan e-course, tanpa jadwal dan kuota. Sebelumnya:
+    // "Amankan Kursi Anda Sebelum Pendaftaran Ditutup." Titik di akhir judul mengikuti gaya
+    // judul bagian KBI lainnya.
+    title: 'Kelas dan Materi Pilihan dari Mentor KBI.',
+    desc: 'Ikuti kelas bersama praktisi, atau pelajari e-book dan e-course dari mentor Kasisolusi kapan saja.',
     // `tutup` = saat pendaftaran dan klaim "akan datang" dimatikan otomatis (task 31).
     // `terbuka: true` hanya bila status pendaftaran sudah dicek di halaman pendaftarannya.
     // WA tim Kasisolusi 9 Des 2026: kartu Affiliate Blueprint dan Mini MBA (pendaftarannya
