@@ -87,10 +87,10 @@
    "biayaUsd": 0.026641
   },
   "2026-12-10": {
-   "berita": 1,
+   "berita": 4,
    "tips": 0,
-   "evergreen": 1,
-   "biayaUsd": 0.009945
+   "evergreen": 3,
+   "biayaUsd": 0.036948
   }
  },
  "kunci": {
@@ -209,6 +209,12 @@
    "alasan": "gagal penjaga dua kali: kutipan tidak ditemukan persis di bahan: \"Percayalah pilihan orang itu akan jatuh kepada (produk denga...\"; kutipan langsung tidak boleh dikarang | kutipan tidak ditemukan...",
    "judul": "Kepala BPJPH: UMKM Banggalah Tampilkan Label Halal untuk Tingkatkan Kepercayaan dan Daya Saing Produk"
   },
+  "https://bpjph.halal.go.id/read/kunjungi-uac-mojokerto-bpjph-optimalkan-peran-pesantren-untuk-perkuat-kesadaran-halal": {
+   "t": "2026-12-10",
+   "hasil": "terbit",
+   "slug": "pesantren-didorong-jadi-penggerak-literasi-halal-ini-peluang-umk",
+   "judul": "Kunjungi UAC Mojokerto, BPJPH Optimalkan Peran Pesantren untuk Perkuat Kesadaran Halal"
+  },
   "https://bpjph.halal.go.id/read/penguatan-rantai-nilai-halal-buka-peluang-industri-jawa-tengah-tembus-pasar-lebih-luas": {
    "t": "2026-11-30",
    "hasil": "terbit",
@@ -263,11 +269,23 @@
    "slug": "begini-cara-daftar-sipp-online-bpjs-ketenagakerjaan-untuk-perusahaan",
    "judul": "SIPP Online untuk Melaporkan Data Perusahaan ke BPJS Ketenagakerjaan"
   },
+  "https://bpjsketenagakerjaan.go.id/artikel/18902/artikel-3-program-jaminan-untuk-peserta-bukan-penerima-upah-(bpu).bpjs": {
+   "t": "2026-12-10",
+   "hasil": "terbit",
+   "slug": "ternyata-pekerja-mandiri-bisa-ikut-3-jaminan-bpjs-ketenagakerjaan",
+   "judul": "Tiga Jaminan yang Bisa Diikuti Pekerja Mandiri"
+  },
   "https://bpjsketenagakerjaan.go.id/artikel/18903/artikel-yuk,-kenalan-dengan-plkk-bpjs-ketenagakerjaan!.bpjs": {
    "t": "2026-12-10",
    "hasil": "terbit",
    "slug": "kecelakaan-kerja-kenali-plkk-bpjs-ketenagakerjaan-dan-cara-aksesnya",
    "judul": "Berobat di PLKK Saat Mengalami Kecelakaan Kerja"
+  },
+  "https://bpjsketenagakerjaan.go.id/artikel/18963/artikel-besaran-iuran-bpjs-ketenagakerjaan-untuk-peserta-bukan-penerima-upah-bpu.bpjs": {
+   "t": "2026-12-10",
+   "hasil": "terbit",
+   "slug": "rincian-iuran-bpjs-ketenagakerjaan-untuk-pekerja-mandiri",
+   "judul": "Besaran Iuran BPJS Ketenagakerjaan bagi Pekerja Mandiri"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/18971/artikel-apa-itu-pds-ini-cara-agar-perusahaan-aman-dari-kategori-pds.bpjs": {
    "t": "2026-12-06",
@@ -619,6 +637,12 @@
    "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya",
    "judul": "Wamen Ekraf: Inovasi dan Kolaborasi Kunci Jenama Indonesia Bersaing di Pasar Global"
   },
+  "https://kemendag.go.id/berita/siaran-pers/desa-bisa-ekspor-bawa-ikan-hias-desa-jampang-tembus-tiga-negara": {
+   "t": "2026-12-10",
+   "hasil": "terbit",
+   "slug": "ikan-hias-desa-jampang-tembus-mesir-pakistan-dan-kanada",
+   "judul": "Desa BISA Ekspor Bawa Ikan Hias Desa Jampang Tembus Tiga Negara"
+  },
   "https://kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara": {
    "t": "2026-11-27",
    "hasil": "terbit",
@@ -661,6 +685,12 @@
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (21% untaian 8 kata sama, terpanjang 41 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Penguatan Perlindungan Konsumen Ciptakan Perdagangan Berdaya Saing"
   },
+  "https://kemendag.go.id/berita/siaran-pers/permintaan-berlanjut-pelaku-usaha-rempah-teruskan-ekspor-ke-taiwan": {
+   "t": "2026-12-10",
+   "hasil": "terbit",
+   "slug": "rempah-indonesia-kembali-diekspor-ke-taiwan-nilainya-rp-1-12-miliar",
+   "judul": "Permintaan Berlanjut, Pelaku Usaha Rempah Teruskan Ekspor ke Taiwan"
+  },
   "https://lpdb.go.id/faq": {
    "t": "2026-11-27",
    "hasil": "ditolak",
@@ -702,6 +732,12 @@
    "hasil": "terbit",
    "slug": "usaha-tutup-status-pajak-bisa-dinonaktifkan-di-djp-ini-caranya",
    "judul": "Status Wajib Pajak Nonaktif saat Usaha Berhenti"
+  },
+  "https://pnm.co.id/berita/direktur-utama-pnm-raih-outstanding-leadership-in-inclusive-financing-di-cnbc-indonesia-awards-2026": {
+   "t": "2026-12-10",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: Inti bahan adalah penghargaan kepemimpinan korporat untuk Direktur Utama PNM, bukan informasi atau layanan yang...",
+   "judul": "Direktur Utama PNM Raih Outstanding Leadership in Inclusive Financing di CNBC Indonesia Awards 2026"
   },
   "https://pnm.co.id/berita/pnm-raih-annual-report-award-2025-perkuat-komitmen-transparansi-dan-tata-kelola-perusahaan": {
    "t": "2026-11-26",
@@ -796,6 +832,10 @@
   "0132ea7a480270d6ed75d28f3f383776a7e44dde004f3b37289b1588280388e2": {
    "t": "2026-11-19",
    "slug": "musisi-daerah-bisa-belajar-bisnis-dan-hak-cipta-lewat-aktif-musik"
+  },
+  "045416aed7e741b281559d309018278dfee423ea1df3cda2be4d1c58d24d62e6": {
+   "t": "2026-12-10",
+   "slug": "rempah-indonesia-kembali-diekspor-ke-taiwan-nilainya-rp-1-12-miliar"
   },
   "0484bc4e9322f724bfd7d11691a6a279a90c002091300cdba00bd7545625c70d": {
    "t": "2026-11-22",
@@ -928,6 +968,10 @@
   "3d5ac6eb731da2b26ce41f879ad66cf19ea9a7cf51b9d4f8bfcefe6bc561ea15": {
    "t": "2026-11-30",
    "slug": "mau-impor-bahan-baku-untuk-ekspor-kenali-fasilitas-kite"
+  },
+  "3d82efd76d7c97887e4d75726977e89d1a716f89abb33a76a5dc970dfbdb8be2": {
+   "t": "2026-12-10",
+   "slug": "ikan-hias-desa-jampang-tembus-mesir-pakistan-dan-kanada"
   },
   "3d911462763ed852f018c518ee93f22dca7201a753b9a8c2b56c785db59933c1": {
    "t": "2026-11-16",
@@ -1072,6 +1116,10 @@
   "69dc97097405ea2d4094d71cea2c133ea301ba8d082c383a219575a81fa5fdd0": {
    "t": "2026-12-02",
    "slug": "standar-halal-indonesia-masuk-rantai-pasok-peluang-baru-umkm"
+  },
+  "6a0120e1bab410524d59256de6ab756a293823c887568c47e87561107ed5fc99": {
+   "t": "2026-12-10",
+   "slug": "rincian-iuran-bpjs-ketenagakerjaan-untuk-pekerja-mandiri"
   },
   "6b04bdd95ac571009078ed1ac6dbd71680ccaff16a7b52679141f1c2ef3b32d0": {
    "t": "2026-12-05",
@@ -1261,6 +1309,10 @@
    "t": "2026-12-01",
    "slug": "mau-catatkan-hak-cipta-ini-dokumen-dan-langkah-resminya"
   },
+  "aee11751d34a25f6271ac5cf0847dd16784ddd83e2be1efbbc748a284e578980": {
+   "t": "2026-12-10",
+   "slug": "pesantren-didorong-jadi-penggerak-literasi-halal-ini-peluang-umk"
+  },
   "af6e087c42f2e131653458d836f870d2873e1f465f2f5bd19d4745fae9a6d918": {
    "t": "2026-11-20",
    "slug": "pelaku-gim-papan-dan-film-lokal-bali-dapat-pelatihan-desa-kreatif"
@@ -1336,6 +1388,10 @@
   "ca5a6a5ff1e871bb10ad1ad7bbc9ab42c34c79694ea8cc6bba210c7ce91dda49": {
    "t": "2026-12-05",
    "slug": "usaha-sering-transfer-ke-banyak-pihak-kenali-3-fitur-bi-fast-ini"
+  },
+  "cb193e8b948996cf2ac3d057787340c07fe9fa08c5cedc432876b02072540433": {
+   "t": "2026-12-10",
+   "slug": "ternyata-pekerja-mandiri-bisa-ikut-3-jaminan-bpjs-ketenagakerjaan"
   },
   "cc1e77a1653a03131957baa88f96a2708cbb9550474d5fcc4af0706bb481885f": {
    "t": "2026-11-22",
