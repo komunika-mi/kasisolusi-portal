@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-26": {
-   "berita": 6,
-   "tips": 0,
-   "evergreen": 3,
-   "biayaUsd": 0.077742
-  },
   "2026-11-27": {
    "berita": 6,
    "tips": 0,
@@ -91,6 +85,12 @@
    "tips": 0,
    "evergreen": 3,
    "biayaUsd": 0.036948
+  },
+  "2026-12-11": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 1,
+   "biayaUsd": 0.024068
   }
  },
  "kunci": {
@@ -149,12 +149,6 @@
    "slug": "qris-tuntas-tarik-tunai-transfer-dan-setor-tunai-begini-caranya",
    "judul": "QRIS Tuntas untuk Tarik Tunai, Transfer, dan Setor Tunai"
   },
-  "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx": {
-   "t": "2026-11-26",
-   "hasil": "terbit",
-   "slug": "mau-terima-qris-ini-ketentuan-biaya-dari-bank-indonesia",
-   "judul": "Mengenal QRIS untuk Pembayaran Usaha"
-  },
   "https://bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-memastikan-pembayaran-qris-benar-benar-masuk.aspx": {
    "t": "2026-12-02",
    "hasil": "terbit",
@@ -202,12 +196,6 @@
    "hasil": "terbit",
    "slug": "standar-halal-indonesia-masuk-rantai-pasok-peluang-baru-umkm",
    "judul": "Kepala BPJPH: Standar Halal Indonesia Perkuat Rantai Pasok Produk Halal Global"
-  },
-  "https://bpjph.halal.go.id/read/kepala-bpjph-umkm-banggalah-tampilkan-label-halal-untuk-tingkatkan-kepercayaan-dan-daya-saing-produk": {
-   "t": "2026-11-26",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: kutipan tidak ditemukan persis di bahan: \"Percayalah pilihan orang itu akan jatuh kepada (produk denga...\"; kutipan langsung tidak boleh dikarang | kutipan tidak ditemukan...",
-   "judul": "Kepala BPJPH: UMKM Banggalah Tampilkan Label Halal untuk Tingkatkan Kepercayaan dan Daya Saing Produk"
   },
   "https://bpjph.halal.go.id/read/kunjungi-uac-mojokerto-bpjph-optimalkan-peran-pesantren-untuk-perkuat-kesadaran-halal": {
    "t": "2026-12-10",
@@ -293,11 +281,25 @@
    "slug": "cara-usaha-terhindar-dari-kategori-pds-bpjs-ketenagakerjaan",
    "judul": "Perusahaan Daftar Sebagian (PDS) dan Cara Menghindarinya"
   },
-  "https://bpjsketenagakerjaan.go.id/cara-membayar-iuran.html": {
-   "t": "2026-11-26",
+  "https://bpjsketenagakerjaan.go.id/artikel/19012/artikel-memutuskan-resign-bisakah-klaim-jkp-bpjs-ketenagakerjaan.bpjs": {
+   "t": "2026-12-11",
    "hasil": "terbit",
-   "slug": "5-cara-bayar-iuran-bpjs-ketenagakerjaan-sesuai-segmen-pekerja",
-   "judul": "Pilihan Cara Membayar Iuran BPJS Ketenagakerjaan"
+   "slug": "resign-lalu-wirausaha-ini-beda-klaim-jkp-dan-jht",
+   "judul": "Mengundurkan Diri, Bisakah Pekerja Mengklaim JKP?"
+  },
+  "https://bpjsketenagakerjaan.go.id/cara-mencairkan-saldo-jht.html": {
+   "t": "2026-12-11",
+   "hasil": "gagal",
+   "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
+   "judul": "Syarat dan Cara Mencairkan Saldo Jaminan Hari Tua (JHT)",
+   "coba": 1
+  },
+  "https://bpjsketenagakerjaan.go.id/jasa-konstruksi.html": {
+   "t": "2026-12-11",
+   "hasil": "gagal",
+   "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
+   "judul": "Perlindungan BPJS Ketenagakerjaan bagi Pekerja Jasa Konstruksi",
+   "coba": 1
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-bahas-penguatan-komersialisasi-indikasi-geografis-dan-pelatihan-jurnalis-dalam-rencana-kerja-2027": {
    "t": "2026-12-05",
@@ -310,12 +312,6 @@
    "hasil": "terbit",
    "slug": "batik-cirebon-dibidik-mendunia-ini-cara-lindungi-karyanya",
    "judul": "DJKI dan WIPO Upayakan Angkat Pelindungan Kekayaan Intelektual Batik Cirebon ke Tingkat Global"
-  },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-ikuti-workshop-wipo-green-ip-bahas-klaim-lingkungan-pada-merek": {
-   "t": "2026-11-26",
-   "hasil": "terbit",
-   "slug": "klaim-ramah-lingkungan-di-merek-harus-kredibel-ini-kata-djki",
-   "judul": "DJKI Ikuti Workshop WIPO Green IP, Bahas Klaim Lingkungan pada Merek"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-matangkan-persiapan-program-pembiayaan-umk-berbasis-kekayaan-intelektual": {
    "t": "2026-12-02",
@@ -588,36 +584,17 @@
    "slug": "santri-dayah-aceh-jaya-disiapkan-jadi-kreator-program-ekraf-disusun",
    "judul": "Menteri Ekraf Ajak Santri Aceh Jaya Jadi Kreator Masa Depan"
   },
-  "https://ekraf.go.id/news/menteri-ekraf-gandeng-universitas-teuku-umar-kembangkan-ekosistem-ekonomi-kreatif": {
-   "t": "2026-11-26",
-   "hasil": "gagal",
-   "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
-   "judul": "Menteri Ekraf Gandeng Universitas Teuku Umar Kembangkan Ekosistem Ekonomi Kreatif Aceh",
-   "coba": 1
-  },
   "https://ekraf.go.id/news/menteri-ekraf-musik-hyperlocal-punya-nilai": {
    "t": "2026-11-28",
    "hasil": "terbit",
    "slug": "ekraf-dorong-musik-daerah-jadi-sumber-pendapatan-ini-kata-menteri",
    "judul": "Menteri Ekraf: Musik \"Hyperlocal\" Punya Nilai Ekonomi"
   },
-  "https://ekraf.go.id/news/pemerintah-ajak-pelaku-umkm-gandeng-ai-sebagai-asisten-bisnis": {
-   "t": "2026-11-26",
-   "hasil": "terbit",
-   "slug": "pemerintah-ajak-umkm-pakai-ai-untuk-layani-pelanggan-24-jam",
-   "judul": "Pemerintah Ajak Pelaku UMKM Gandeng AI sebagai Asisten Bisnis Digital"
-  },
   "https://ekraf.go.id/news/ratusan-kreator-muda-adu-inovasi-di-panggung-gimersia-playday": {
    "t": "2026-12-06",
    "hasil": "terbit",
    "slug": "peluang-kreator-gim-lokal-unjuk-karya-di-gimersia-playday-2026",
    "judul": "Ratusan Kreator Muda Adu Inovasi di Panggung Gimersia Playday Bandung"
-  },
-  "https://ekraf.go.id/news/santri-fest-2026-hadirkan-ruang-kreativitas-dan-kewirausahaan-bagi-santri": {
-   "t": "2026-11-26",
-   "hasil": "terbit",
-   "slug": "peluang-usaha-kreatif-bagi-santri-dibuka-lewat-santri-fest-2026",
-   "judul": "Santri Fest 2026 Hadirkan Ruang Kreativitas dan Kewirausahaan bagi Santri Aceh"
   },
   "https://ekraf.go.id/news/tak-cukup-jago-masak-pelaku-kuliner-malang-dibekali-ilmu-bisnis": {
    "t": "2026-12-03",
@@ -636,6 +613,18 @@
    "hasil": "terbit",
    "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya",
    "judul": "Wamen Ekraf: Inovasi dan Kolaborasi Kunci Jenama Indonesia Bersaing di Pasar Global"
+  },
+  "https://ekraf.go.id/news/wamen-ekraf-kekayaan-intelektual-jadi-aset-penting-umkm-tembus-pasar": {
+   "t": "2026-12-11",
+   "hasil": "terbit",
+   "slug": "mau-tembus-pasar-global-umkm-diminta-perkuat-merek-dan-ki",
+   "judul": "Wamen Ekraf: Kekayaan Intelektual Jadi Aset Penting UMKM Tembus Pasar Global"
+  },
+  "https://ekraf.go.id/news/wamen-ekraf-perluas-akses-gim-indonesia-ke-pasar-global-lewat-peluncuran": {
+   "t": "2026-12-11",
+   "hasil": "terbit",
+   "slug": "nintendo-masuk-resmi-pengembang-gim-lokal-dapat-akses-dev-kit",
+   "judul": "Wamen Ekraf: Perluas Akses Gim Indonesia ke Pasar Global Lewat Peluncuran Nintendo"
   },
   "https://kemendag.go.id/berita/siaran-pers/desa-bisa-ekspor-bawa-ikan-hias-desa-jampang-tembus-tiga-negara": {
    "t": "2026-12-10",
@@ -661,23 +650,17 @@
    "slug": "tren-keberlanjutan-buka-peluang-ekspor-ini-produk-yang-dilirik",
    "judul": "Keberlanjutan Jadi Peluang Strategis Ekspor Indonesia"
   },
-  "https://kemendag.go.id/berita/siaran-pers/kemendag-buka-peluang-ekspor-jasa-manajemen-fasilitas-ke-pasar-teluk": {
-   "t": "2026-11-26",
-   "hasil": "terbit",
-   "slug": "peluang-ekspor-jasa-manajemen-fasilitas-ke-pasar-teluk-terbuka",
-   "judul": "Kemendag Buka Peluang Ekspor Jasa Manajemen Fasilitas ke Pasar Teluk"
-  },
   "https://kemendag.go.id/berita/siaran-pers/kemendag-dan-bank-indonesia-terus-memperkuat-sinergi-mengembangkan-umkm": {
    "t": "2026-12-01",
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Topik bahan ini sudah pernah dibahas Kasisolusi dalam artikel berjudul \"Peluang UMKM Tembus Pasar Global Lewat Sinergi...",
    "judul": "Kemendag dan Bank Indonesia Terus Memperkuat Sinergi Mengembangkan UMKM"
   },
-  "https://kemendag.go.id/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027": {
-   "t": "2026-11-26",
-   "hasil": "terbit",
-   "slug": "logistik-efisien-kunci-ekspor-2027-perizinan-kini-satu-pintu",
-   "judul": "Logistik Efisien Perkuat Daya Saing Ekspor 2027"
+  "https://kemendag.go.id/berita/siaran-pers/pelaku-usaha-kunci-sukses-indonesia-eu-cepa": {
+   "t": "2026-12-11",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: Topik bahan sudah dibahas di artikel Kasisolusi yang terbit, yaitu 'Ekspor ke Uni Eropa Terpusat di Tiga Negara, I-EU...",
+   "judul": "Pelaku Usaha Kunci Sukses Indonesia-EU CEPA"
   },
   "https://kemendag.go.id/berita/siaran-pers/penguatan-perlindungan-konsumen-ciptakan-perdagangan-berdaya-saing": {
    "t": "2026-12-04",
@@ -709,12 +692,6 @@
    "slug": "8-hal-soal-spt-masa-ppn-yang-perlu-diketahui-pemilik-usaha",
    "judul": "Kewajiban SPT Masa PPN bagi Pemilik Usaha yang Sudah PKP"
   },
-  "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pelaporan/spt-tahunan": {
-   "t": "2026-11-26",
-   "hasil": "terbit",
-   "slug": "5-hal-soal-lapor-spt-tahunan-untuk-pemilik-usaha",
-   "judul": "Batas Waktu dan Tata Cara Lapor SPT Tahunan Pemilik Usaha"
-  },
   "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pendaftaran/pengukuhan-pkp": {
    "t": "2026-11-27",
    "hasil": "terbit",
@@ -739,11 +716,11 @@
    "alasan": "model menilai tidak layak: Inti bahan adalah penghargaan kepemimpinan korporat untuk Direktur Utama PNM, bukan informasi atau layanan yang...",
    "judul": "Direktur Utama PNM Raih Outstanding Leadership in Inclusive Financing di CNBC Indonesia Awards 2026"
   },
-  "https://pnm.co.id/berita/pnm-raih-annual-report-award-2025-perkuat-komitmen-transparansi-dan-tata-kelola-perusahaan": {
-   "t": "2026-11-26",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Isi BAHAN hanya siaran pers penghargaan tata kelola perusahaan (Annual Report Award 2025) yang diterima PT Permodalan...",
-   "judul": "PNM Raih Annual Report Award 2025, Perkuat Komitmen Transparansi dan Tata Kelola Perusahaan"
+  "https://pnm.co.id/berita/pnm-bersama-polda-metro-jaya-perluas-kesempatan-ekonomi-inklusif-bagi-masyarakat-marginal": {
+   "t": "2026-12-11",
+   "hasil": "terbit",
+   "slug": "akses-usaha-untuk-difabel-dan-lansia-disiapkan-ini-peran-pnm",
+   "judul": "PNM Bersama Polda Metro Jaya Perluas Kesempatan Ekonomi Inklusif bagi Masyarakat Marginal"
   },
   "https://pnm.co.id/berita/pnm-raih-penghargaan-asean-corporate-reputation-leadership-dalam-apcr-2026": {
    "t": "2026-12-07",
@@ -756,12 +733,6 @@
    "hasil": "terbit",
    "slug": "pnm-raih-gold-rating-asrrat-pendampingan-ultra-mikro-disorot",
    "judul": "PNM Raih Penghargaan Gold Rating dari ASSRAT 2026"
-  },
-  "https://pnm.co.id/berita/raih-peringkat-tertinggi-fitch-rating-pnm-jaga-keberlanjutan-pemberdayaan-nasabah": {
-   "t": "2026-11-26",
-   "hasil": "terbit",
-   "slug": "pembiayaan-umkm-mekaar-dijaga-pnm-raih-peringkat-tertinggi-fitch",
-   "judul": "Raih Peringkat Tertinggi Fitch Rating, PNM Jaga Keberlanjutan Pemberdayaan Nasabah"
   },
   "yt:8GZaVO6oX1Q": {
    "t": "2026-12-05",
@@ -840,6 +811,10 @@
   "0484bc4e9322f724bfd7d11691a6a279a90c002091300cdba00bd7545625c70d": {
    "t": "2026-11-22",
    "slug": "petani-dan-umkm-bisa-jualan-ke-eropa-lewat-ieu-cepa"
+  },
+  "06e37118ecbf4d38463c2d42196045aeb02e720e0a3c0e34343f9db7b26ba95f": {
+   "t": "2026-12-11",
+   "slug": "mau-tembus-pasar-global-umkm-diminta-perkuat-merek-dan-ki"
   },
   "0b68551b8dee3de93a253f47583e780190606ef7ed6e2abca9adabafc9e8b441": {
    "t": "2026-12-06",
@@ -952,6 +927,10 @@
   "34966792bcab5ad31d5563d29497472cba0290a6e0ad52bfb98284d8f53a311b": {
    "t": "2026-12-08",
    "slug": "batik-cirebon-dibidik-mendunia-ini-cara-lindungi-karyanya"
+  },
+  "35a76ddcc4016555346601cc539ca280de8e60c236d45654135b362efd2d2383": {
+   "t": "2026-12-11",
+   "slug": "akses-usaha-untuk-difabel-dan-lansia-disiapkan-ini-peran-pnm"
   },
   "38c7ac665a5f6f15a38ceaa6930768bde7c5e374c44eb066ad0d6220f483445e": {
    "t": "2026-11-18",
@@ -1261,6 +1240,10 @@
    "t": "2026-12-03",
    "slug": "8-hal-soal-spt-masa-ppn-yang-perlu-diketahui-pemilik-usaha"
   },
+  "9fda513ba5a2066fd99c074089cc858910cd70ea459d8d4b01e621b3b54e56e4": {
+   "t": "2026-12-11",
+   "slug": "nintendo-masuk-resmi-pengembang-gim-lokal-dapat-akses-dev-kit"
+  },
   "a1fbc21f44740a413979bfacc2db95aa0c1e28e9081be76d8b83c3f5dfb6f02c": {
    "t": "2026-11-24",
    "slug": "mau-daftarkan-usaha-dan-pekerja-ke-bpjs-ketenagakerjaan-ini-caranya"
@@ -1288,6 +1271,10 @@
   "a89ea0be1547b07102ab34de15ec1b9f3bee90c7244e9dde82a48a7b3c430852": {
    "t": "2026-12-07",
    "slug": "debut-fia-rallycross-2026-bengkel-modifikasi-bisa-naik-kelas"
+  },
+  "a95c894896b59ef4c7a91efd137276bf1708842992536b173c07726598dc76e9": {
+   "t": "2026-12-11",
+   "slug": "resign-lalu-wirausaha-ini-beda-klaim-jkp-dan-jht"
   },
   "aa19b80b89ea91dca2642d6a4c1b77b8e087898c053fbddcf277eecc71123f68": {
    "t": "2026-11-17",
