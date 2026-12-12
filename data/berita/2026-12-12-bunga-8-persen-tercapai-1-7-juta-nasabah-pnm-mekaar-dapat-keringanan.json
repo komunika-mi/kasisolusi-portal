@@ -1,0 +1,77 @@
+{
+  "slug": "bunga-8-persen-tercapai-1-7-juta-nasabah-pnm-mekaar-dapat-keringanan",
+  "title": "Bunga 8 Persen Tercapai, 1,7 Juta Nasabah PNM Mekaar Dapat Keringanan",
+  "dek": "PT Permodalan Nasional Madani (Persero) mencapai target penyaluran KPPS 8 persen kepada nasabah PNM Mekaar. Pada 6 Desember 2026, 1.756.879 nasabah telah merasakan bunga 8 persen.",
+  "kanal": "keuangan",
+  "date": "2026-12-12",
+  "dibuat": "2026-12-12T08:33:01+07:00",
+  "jenis": "berita",
+  "otomatis": true,
+  "kunci": "https://pnm.co.id/berita/perluas-akses-pembiayaan-terjangkau-pnm-capai-target-17-juta-nasabah-penerima-kpps-8-persen",
+  "img": "/assets/berita/bunga-8-persen-tercapai-1-7-juta-nasabah-pnm-mekaar-dapat-keringanan.webp",
+  "imgAlt": "Ilustrasi kios pasar kecil dengan keranjang anyaman dan hasil bumi",
+  "foto": "Ilustrasi AI",
+  "takeaways": [
+    "PNM menyatakan target penyaluran KPPS 8 persen kepada nasabah PNM Mekaar telah tercapai.",
+    "Pada 6 Desember 2026, 1.756.879 nasabah telah merasakan bunga 8 persen.",
+    "Bunga yang lebih ringan memberi ruang tambahan untuk modal kerja dan kebutuhan keluarga."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "PT Permodalan Nasional Madani (Persero) menyatakan telah mencapai target penyaluran Kredit Program Perempuan Prasejahtera (KPPS) 8 persen kepada nasabah PNM Mekaar. Capaian itu disebut memperluas akses pembiayaan yang lebih terjangkau bagi perempuan prasejahtera. Hal ini tertuang dalam siaran pers perusahaan yang terbit 10 Desember 2026."
+    },
+    {
+      "type": "p",
+      "text": "Menurut siaran pers itu, program KPPS 8 persen menjadi langkah pemerintahan Presiden Prabowo Subianto untuk meringankan beban pembiayaan masyarakat, khususnya perempuan pengusaha ultra mikro. Nasabah PNM Mekaar memperoleh penyesuaian suku bunga menjadi 8 persen."
+    },
+    {
+      "type": "h2",
+      "text": "Target Penyaluran KPPS 8 Persen Tercapai"
+    },
+    {
+      "type": "p",
+      "text": "Direktur Bisnis dan SDM PNM, Henry Yunus Kamang Pangemanan, mengatakan bahwa pada 6 Desember 2026 sebanyak 1.756.879 nasabah telah merasakan bunga 8 persen. Mereka juga memiliki alokasi tambahan untuk mengembangkan usaha."
+    },
+    {
+      "type": "p",
+      "text": "Henry menilai capaian itu menjadi bukti bahwa akses pembiayaan yang terjangkau perlu berjalan beriringan dengan pendampingan yang berkelanjutan. Menurutnya, PNM akan terus memastikan penyaluran KPPS 8 persen berjalan dengan memperhatikan ketepatan sasaran, kualitas pembiayaan, serta kesiapan operasional di lapangan."
+    },
+    {
+      "type": "h2",
+      "text": "Manfaat Bunga 8 Persen bagi Nasabah"
+    },
+    {
+      "type": "p",
+      "text": "Bagi nasabah, manfaat program ini tidak hanya berkaitan dengan biaya pembiayaan. Selisih beban pembiayaan dapat menjadi ruang tambahan untuk mengelola modal kerja, memenuhi kebutuhan usaha, hingga menyisihkan pendapatan bagi kebutuhan keluarga dan pendidikan anak."
+    },
+    {
+      "type": "p",
+      "text": "Henry menyampaikan hal itu dalam pernyataannya."
+    },
+    {
+      "type": "quote",
+      "text": "Keberhasilan program ini tidak hanya diukur dari jumlah pembiayaan yang tersalurkan, melainkan dari bagaimana manfaatnya benar-benar dirasakan nasabah, mulai dari usaha yang semakin produktif hingga kemampuan keluarga dalam memenuhi kebutuhan sehari-hari dan mempersiapkan masa depan anak-anaknya."
+    },
+    {
+      "type": "p",
+      "text": "Menurut Henry, kemudahan akses pembiayaan tetap harus diimbangi dengan prinsip kehati-hatian dan keberlanjutan usaha nasabah. PNM juga optimistis manfaat KPPS 8 persen dapat menjangkau lebih banyak perempuan prasejahtera pada tahun 2027."
+    },
+    {
+      "type": "h2",
+      "text": "Apa artinya bagi pelaku usaha"
+    },
+    {
+      "type": "p",
+      "text": "Pelaku usaha ultra mikro yang ingin memanfaatkan pembiayaan berbunga lebih ringan perlu memantau informasi resmi dari PNM. Pastikan syarat dan ketentuan dipahami sebelum mengajukan. Siapkan catatan usaha yang rapi supaya pengelolaan modal kerja tetap sehat. Jika ada program baru, cek pengumuman resmi dan bertanya langsung kepada pendamping. Dengan begitu, keringanan pembiayaan bisa benar-benar membantu usaha bertahan dan berkembang."
+    }
+  ],
+  "sumber": [
+    {
+      "label": "PNM (pnm.co.id): Perluas Akses Pembiayaan Terjangkau, PNM Capai Target 1,7 Juta Nasabah Penerima KPPS 8 persen",
+      "url": "https://www.pnm.co.id/berita/perluas-akses-pembiayaan-terjangkau-pnm-capai-target-17-juta-nasabah-penerima-kpps-8-persen"
+    }
+  ],
+  "penulis": "deepseek/deepseek-v4.1-flash",
+  "ilustrasi": "openai:gpt-image-2.6-flare"
+}
