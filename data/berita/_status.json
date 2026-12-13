@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-28": {
-   "berita": 4,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.041153
-  },
   "2026-11-29": {
    "berita": 4,
    "tips": 0,
@@ -91,6 +85,12 @@
    "tips": 1,
    "evergreen": 1,
    "biayaUsd": 0.036793
+  },
+  "2026-12-13": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 0,
+   "biayaUsd": 0.014415
   }
  },
  "kunci": {
@@ -161,12 +161,6 @@
    "slug": "peluang-umkm-tembus-pasar-global-lewat-sinergi-bi-kemendag",
    "judul": "BI dan Kemendag Perkuat Sinergi Wujudkan UMKM Berdaya Saing"
   },
-  "https://bi.go.id/id/rupiah/pencegahan-rupiah-palsu/default.aspx": {
-   "t": "2026-11-28",
-   "hasil": "terbit",
-   "slug": "curiga-uang-tunai-palsu-ini-langkah-yang-dianjurkan-bank-indonesia",
-   "judul": "Ciri Uang Rupiah Asli dan Cara Mengenali yang Palsu"
-  },
   "https://bpjph.halal.go.id/read/bpjph-dorong-penguatan-sinergi-halal-global-lewat-kolaborasi-sains-inovasi-dan-harmonisasi-standar-halal-di-thailand-halal-assembly-2026": {
    "t": "2026-12-09",
    "hasil": "terbit",
@@ -226,12 +220,6 @@
    "hasil": "terbit",
    "slug": "punya-usaha-pahami-beda-jht-dan-jp-bpjs-ketenagakerjaan",
    "judul": "Beda Jaminan Hari Tua dan Jaminan Pensiun"
-  },
-  "https://bpjsketenagakerjaan.go.id/artikel/17510/artikel-ingin-jadi-wirausaha,-apa-saja-ya-keuntungan-dan-persiapannya": {
-   "t": "2026-11-28",
-   "hasil": "terbit",
-   "slug": "mau-jadi-wirausaha-ini-8-hal-yang-perlu-diketahui",
-   "judul": "Keuntungan dan Persiapan Sebelum Memulai Wirausaha"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/18623/artikel-telat-bayar-bpjs-ketenagakerjaan,-harus-bagaimana-ya": {
    "t": "2026-12-07",
@@ -427,12 +415,6 @@
    "slug": "6-hal-soal-paten-dan-paten-sederhana-yang-perlu-diketahui-pelaku-usaha",
    "judul": "Mengenal Paten dan Paten Sederhana"
   },
-  "https://ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global": {
-   "t": "2026-11-28",
-   "hasil": "terbit",
-   "slug": "pemerintah-konsolidasikan-lima-kementerian-apa-dampaknya-untuk-umkm",
-   "judul": "Tindak Lanjuti Perpres No. 98/2026, Menko Airlangga Konsolidasikan Lima Kementerian, Percepat Transformasi Ekonomi dan Perluas Akses Pasar Global"
-  },
   "https://ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun": {
    "t": "2026-12-05",
    "hasil": "terbit",
@@ -451,12 +433,6 @@
    "slug": "kemenko-perekonomian-dan-kementerian-ekraf-perkuat-hilirisasi-ki",
    "judul": "Perkuat Sinergi Lintas Sektor dan Hilirisasi Berbasis Kekayaan Intelektual, Wamenko Dradjad Dorong Akselerasi Ekonomi Kreatif Nasional"
   },
-  "https://ekraf.go.id/news/aktivasi-desa-kreatif-kementerian-ekraf-gelombang-baru-kuliner-dari": {
-   "t": "2026-11-28",
-   "hasil": "terbit",
-   "slug": "kuliner-sabang-naik-kelas-ekraf-latih-olahan-pangan-lokal",
-   "judul": "Aktivasi Desa Kreatif Kementerian Ekraf, Gelombang Baru Kuliner dari Sabang"
-  },
   "https://ekraf.go.id/news/animasi-desa-timun-dan-tankgo-tembus-pasar-global-lewat-ajang-atf-2026-di": {
    "t": "2026-12-06",
    "hasil": "terbit",
@@ -474,6 +450,12 @@
    "hasil": "terbit",
    "slug": "50-founder-startup-terpilih-ekraf-tech-summit-2026-perkuat-jejaring",
    "judul": "Ekraf Tech Summit 2026 Perkuat Kapasitas Founder dan Jejaring Startup Daerah"
+  },
+  "https://ekraf.go.id/news/enam-jenama-binaan-kementerian-ekraf-siap-gaet-pasar-muda-di": {
+   "t": "2026-12-13",
+   "hasil": "terbit",
+   "slug": "enam-jenama-binaan-ekraf-gaet-pasar-muda-di-kickfest",
+   "judul": "Enam Jenama Binaan Kementerian Ekraf Siap Gaet Pasar Muda di KICKFEST"
   },
   "https://ekraf.go.id/news/ideind-culinary-showcase-dan-workshop-angkat-kuliner-lampung-naik": {
    "t": "2026-12-01",
@@ -530,12 +512,6 @@
    "slug": "banda-aceh-dibidik-jadi-kota-parfum-ini-peluang-pelaku-usaha",
    "judul": "Kementerian Ekraf Dukung Banda Aceh Jadi Kota Parfum Indonesia"
   },
-  "https://ekraf.go.id/news/kementerian-ekraf-hormati-perpres-982026-siap-perkuat-sinergi-pengembangan-ekonomi": {
-   "t": "2026-11-28",
-   "hasil": "terbit",
-   "slug": "pelaku-ekraf-dapat-sinergi-baru-usai-perpres-98-2026-terbit",
-   "judul": "Kementerian Ekraf Hormati Perpres 98/2026, Siap Perkuat Sinergi Pengembangan Ekonomi Kreatif"
-  },
   "https://ekraf.go.id/news/kementerian-ekraf-kawal-kolaborasi-ade-govinda-dan-gloria-di-showcase": {
    "t": "2026-11-29",
    "hasil": "terbit",
@@ -554,11 +530,11 @@
    "slug": "regulasi-hingga-pajak-iklan-dibahas-di-road-to-iabf-2026",
    "judul": "Kementerian Ekraf Pertemukan Pemerintah dan Pelaku Industri Periklanan Jelang IABF 2026"
   },
-  "https://ekraf.go.id/news/menteri-ekraf-musik-hyperlocal-punya-nilai": {
-   "t": "2026-11-28",
+  "https://ekraf.go.id/news/kementerian-ekraf-satukan-pejabat-dan-fotografer-di-pameran": {
+   "t": "2026-12-13",
    "hasil": "terbit",
-   "slug": "ekraf-dorong-musik-daerah-jadi-sumber-pendapatan-ini-kata-menteri",
-   "judul": "Menteri Ekraf: Musik \"Hyperlocal\" Punya Nilai Ekonomi"
+   "slug": "pameran-foto-nusantara-dalam-lensa-peluang-ekonomi-bagi-fotografer",
+   "judul": "​Kementerian Ekraf Satukan Pejabat dan Fotografer di Pameran Nusantara"
   },
   "https://ekraf.go.id/news/ratusan-kreator-muda-adu-inovasi-di-panggung-gimersia-playday": {
    "t": "2026-12-06",
@@ -601,6 +577,12 @@
    "hasil": "terbit",
    "slug": "ikan-hias-desa-jampang-tembus-mesir-pakistan-dan-kanada",
    "judul": "Desa BISA Ekspor Bawa Ikan Hias Desa Jampang Tembus Tiga Negara"
+  },
+  "https://kemendag.go.id/berita/siaran-pers/indeks-bbi-naik-gen-z-paling-bangga-produk-dalam-negeri": {
+   "t": "2026-12-13",
+   "hasil": "terbit",
+   "slug": "gen-z-paling-bangga-produk-lokal-ini-peluang-bagi-umkm",
+   "judul": "Indeks BBI Naik, Gen Z Paling Bangga Produk Dalam Negeri"
   },
   "https://kemendag.go.id/berita/siaran-pers/indonesia-dorong-tata-kelola-ai-yang-berorientasi-perlindungan-konsumen": {
    "t": "2026-12-04",
@@ -1000,6 +982,10 @@
    "t": "2026-11-20",
    "slug": "umkm-daerah-bisa-naik-kelas-lewat-program-tiktok-shop-dan-tokopedia"
   },
+  "4e6edb308cae56bd45aea3c607a1537848b8f29adb64f113d9e9d402f66dc34c": {
+   "t": "2026-12-13",
+   "slug": "gen-z-paling-bangga-produk-lokal-ini-peluang-bagi-umkm"
+  },
   "4f53060e9304cac8f9208d3f06bf791d3d2a0eb52ddd6c62b0c3fa5cc0a65a5c": {
    "t": "2026-12-06",
    "slug": "cara-usaha-terhindar-dari-kategori-pds-bpjs-ketenagakerjaan"
@@ -1011,6 +997,10 @@
   "50ad6c2bfcc5645db440eb11ff97a0e149f86cb064daf80badbb83146b835aa8": {
    "t": "2026-11-19",
    "slug": "kreator-dan-umkm-diusulkan-dapat-pelatihan-ai-di-sidang-wipo"
+  },
+  "52c48941f24007d4be4d623208e906066bfaaeae0fc3897d794dd200c443f71b": {
+   "t": "2026-12-13",
+   "slug": "pameran-foto-nusantara-dalam-lensa-peluang-ekonomi-bagi-fotografer"
   },
   "531ec1d0c05bac81674b4467335f4d4daa402d8e69fbf3f7fe2905b4aaa8ca02": {
    "t": "2026-11-28",
@@ -1027,6 +1017,10 @@
   "59cc8c047700bd4bcd172aec427fb9d0e501bdca1a5ca506febfc29355a8a974": {
    "t": "2026-11-27",
    "slug": "150-pelajar-smk-aceh-dibekali-keterampilan-ai-untuk-dunia-kerja"
+  },
+  "5a838101bfc8dd162db1cb90e0b1e1a7094a0f7be81ba5678fcefa607d949f3c": {
+   "t": "2026-12-13",
+   "slug": "enam-jenama-binaan-ekraf-gaet-pasar-muda-di-kickfest"
   },
   "5acbde7b8af729fd27693931aa1bae1be50e4035cb41d6c05f186ffbcf0f92e2": {
    "t": "2026-11-20",
