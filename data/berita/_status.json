@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-29": {
-   "berita": 4,
-   "tips": 0,
-   "evergreen": 3,
-   "biayaUsd": 0.040519
-  },
   "2026-11-30": {
    "berita": 3,
    "tips": 0,
@@ -91,6 +85,12 @@
    "tips": 0,
    "evergreen": 0,
    "biayaUsd": 0.014415
+  },
+  "2026-12-14": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 0,
+   "biayaUsd": 0.019348
   }
  },
  "kunci": {
@@ -118,12 +118,6 @@
    "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
    "judul": "Pemeriksaan Dokumen dan Fisik Barang Impor oleh Bea Cukai",
    "coba": 1
-  },
-  "https://beacukai.go.id/registrasi-kepabeanan": {
-   "t": "2026-11-29",
-   "hasil": "terbit",
-   "slug": "mau-ekspor-atau-impor-pahami-registrasi-kepabeanan",
-   "judul": "Registrasi Kepabeanan bagi Eksportir dan Importir"
   },
   "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Antarnegara/default.aspx": {
    "t": "2026-12-04",
@@ -385,12 +379,6 @@
    "alasan": "model menilai tidak layak: Topik BAHAN ini, yakni syarat dan prosedur permohonan pendaftaran desain industri di Direktorat Jenderal Kekayaan...",
    "judul": "Syarat Permohonan Desain Industri"
   },
-  "https://dgip.go.id/menu-utama/hak-cipta/pengenalan": {
-   "t": "2026-11-29",
-   "hasil": "terbit",
-   "slug": "8-sifat-pelindungan-hak-cipta-yang-perlu-diketahui-pelaku-usaha",
-   "judul": "Mengenal Hak Cipta atas Karya"
-  },
   "https://dgip.go.id/menu-utama/hak-cipta/syarat-prosedur": {
    "t": "2026-12-01",
    "hasil": "terbit",
@@ -439,12 +427,6 @@
    "slug": "peluang-pelaku-animasi-tembus-pasar-global-di-atf-2026-singapura",
    "judul": "Animasi Desa Timun dan TankGO! Tembus Pasar Global Lewat Ajang ATF 2026 di Singapura"
   },
-  "https://ekraf.go.id/news/ekonomi-kreatif-jadi-sumber-pertumbuhan-baru-di-tengah-ketidakpastian": {
-   "t": "2026-11-29",
-   "hasil": "terbit",
-   "slug": "ekraf-jadi-mesin-pertumbuhan-baru-ini-peluang-pelaku-usaha",
-   "judul": "Ekonomi Kreatif Jadi Sumber Pertumbuhan Baru di Tengah Ketidakpastian Global"
-  },
   "https://ekraf.go.id/news/ekraf-tech-summit-2026-perkuat-kapasitas-founder-dan-jejaring-startup": {
    "t": "2026-12-04",
    "hasil": "terbit",
@@ -456,6 +438,12 @@
    "hasil": "terbit",
    "slug": "enam-jenama-binaan-ekraf-gaet-pasar-muda-di-kickfest",
    "judul": "Enam Jenama Binaan Kementerian Ekraf Siap Gaet Pasar Muda di KICKFEST"
+  },
+  "https://ekraf.go.id/news/iceff-2026-samarinda-himpun-potensi-pembiayaan-syariah-rp247-miliar-bagi-pelaku": {
+   "t": "2026-12-14",
+   "hasil": "terbit",
+   "slug": "potensi-pembiayaan-syariah-rp2-47-miliar-untuk-48-pelaku-ekraf",
+   "judul": "ICEFF 2026 Samarinda Himpun Potensi Pembiayaan Syariah Rp2,47 Miliar bagi Pelaku Ekraf"
   },
   "https://ekraf.go.id/news/ideind-culinary-showcase-dan-workshop-angkat-kuliner-lampung-naik": {
    "t": "2026-12-01",
@@ -482,12 +470,6 @@
    "slug": "debut-fia-rallycross-2026-bengkel-modifikasi-bisa-naik-kelas",
    "judul": "Indonesia Gelar FIA Rallycross 2026, Pacu Ekosistem Modifikasi Otomotif"
   },
-  "https://ekraf.go.id/news/indonesia-inisiasi-resolusi-pbb-ketiga-tentang-ekonomi": {
-   "t": "2026-11-29",
-   "hasil": "terbit",
-   "slug": "resolusi-pbb-ketiga-soal-ekraf-diadopsi-ini-peluang-umkm",
-   "judul": "Indonesia Inisiasi Resolusi PBB Ketiga tentang Ekonomi Kreatif"
-  },
   "https://ekraf.go.id/news/kementerian-ekraf-ajak-pelaku-kreatif-gorontalo-tembus-pasar": {
    "t": "2026-12-06",
    "hasil": "terbit",
@@ -512,17 +494,17 @@
    "slug": "banda-aceh-dibidik-jadi-kota-parfum-ini-peluang-pelaku-usaha",
    "judul": "Kementerian Ekraf Dukung Banda Aceh Jadi Kota Parfum Indonesia"
   },
-  "https://ekraf.go.id/news/kementerian-ekraf-kawal-kolaborasi-ade-govinda-dan-gloria-di-showcase": {
-   "t": "2026-11-29",
-   "hasil": "terbit",
-   "slug": "ekraf-kawal-showcase-blue-peluang-baru-pekerja-kreatif",
-   "judul": "Kementerian Ekraf Kawal Kolaborasi Ade Govinda dan Gloria di Showcase Blue"
-  },
   "https://ekraf.go.id/news/kementerian-ekraf-pacu-inovasi-ip-radio-padang-demi-perluas-jangkauan": {
    "t": "2026-12-07",
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: paragraf 19: kata tidak baku \"buat\"; pakai kata baku (menunggu, memberi, bertanya, supaya, untuk, hanya, membuat)",
    "judul": "Kementerian Ekraf Pacu Inovasi IP Radio Padang demi Perluas Jangkauan Pasar"
+  },
+  "https://ekraf.go.id/news/kementerian-ekraf-perkuat-branding-desa-wisata-nglanggeran-bareng-adgi": {
+   "t": "2026-12-14",
+   "hasil": "terbit",
+   "slug": "identitas-visual-baru-desa-wisata-nglanggeran-ini-manfaatnya",
+   "judul": "Kementerian Ekraf Perkuat Branding Desa Wisata Nglanggeran Bareng ADGI Yogyakarta"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-pertemukan-pemerintah-dan-pelaku-industri-periklanan-jelang-iabf": {
    "t": "2026-12-07",
@@ -554,11 +536,11 @@
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (24% untaian 8 kata sama, terpanjang 48 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Ubah Vokal Jadi Nilai Ekonomi, 20 Finalis WVI 2026 Siap Terjun ke Pasar Global"
   },
-  "https://ekraf.go.id/news/wamen-ekraf-inovasi-dan-kolaborasi-kunci-jenama-indonesia-bersaing-di-pasar": {
-   "t": "2026-11-29",
+  "https://ekraf.go.id/news/wamen-ekraf-apresiasi-karya-kreator-disabilitas-di-trunkshow-awal-kisah": {
+   "t": "2026-12-14",
    "hasil": "terbit",
-   "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya",
-   "judul": "Wamen Ekraf: Inovasi dan Kolaborasi Kunci Jenama Indonesia Bersaing di Pasar Global"
+   "slug": "lukisan-kreator-disabilitas-jadi-motif-busana-dan-kemasan-kopi",
+   "judul": "Wamen Ekraf Apresiasi Karya Kreator Disabilitas di Trunkshow Awal Kisah Goodthings"
   },
   "https://ekraf.go.id/news/wamen-ekraf-kekayaan-intelektual-jadi-aset-penting-umkm-tembus-pasar": {
    "t": "2026-12-11",
@@ -644,12 +626,6 @@
    "slug": "mau-ubah-data-pajak-usaha-ini-7-hal-yang-perlu-diketahui",
    "judul": "Mengubah Data Wajib Pajak, dari Nomor HP sampai Alamat"
   },
-  "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pendaftaran/wajib-pajak-nonaktif": {
-   "t": "2026-11-29",
-   "hasil": "terbit",
-   "slug": "usaha-tutup-status-pajak-bisa-dinonaktifkan-di-djp-ini-caranya",
-   "judul": "Status Wajib Pajak Nonaktif saat Usaha Berhenti"
-  },
   "https://pnm.co.id/berita/direktur-utama-pnm-raih-outstanding-leadership-in-inclusive-financing-di-cnbc-indonesia-awards-2026": {
    "t": "2026-12-10",
    "hasil": "ditolak",
@@ -733,12 +709,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Bahan membahas topik AI dan kemanusiaan secara umum, bukan tentang UMKM, usaha, atau pekerja mandiri.",
    "judul": "Masa Depan AI: Apakah Artificial Intelligence Akan Menggantikan Manusia?"
-  },
-  "yt:xZ0S1PZbOhM": {
-   "t": "2026-11-29",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: BAHAN hanya judul dan deskripsi resmi episode Podcast Kasisolusi yang membahas pengalaman hukum, praktik ekonomi...",
-   "judul": "Jusuf Hamka Blak-blakan soal Hotman Paris: \"Pengacara Profesional Jangan Modal Bacot Doang!\""
   },
   "yt:z3EgQAL7Tqs": {
    "t": "2026-12-10",
@@ -914,6 +884,10 @@
    "t": "2026-11-16",
    "slug": "cara-mengatur-keuangan-agar-bisnis-berkembang-tanpa-pinjaman-bank"
   },
+  "3f75711d99195eb44515f4aa3d5647a2c207b6ef697565885d78ffa4555643fb": {
+   "t": "2026-12-14",
+   "slug": "identitas-visual-baru-desa-wisata-nglanggeran-ini-manfaatnya"
+  },
   "3fc90047da04a54c7cf0de219f58a26f0cf5fbbb4d55f016a5fa6d40f4142616": {
    "t": "2026-11-16",
    "slug": "halal-for-all-digaungkan-bpjph-peluang-baru-bagi-pelaku-umk"
@@ -982,6 +956,10 @@
    "t": "2026-11-20",
    "slug": "umkm-daerah-bisa-naik-kelas-lewat-program-tiktok-shop-dan-tokopedia"
   },
+  "4c94cc0e450af5926a413ea2fd23ef5e96f55c273325e26032dce8f1335a115e": {
+   "t": "2026-12-14",
+   "slug": "lukisan-kreator-disabilitas-jadi-motif-busana-dan-kemasan-kopi"
+  },
   "4e6edb308cae56bd45aea3c607a1537848b8f29adb64f113d9e9d402f66dc34c": {
    "t": "2026-12-13",
    "slug": "gen-z-paling-bangga-produk-lokal-ini-peluang-bagi-umkm"
@@ -993,6 +971,10 @@
   "4fb4237fc66017aca51f14974aabe2011552c868772428d5a68920e7e16b0506": {
    "t": "2026-12-02",
    "slug": "merek-terdaftar-bisa-buka-akses-pembiayaan-djki-matangkan-skema"
+  },
+  "503aa4eae2e2e34420062d0b61c9f39e7d05624d2d6167428c5799cb7bed86d8": {
+   "t": "2026-12-14",
+   "slug": "potensi-pembiayaan-syariah-rp2-47-miliar-untuk-48-pelaku-ekraf"
   },
   "50ad6c2bfcc5645db440eb11ff97a0e149f86cb064daf80badbb83146b835aa8": {
    "t": "2026-11-19",
