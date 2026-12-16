@@ -2,18 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-11-30": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.036288
-  },
-  "2026-12-01": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.051556
-  },
   "2026-12-02": {
    "berita": 3,
    "tips": 0,
@@ -91,15 +79,15 @@
    "tips": 0,
    "evergreen": 0,
    "biayaUsd": 0.019348
+  },
+  "2026-12-16": {
+   "berita": 3,
+   "tips": 1,
+   "evergreen": 0,
+   "biayaUsd": 0.01582
   }
  },
  "kunci": {
-  "https://beacukai.go.id/fasilitas-kite": {
-   "t": "2026-11-30",
-   "hasil": "terbit",
-   "slug": "mau-impor-bahan-baku-untuk-ekspor-kenali-fasilitas-kite",
-   "judul": "Fasilitas Kemudahan Impor Tujuan Ekspor (KITE)"
-  },
   "https://beacukai.go.id/impor-untuk-dipakai": {
    "t": "2026-12-02",
    "hasil": "terbit",
@@ -149,11 +137,11 @@
    "slug": "usaha-sering-transfer-ke-banyak-pihak-kenali-3-fitur-bi-fast-ini",
    "judul": "Tiga Fitur BI-FAST untuk Transfer Massal, Penagihan, dan Debit Otomatis"
   },
-  "https://bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx": {
-   "t": "2026-12-01",
+  "https://bpjph.halal.go.id/read/bpjph-apresiasi-id-survey-dan-pelindo-fasilitasi-sertifikasi-halal-tempat-pemotongan-hewan-dan-unggas": {
+   "t": "2026-12-16",
    "hasil": "terbit",
-   "slug": "peluang-umkm-tembus-pasar-global-lewat-sinergi-bi-kemendag",
-   "judul": "BI dan Kemendag Perkuat Sinergi Wujudkan UMKM Berdaya Saing"
+   "slug": "sertifikasi-halal-tempat-pemotongan-difasilitasi-bumn-umkm-ikut",
+   "judul": "BPJPH Apresiasi IDSurvey dan Pelindo Fasilitasi Sertifikasi Halal Tempat Pemotongan Hewan dan Unggas"
   },
   "https://bpjph.halal.go.id/read/bpjph-dorong-penguatan-sinergi-halal-global-lewat-kolaborasi-sains-inovasi-dan-harmonisasi-standar-halal-di-thailand-halal-assembly-2026": {
    "t": "2026-12-09",
@@ -185,23 +173,11 @@
    "slug": "pesantren-didorong-jadi-penggerak-literasi-halal-ini-peluang-umk",
    "judul": "Kunjungi UAC Mojokerto, BPJPH Optimalkan Peran Pesantren untuk Perkuat Kesadaran Halal"
   },
-  "https://bpjph.halal.go.id/read/penguatan-rantai-nilai-halal-buka-peluang-industri-jawa-tengah-tembus-pasar-lebih-luas": {
-   "t": "2026-11-30",
-   "hasil": "terbit",
-   "slug": "rantai-nilai-halal-jateng-menguat-umkm-bisa-tembus-pasar-lebih-luas",
-   "judul": "Penguatan Rantai Nilai Halal Buka Peluang Industri Jawa Tengah Tembus Pasar Lebih Luas"
-  },
   "https://bpjph.halal.go.id/read/perkuat-halal-supply-chain-bpjph-kemenko-perekonomian-gelar-kunjungan-kerja-ke-pelaku-usaha": {
    "t": "2026-12-03",
    "hasil": "terbit",
    "slug": "kewajiban-sertifikasi-halal-2028-disiapkan-pelaku-usaha-perlu-tahu",
    "judul": "Perkuat Halal Supply Chain, BPJPH-Kemenko Perekonomian Gelar Kunjungan Kerja ke Pelaku Usaha"
-  },
-  "https://bpjsketenagakerjaan.go.id/artikel/17374/artikel-manfaat-perlindungan-bpjs-ketenagakerjaan-untuk-mitra-ojol.bpjs": {
-   "t": "2026-11-30",
-   "hasil": "terbit",
-   "slug": "manfaat-jaminan-sosial-bpjs-ketenagakerjaan-untuk-pekerja-lepas",
-   "judul": "Perlindungan Jaminan Sosial bagi Mitra Ojol"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/17417/artikel-jenis-kecelakaan-yang-dijamin-oleh-jkk-bpjs-ketenagakerjaan.bpjs": {
    "t": "2026-12-05",
@@ -313,12 +289,6 @@
    "alasan": "model menilai tidak layak: Topik bahan sama dengan artikel Kasisolusi yang sudah terbit, yaitu skema pembiayaan UMKM berbasis kekayaan...",
    "judul": "DJKI Perkuat Sinergi Lintas Kementerian dan Perbankan untuk Dorong Pembiayaan UMK Berbasis Kekayaan Intelektual"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-susun-target-pnbp-2028-optimalkan-potensi-layanan-kekayaan-intelektual": {
-   "t": "2026-12-01",
-   "hasil": "terbit",
-   "slug": "layanan-ki-diarahkan-lebih-mudah-djki-susun-target-pnbp-2028",
-   "judul": "DJKI Susun Target PNBP 2028, Optimalkan Potensi Layanan Kekayaan Intelektual"
-  },
   "https://dgip.go.id/artikel/detail-artikel-berita/hadapi-tantangan-ai-dan-ekonomi-digital-djki-perkuat-kapasitas-pemeriksa-merek": {
    "t": "2026-12-03",
    "hasil": "terbit",
@@ -378,12 +348,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Topik BAHAN ini, yakni syarat dan prosedur permohonan pendaftaran desain industri di Direktorat Jenderal Kekayaan...",
    "judul": "Syarat Permohonan Desain Industri"
-  },
-  "https://dgip.go.id/menu-utama/hak-cipta/syarat-prosedur": {
-   "t": "2026-12-01",
-   "hasil": "terbit",
-   "slug": "mau-catatkan-hak-cipta-ini-dokumen-dan-langkah-resminya",
-   "judul": "Dokumen dan Langkah Mencatatkan Hak Cipta"
   },
   "https://dgip.go.id/menu-utama/indikasi-geografis/pengenalan": {
    "t": "2026-12-06",
@@ -445,12 +409,6 @@
    "slug": "potensi-pembiayaan-syariah-rp2-47-miliar-untuk-48-pelaku-ekraf",
    "judul": "ICEFF 2026 Samarinda Himpun Potensi Pembiayaan Syariah Rp2,47 Miliar bagi Pelaku Ekraf"
   },
-  "https://ekraf.go.id/news/ideind-culinary-showcase-dan-workshop-angkat-kuliner-lampung-naik": {
-   "t": "2026-12-01",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (17% untaian 8 kata sama, terpanjang 53 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "IDE.IND Culinary Showcase dan Workshop Angkat Kuliner Lampung Naik Kelas"
-  },
   "https://ekraf.go.id/news/indonesia-bidik-investor-global-lewat-gerbang-new-asia-forum": {
    "t": "2026-12-07",
    "hasil": "terbit",
@@ -476,23 +434,11 @@
    "slug": "pelaku-kreatif-gorontalo-diajak-tembus-pasar-nasional",
    "judul": "Kementerian Ekraf Ajak Pelaku Kreatif Gorontalo Tembus Pasar Nasional"
   },
-  "https://ekraf.go.id/news/kementerian-ekraf-bawa-12-ip-lokal-go-internasional-lewat-jaff-market": {
-   "t": "2026-12-01",
-   "hasil": "terbit",
-   "slug": "kreator-film-dan-animasi-dapat-peluang-pasar-global-di-jaff-market",
-   "judul": "Kementerian Ekraf Bawa 12 IP Lokal Go Internasional lewat JAFF Market 2026"
-  },
   "https://ekraf.go.id/news/kementerian-ekraf-dongkrak-nilai-jual-fesyen-daur-ulang-di": {
    "t": "2026-12-04",
    "hasil": "terbit",
    "slug": "pelatihan-upcycling-ekraf-35-penjahit-malang-siap-tembus-ekspor",
    "judul": "Kementerian Ekraf Dongkrak Nilai Jual Fesyen Daur Ulang di Malang"
-  },
-  "https://ekraf.go.id/news/kementerian-ekraf-dukung-banda-aceh-jadi-kota-parfum": {
-   "t": "2026-11-30",
-   "hasil": "terbit",
-   "slug": "banda-aceh-dibidik-jadi-kota-parfum-ini-peluang-pelaku-usaha",
-   "judul": "Kementerian Ekraf Dukung Banda Aceh Jadi Kota Parfum Indonesia"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-pacu-inovasi-ip-radio-padang-demi-perluas-jangkauan": {
    "t": "2026-12-07",
@@ -578,17 +524,23 @@
    "slug": "tren-keberlanjutan-buka-peluang-ekspor-ini-produk-yang-dilirik",
    "judul": "Keberlanjutan Jadi Peluang Strategis Ekspor Indonesia"
   },
-  "https://kemendag.go.id/berita/siaran-pers/kemendag-dan-bank-indonesia-terus-memperkuat-sinergi-mengembangkan-umkm": {
-   "t": "2026-12-01",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik bahan ini sudah pernah dibahas Kasisolusi dalam artikel berjudul \"Peluang UMKM Tembus Pasar Global Lewat Sinergi...",
-   "judul": "Kemendag dan Bank Indonesia Terus Memperkuat Sinergi Mengembangkan UMKM"
-  },
   "https://kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi": {
    "t": "2026-12-12",
    "hasil": "terbit",
    "slug": "umkm-dibekali-ai-dan-desain-agar-tembus-pasar-ekspor",
    "judul": "Kemendag Perkuat Daya Saing Ekspor Melalui Inovasi Desain dan Teknologi"
+  },
+  "https://kemendag.go.id/berita/siaran-pers/koperasi-berpotensi-ambil-peran-lebih-besar-dalam-perdagangan-domestik-dan-global": {
+   "t": "2026-12-16",
+   "hasil": "terbit",
+   "slug": "koperasi-didorong-jadi-agregator-produk-umkm-bisa-tembus-pasar",
+   "judul": "Koperasi Berpotensi Ambil Peran Lebih Besar dalam Perdagangan Domestik dan Global"
+  },
+  "https://kemendag.go.id/berita/siaran-pers/local-food-festival-2026-fasilitasi-umkm-tingkatkan-perdagangan-pangan": {
+   "t": "2026-12-16",
+   "hasil": "terbit",
+   "slug": "cari-pasar-baru-12-umkm-pangan-unjuk-produk-di-local-food-festival",
+   "judul": "Local Food Festival 2026 Fasilitasi UMKM Tingkatkan Perdagangan Pangan"
   },
   "https://kemendag.go.id/berita/siaran-pers/pelaku-usaha-kunci-sukses-indonesia-eu-cepa": {
    "t": "2026-12-11",
@@ -620,12 +572,6 @@
    "slug": "8-hal-soal-spt-masa-ppn-yang-perlu-diketahui-pemilik-usaha",
    "judul": "Kewajiban SPT Masa PPN bagi Pemilik Usaha yang Sudah PKP"
   },
-  "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pendaftaran/perubahan-data": {
-   "t": "2026-12-01",
-   "hasil": "terbit",
-   "slug": "mau-ubah-data-pajak-usaha-ini-7-hal-yang-perlu-diketahui",
-   "judul": "Mengubah Data Wajib Pajak, dari Nomor HP sampai Alamat"
-  },
   "https://pnm.co.id/berita/direktur-utama-pnm-raih-outstanding-leadership-in-inclusive-financing-di-cnbc-indonesia-awards-2026": {
    "t": "2026-12-10",
    "hasil": "ditolak",
@@ -655,12 +601,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Topiknya sama dengan artikel Kasisolusi yang sudah terbit, yaitu penghargaan yang diterima PNM atas pendampingan usaha...",
    "judul": "PNM Raih Penghargaan ASEAN Corporate Reputation Leadership dalam APCR 2026"
-  },
-  "https://pnm.co.id/berita/pnm-raih-penghargaan-gold-rating-dari-assrat-2026": {
-   "t": "2026-11-30",
-   "hasil": "terbit",
-   "slug": "pnm-raih-gold-rating-asrrat-pendampingan-ultra-mikro-disorot",
-   "judul": "PNM Raih Penghargaan Gold Rating dari ASSRAT 2026"
   },
   "yt:8D1g1HtLeLc": {
    "t": "2026-12-12",
@@ -703,6 +643,12 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: BAHAN merupakan deskripsi episode Podcast Kasisolusi tentang kesepian dalam rumah tangga, trauma, tekanan standar...",
    "judul": "Kesepian dalam Rumah Tangga⁉️ Alfi Al Ghazi Bongkar Luka Terpendam Perempuan & Peran Suami"
+  },
+  "yt:lOp5kyHQ8NE": {
+   "t": "2026-12-16",
+   "hasil": "terbit",
+   "slug": "ternyata-hasil-affiliate-marco-putra-tak-bisa-jadi-patokan",
+   "judul": "3 Bisnis Ancur, Malah Bangkit dari Affiliate & Perbulan Tembus 300 Juta⁉️Marcoput Bongkar Disini‼️"
   },
   "yt:wlRg0lHTx3c": {
    "t": "2026-12-04",
@@ -755,6 +701,10 @@
   "0f521d6c34b571e90b3dcebbdbbcbd86dd7540424a2e1cb5325ca5874b324989": {
    "t": "2026-12-04",
    "slug": "pelatihan-upcycling-ekraf-35-penjahit-malang-siap-tembus-ekspor"
+  },
+  "1051afe116fc661bed09a5d2e58c32e5ed973748cc3840a391ec9659fc27228a": {
+   "t": "2026-12-16",
+   "slug": "sertifikasi-halal-tempat-pemotongan-difasilitasi-bumn-umkm-ikut"
   },
   "111fed7d908fe2e5587a0809d6e548d52f9e3f98661199a6af2955cb4e4313da": {
    "t": "2026-12-07",
@@ -1260,6 +1210,10 @@
    "t": "2026-12-10",
    "slug": "pesantren-didorong-jadi-penggerak-literasi-halal-ini-peluang-umk"
   },
+  "af3ae48e0ac68e60188ccc9caa68593f57f2b9d13e824c7fef4fcb3857ff998f": {
+   "t": "2026-12-16",
+   "slug": "koperasi-didorong-jadi-agregator-produk-umkm-bisa-tembus-pasar"
+  },
   "af6e087c42f2e131653458d836f870d2873e1f465f2f5bd19d4745fae9a6d918": {
    "t": "2026-11-20",
    "slug": "pelaku-gim-papan-dan-film-lokal-bali-dapat-pelatihan-desa-kreatif"
@@ -1380,6 +1334,10 @@
    "t": "2026-11-28",
    "slug": "pemerintah-konsolidasikan-lima-kementerian-apa-dampaknya-untuk-umkm"
   },
+  "d6849114fedcbd70fcc5597d499c06477f1127cb67dec762c939c6d84a09fe34": {
+   "t": "2026-12-16",
+   "slug": "cari-pasar-baru-12-umkm-pangan-unjuk-produk-di-local-food-festival"
+  },
   "d8cfd0a1d3d4976a94a29924ba364f997dfc098be95b60039f93f0f3df49c127": {
    "t": "2026-11-20",
    "slug": "satu-merek-untuk-banyak-umkm-djki-fasilitasi-lewat-simako"
@@ -1439,6 +1397,10 @@
   "f62969a22c906226970c996f22ba197c9c464e596187a53485e2efa21164bfc7": {
    "t": "2026-11-21",
    "slug": "pelatihan-desa-kreatif-sanur-talenta-media-dan-kuliner-naik-kelas"
+  },
+  "f8fbceb165136fe8c94da1a1a53f74f814df04e1c47c0f743f90e875c280c47e": {
+   "t": "2026-12-16",
+   "slug": "ternyata-hasil-affiliate-marco-putra-tak-bisa-jadi-patokan"
   },
   "f9d961eb57622dd9d52e91722a8cb691ec5310311bd587c142d71414b4368e72": {
    "t": "2026-11-22",
