@@ -1,0 +1,105 @@
+{
+  "slug": "mau-terima-pembayaran-tanpa-pindai-qr-kenali-qris-tap",
+  "title": "Mau Terima Pembayaran Tanpa Pindai QR? Kenali QRIS TAP",
+  "dek": "QRIS TAP memungkinkan pembayaran hanya dengan mendekatkan ponsel ke terminal berteknologi NFC. Berikut hal yang perlu diketahui pelaku usaha, dari cara pakai hingga ketentuan biayanya.",
+  "kanal": "bisnis",
+  "date": "2026-12-17",
+  "dibuat": "2026-12-17T10:19:43+07:00",
+  "jenis": "evergreen",
+  "otomatis": true,
+  "kunci": "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-TAP/default.aspx",
+  "img": "/assets/berita/mau-terima-pembayaran-tanpa-pindai-qr-kenali-qris-tap.webp",
+  "imgAlt": "Ilustrasi meja kasir toko kecil dengan perangkat pembaca di atasnya",
+  "foto": "Ilustrasi AI",
+  "takeaways": [
+    "QRIS TAP memakai teknologi NFC sehingga pembayaran cukup dengan mendekatkan ponsel ke terminal, tanpa memindai kode QR.",
+    "Pada tahap awal, layanan ini baru tersedia di aplikasi Android dan 16 penyedia jasa pembayaran yang tercantum di laman Bank Indonesia.",
+    "Pengguna tidak dikenakan biaya, sementara merchant dikenakan MDR sesuai ketentuan, dengan batas transaksi Rp10 juta per transaksi."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Bank Indonesia melalui laman resminya memperkenalkan QRIS TAP. Layanan ini disebut sebagai standar nasional untuk memproses pembayaran dengan teknologi Near Field Communication (NFC). Berkat teknologi itu, pengguna bisa membayar hanya dengan mendekatkan ponsel pintar ke terminal pembayaran."
+    },
+    {
+      "type": "p",
+      "text": "Menurut Bank Indonesia, kehadiran QRIS TAP menjadi wujud nyata transaksi digital yang lebih modern. Inovasi ini menawarkan pilihan pembayaran yang cepat, mudah, murah, aman, dan andal. Penerapannya disebut tidak hanya menambah kenyamanan bertransaksi. Layanan ini juga memperluas inklusivitas ekosistem pembayaran digital. QRIS TAP turut mendukung optimalisasi layanan publik, misalnya transportasi umum dan ritel."
+    },
+    {
+      "type": "h2",
+      "text": "1. Beda QRIS TAP dan QRIS yang biasa dipakai"
+    },
+    {
+      "type": "p",
+      "text": "Yang membedakan QRIS TAP dari QRIS yang selama ini dipakai adalah metode transaksinya. Dalam QRIS Consumer Presented Mode (CPM), pengguna memperlihatkan kode QR agar dipindai merchant. Sementara pada QRIS TAP, ponsel cukup didekatkan ke terminal pembayaran dengan teknologi NFC. Bank Indonesia menyatakan cara ini membuat transaksi lebih cepat dan praktis sebab tidak perlu memindai kode QR secara manual. Walau metodenya berbeda, data yang diproses disebut tetap sama dengan transaksi QRIS yang memakai pemindaian."
+    },
+    {
+      "type": "h2",
+      "text": "2. Dua fitur: Single Tap dan Tap In Tap Out"
+    },
+    {
+      "type": "p",
+      "text": "Ada dua fitur dalam QRIS TAP. Fitur Single Tap dipakai untuk pembayaran sekali bayar dengan harga tetap, biasanya di sektor ritel. Fitur Tap In Tap Out menangani tarif dinamis yang dihitung dari jarak, waktu, dan profil pengguna. Fitur ini lazim dipakai di transportasi, misalnya untuk tiket moda transportasi umum dan parkir. Sebab, tarifnya membutuhkan catatan titik awal keberangkatan dan titik akhir kedatangan."
+    },
+    {
+      "type": "h2",
+      "text": "3. Penyedia jasa pembayaran yang sudah mendukung"
+    },
+    {
+      "type": "p",
+      "text": "Menurut laman Bank Indonesia, pada tahap awal QRIS TAP sudah tersedia di 16 penyedia jasa pembayaran (PJP). Daftar per Desember 2025 memuat Bank Mandiri, Bank Negara Indonesia, Bank Central Asia, Bank Rakyat Indonesia, Bank CIMB Niaga, Bank Permata, Bank Sinarmas, Bank Mega, Bank DKI, BPD Bali, Bank National Nobu, DANA, ShopeePay, GoPay, Bayarind, dan Netzme. Bank Indonesia menyebut keterlibatan para PJP itu sudah mewakili sebagian besar pangsa pasar industri sistem pembayaran, baik sebagai issuer maupun acquirer. Jumlah PJP pendukung QRIS TAP disebut akan terus bertambah."
+    },
+    {
+      "type": "h2",
+      "text": "4. Apa yang perlu disiapkan pengguna"
+    },
+    {
+      "type": "p",
+      "text": "Untuk memakainya, pengguna perlu perangkat berteknologi NFC. Selain itu, harus ada akun simpanan, kartu kredit, atau uang elektronik server-based di PJP penyelenggara QRIS TAP. Pada tahap awal, layanan ini baru bisa dipakai lewat mobile banking dan aplikasi pembayaran di ponsel bersistem operasi Android. Untuk ponsel dengan sistem operasi lain, pengumumannya akan menyusul bila sudah tersedia. Transaksi hanya bisa diproses jika perangkat pengguna tersambung ke internet."
+    },
+    {
+      "type": "h2",
+      "text": "5. Cara bertransaksi dengan QRIS TAP"
+    },
+    {
+      "type": "p",
+      "text": "Caranya, buka aplikasi mobile banking atau aplikasi pembayaran. Setelah itu, masuk ke menu QRIS dan pilih opsi QRIS TAP. Langkah berikutnya, tentukan sumber dana, misalnya simpanan, uang elektronik, atau fasilitas kredit/KKI. Setelah otorisasi transaksi, dekatkan perangkat ke terminal pembayaran di merchant untuk menuntaskan pembayaran. Bank Indonesia menyatakan otorisasi itu diterapkan sebagai pengamanan agar pengguna terlindungi dari penyalahgunaan atau transaksi tidak sah."
+    },
+    {
+      "type": "h2",
+      "text": "6. Biaya, batas nominal, dan penanganan kendala"
+    },
+    {
+      "type": "p",
+      "text": "Tidak ada biaya yang dibebankan kepada pengguna saat bertransaksi dengan QRIS TAP. Sementara merchant dikenai Merchant Discount Rate (MDR) menurut ketentuan yang berlaku. Untuk mendukung ASTA CITA dalam penyediaan layanan publik yang terjangkau, MDR bagi Badan Layanan Umum (BLU) dan Public Service Obligation (PSO) ditetapkan 0 persen. Batas nominal transaksi QRIS TAP mengikuti kebijakan QRIS yang berlaku. Saat ini batasnya Rp10 juta per transaksi."
+    },
+    {
+      "type": "p",
+      "text": "Jika ada kendala, pengguna bisa menghubungi PJP penerbit sumber dana yang terhubung dengan aplikasi pembayaran yang dipakai saat transaksi. Dari sisi penjual, kasir atau merchant dapat meminta bantuan penyelesaian kepada PJP acquirer yang menyediakan kanal QRIS TAP."
+    },
+    {
+      "type": "p",
+      "text": "Menurut Bank Indonesia, QRIS TAP berpijak pada Peraturan Anggota Dewan Gubernur Nomor 3 Tahun 2025. Aturan bertanggal 19 Februari 2025 itu mengubah untuk ketiga kalinya Peraturan Anggota Dewan Gubernur Nomor 21/18/PADG/2019. Aturan yang disebut terakhir mengatur implementasi standar nasional Quick Response Code untuk pembayaran."
+    },
+    {
+      "type": "h2",
+      "text": "Yang perlu disiapkan pelaku usaha"
+    },
+    {
+      "type": "p",
+      "text": "Bagi pemilik usaha, langkah pertama adalah memastikan terminal pembayaran atau perangkat kasir di tempat usaha sudah mendukung teknologi NFC QRIS TAP. Tanyakan kepada penyedia jasa pembayaran yang bekerja sama dengan usaha Anda apakah kanal QRIS TAP sudah tersedia. Siapkan pula pemahaman bagi kasir, karena alur pembayarannya berbeda dari QRIS yang dipindai."
+    },
+    {
+      "type": "p",
+      "text": "Karena aturan dan syarat layanan ini dapat berubah, termasuk daftar penyedia jasa pembayaran dan ketentuan biayanya, sebaiknya pelaku usaha memeriksa ketentuan terbaru di laman resmi Bank Indonesia sebelum mengambil keputusan. Pantau juga pengumuman resmi dari penyedia jasa pembayaran yang Anda gunakan."
+    }
+  ],
+  "sumber": [
+    {
+      "label": "Bank Indonesia (bi.go.id): QRIS TAP, Membayar Cukup dengan Menempelkan Ponsel",
+      "url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-TAP/default.aspx"
+    }
+  ],
+  "penulis": "deepseek/deepseek-v4.1-flash",
+  "ilustrasi": "openai:gpt-image-2.6-flare"
+}
