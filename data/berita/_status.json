@@ -81,10 +81,10 @@
    "biayaUsd": 0.01582
   },
   "2026-12-17": {
-   "berita": 3,
+   "berita": 6,
    "tips": 1,
    "evergreen": 1,
-   "biayaUsd": 0.041208
+   "biayaUsd": 0.063611
   }
  },
  "kunci": {
@@ -422,6 +422,12 @@
    "slug": "pelaku-kreatif-gorontalo-diajak-tembus-pasar-nasional",
    "judul": "Kementerian Ekraf Ajak Pelaku Kreatif Gorontalo Tembus Pasar Nasional"
   },
+  "https://ekraf.go.id/news/kementerian-ekraf-dan-bps-perkuat-data-kawal-rindekraf-2026": {
+   "t": "2026-12-17",
+   "hasil": "terbit",
+   "slug": "pelaku-ekraf-data-statistik-jadi-fondasi-rindekraf-2026-2045",
+   "judul": "Kementerian Ekraf dan BPS Perkuat Data Kawal Rindekraf 2026–2045"
+  },
   "https://ekraf.go.id/news/kementerian-ekraf-dongkrak-nilai-jual-fesyen-daur-ulang-di": {
    "t": "2026-12-04",
    "hasil": "terbit",
@@ -439,6 +445,12 @@
    "hasil": "terbit",
    "slug": "identitas-visual-baru-desa-wisata-nglanggeran-ini-manfaatnya",
    "judul": "Kementerian Ekraf Perkuat Branding Desa Wisata Nglanggeran Bareng ADGI Yogyakarta"
+  },
+  "https://ekraf.go.id/news/kementerian-ekraf-perkuat-sinergi-pusat-daerah-lewat-rakornas-dan-expo-ekonomi-kreatif": {
+   "t": "2026-12-17",
+   "hasil": "terbit",
+   "slug": "pelaku-kreatif-daerah-jadi-fokus-rakornas-ekraf-2026",
+   "judul": "Kementerian Ekraf Perkuat Sinergi Pusat-Daerah lewat Rakornas dan Expo Ekonomi Kreatif 2026"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-pertemukan-pemerintah-dan-pelaku-industri-periklanan-jelang-iabf": {
    "t": "2026-12-07",
@@ -590,6 +602,12 @@
    "slug": "lansia-tetap-produktif-pnm-raih-anugerah-csr-2026",
    "judul": "PNM Lansiapreneur Raih Anugerah CSR 2026, Hadirkan Ruang Produktif bagi Lansia"
   },
+  "https://pnm.co.id/berita/pnm-perkuat-kolaborasi-untuk-pemberdayaan-disabilitas": {
+   "t": "2026-12-17",
+   "hasil": "terbit",
+   "slug": "1-067-difabel-ikut-pelatihan-usaha-pnm-siapkan-program-siap-kerja",
+   "judul": "PNM Perkuat Kolaborasi untuk Pemberdayaan Disabilitas"
+  },
   "https://pnm.co.id/berita/pnm-raih-penghargaan-asean-corporate-reputation-leadership-dalam-apcr-2026": {
    "t": "2026-12-07",
    "hasil": "ditolak",
@@ -717,6 +735,10 @@
   "132e0ca2099e10d299236f960718ae54ee24eae5ce5c2b38ae646770eda1526e": {
    "t": "2026-12-06",
    "slug": "masjid-bisa-percepat-sertifikasi-halal-umk-ini-peluangnya"
+  },
+  "146e0b0827747157fe25deb927308f0384e3130801eaa394b5b19e9724ffbcdb": {
+   "t": "2026-12-17",
+   "slug": "1-067-difabel-ikut-pelatihan-usaha-pnm-siapkan-program-siap-kerja"
   },
   "1474c3f1760f108bcdbd08d59a33156d43d2f1116c7d6d0c27058d7cf0154808": {
    "t": "2026-12-06",
@@ -946,6 +968,10 @@
    "t": "2026-11-28",
    "slug": "mau-jadi-wirausaha-ini-8-hal-yang-perlu-diketahui"
   },
+  "550e85692663fa7e84729065a4d6077a0d41a75faefb434c39f60e9e105f001e": {
+   "t": "2026-12-17",
+   "slug": "pelaku-ekraf-data-statistik-jadi-fondasi-rindekraf-2026-2045"
+  },
   "57068c6304f9cb9569e437b96d02eb3c42286bb0438e5955e843bee50d775429": {
    "t": "2026-11-18",
    "slug": "merek-toko-mirip-milik-orang-lain-ini-yang-dilakukan-djki"
@@ -1009,6 +1035,10 @@
   "67d78ed2223288d0250b45a2ebbde53a0a82518300e80ffafabe3d47cf890f2c": {
    "t": "2026-12-01",
    "slug": "peluang-umkm-tembus-pasar-global-lewat-sinergi-bi-kemendag"
+  },
+  "6810bf18bbfc4bdc64438428f47d50306718d5075c529882910f6feb7f791a3b": {
+   "t": "2026-12-17",
+   "slug": "pelaku-kreatif-daerah-jadi-fokus-rakornas-ekraf-2026"
   },
   "69dc97097405ea2d4094d71cea2c133ea301ba8d082c383a219575a81fa5fdd0": {
    "t": "2026-12-02",
