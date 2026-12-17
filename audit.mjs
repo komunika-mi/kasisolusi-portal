@@ -3,6 +3,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { site } from './data/site.mjs';
 
 const DIST = join(dirname(fileURLToPath(import.meta.url)), 'dist');
 const problems = [];
@@ -77,6 +78,10 @@ for (const f of html) {
   if (h1.length > 1) problems.push(`${r}: ada ${h1.length} h1`);
   if (!/<main id="main">/.test(src)) problems.push(`${r}: tidak ada <main id="main">`);
   if (!/class="skip"/.test(src)) problems.push(`${r}: tidak ada skip link`);
+
+  // --- tag Google Analytics: tepat satu di setiap halaman ---
+  const ga = src.split(`gtag('config','${site.ga.id}')`).length - 1;
+  if (ga !== 1) problems.push(`${r}: tag Google Analytics ada ${ga}, seharusnya 1`);
 
   // --- JSON-LD valid? ---
   for (const m of src.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {

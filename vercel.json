@@ -12,6 +12,11 @@
       "permanent": false
     },
     {
+      "source": "/welcome",
+      "destination": "https://home.kasisolusi.co.id/welcome/",
+      "permanent": false
+    },
+    {
       "source": "/:id(34[3-9]|3[5-9][0-9])",
       "destination": "/#produk",
       "permanent": true

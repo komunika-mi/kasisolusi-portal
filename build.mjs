@@ -43,10 +43,14 @@ async function page(path, html) {
   written.push(path);
 }
 
+// Google Analytics untuk semua halaman, dimuat hanya di domain resmi (lihat site.ga).
+const gaTag = `<script>if(location.hostname==='${site.ga.host}'){window['ga-disable-${site.ga.dobel}']=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${site.ga.id}');(function(s){s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${site.ga.id}';document.head.appendChild(s)})(document.createElement('script'))}</script>`;
+
 const doc = (headHtml, body) => `<!doctype html>
 <html lang="id">
 <head>${headHtml}
   <script>document.documentElement.className+=' js'</script>
+  ${gaTag}
 </head>
 <body>
 ${body}

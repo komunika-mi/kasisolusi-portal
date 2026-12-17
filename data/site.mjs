@@ -18,6 +18,11 @@ export const site = {
     (process.env.VERCEL_PROJECT_PRODUCTION_URL && `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`) ||
     (process.env.VERCEL_URL && `https://${process.env.VERCEL_URL}`) ||
     'https://kasisolusi-portal.vercel.app',
+  // Google Analytics 4 milik klien (properti kasisolusi.co.id). Hanya dikirim dari `host`: salinan
+  // di kasisolusi-portal.vercel.app, pratinjau, dan laptop tidak ikut tercatat.
+  // Di GA klien, tag `id` mengirim ke dua stream di properti yang sama, jadi satu kunjungan
+  // tercatat dua kali. Stream `dobel` dimatikan di situs ini. Lihat README, bagian Google Analytics.
+  ga: { id: 'G-XB5CTDDTEW', dobel: 'G-QFRJ60SGTW', host: 'www.kasisolusi.co.id' },
   themeColor: '#0A1530',
   twitter: '',
   tagline: 'Kita kasi solusi buat kamu yang mau bisnisnya jalan, ownernya bisa jalan jalan.',

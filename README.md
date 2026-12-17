@@ -159,7 +159,21 @@ masih diterima Vercel; nilai anjurannya A 216.150.1.1 + 216.150.16.1 dan CNAME
 `https://www.kasisolusi.co.id`: tanpa itu `VERCEL_PROJECT_PRODUCTION_URL` memilih domain kustom
 terpendek (`kasisolusi.co.id`, yang hanya redirect). `kasisolusi-portal.vercel.app` tetap melayani
 situs yang sama. MX dan rekaman email jangan disentuh. Tautan produk etalase lama `/343` sampai
-`/399` dialihkan permanen ke `/#produk`.
+`/399` dialihkan permanen ke `/#produk`. `/welcome` (dulu dibagikan di Threads dan WhatsApp) dialihkan
+sementara ke `https://home.kasisolusi.co.id/welcome/`.
+
+### Google Analytics
+
+Dipasang 17 Des 2026 di semua halaman lewat `gaTag` di `build.mjs`, pengaturannya `site.ga` di
+`data/site.mjs`. `audit.mjs` menolak build yang punya halaman tanpa tag atau dengan tag ganda.
+
+- Properti GA4-nya milik klien. Di sana dua stream (`G-XB5CTDDTEW` dan `G-QFRJ60SGTW`) digabung
+  dalam satu Google tag, jadi pemasangan biasa mencatat setiap tayangan dua kali.
+- Di situs ini stream `G-QFRJ60SGTW` dimatikan dengan `ga-disable-<ID>`, jadi setiap tayangan
+  tercatat sekali.
+- Jangan memuat tag dengan `G-QFRJ60SGTW`: `gtag/js?id=G-QFRJ60SGTW` menjawab 404 dan tidak ada yang
+  tercatat.
+- Data hanya dikirim dari `www.kasisolusi.co.id`.
 
 **Setelah berita otomatis menyala, situs HANYA boleh berubah lewat repo** (commit ke GitHub,
 lalu Vercel membangun dari Git). Jangan lagi `vercel deploy` dari folder lokal: folder lokal

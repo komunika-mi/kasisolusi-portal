@@ -202,7 +202,9 @@
         render(q);
         var u = new URL(window.location.href);
         if (q) u.searchParams.set('q', q); else u.searchParams.delete('q');
-        history.replaceState(null, '', u);
+        // Lewat prototype: gtag membungkus history.replaceState dan menghitung tiap perubahan
+        // alamat sebagai tayangan baru, padahal orangnya hanya sedang mengetik.
+        History.prototype.replaceState.call(history, null, '', u);
       }, 140);
     };
 
