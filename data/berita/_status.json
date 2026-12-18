@@ -81,10 +81,10 @@
    "biayaUsd": 0.063611
   },
   "2026-12-18": {
-   "berita": 3,
+   "berita": 4,
    "tips": 1,
    "evergreen": 0,
-   "biayaUsd": 0.032151
+   "biayaUsd": 0.046022
   }
  },
  "kunci": {
@@ -276,6 +276,12 @@
    "hasil": "terbit",
    "slug": "karya-dipakai-latih-ai-indonesia-dorong-aturan-lisensi",
    "judul": "Indonesia Dorong Transparansi Lisensi Hak Cipta dalam Pelatihan AI di WIPO"
+  },
+  "https://dgip.go.id/artikel/detail-artikel-berita/menuju-penghujung-2026-permohonan-ki-tumbuh-1515-persen-dan-merek-kolektif-tertinggi-ke-2-di-asia": {
+   "t": "2026-12-18",
+   "hasil": "ditolak",
+   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (18% untaian 8 kata sama, terpanjang 46 kata); tulis ulang dengan kata-kata sendiri",
+   "judul": "Menuju Penghujung 2026, Permohonan KI Tumbuh 15,15 Persen dan Merek Kolektif Tertinggi ke 2 di Asia"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/perda-kekayaan-intelektual-di-maluku-ditargetkan-rampung-2027": {
    "t": "2026-12-05",
@@ -596,6 +602,12 @@
    "slug": "akses-usaha-untuk-difabel-dan-lansia-disiapkan-ini-peran-pnm",
    "judul": "PNM Bersama Polda Metro Jaya Perluas Kesempatan Ekonomi Inklusif bagi Masyarakat Marginal"
   },
+  "https://pnm.co.id/berita/pnm-hadirkan-pertanian-modern-untuk-ketahanan-pangan-di-wukirsari": {
+   "t": "2026-12-18",
+   "hasil": "terbit",
+   "slug": "petani-bantul-kini-bisa-panen-sayur-sepanjang-tahun-ini-sebabnya",
+   "judul": "PNM Hadirkan Pertanian Modern untuk Ketahanan Pangan di Wukirsari"
+  },
   "https://pnm.co.id/berita/pnm-lansiapreneur-raih-anugerah-csr-2026-hadirkan-ruang-produktif-bagi-lansia": {
    "t": "2026-12-12",
    "hasil": "terbit",
@@ -867,6 +879,10 @@
   "3d911462763ed852f018c518ee93f22dca7201a753b9a8c2b56c785db59933c1": {
    "t": "2026-11-16",
    "slug": "cara-mengatur-keuangan-agar-bisnis-berkembang-tanpa-pinjaman-bank"
+  },
+  "3e90c70010c99e7500dbad465371e1520287bb553f29a64f8131c209466ef75f": {
+   "t": "2026-12-18",
+   "slug": "petani-bantul-kini-bisa-panen-sayur-sepanjang-tahun-ini-sebabnya"
   },
   "3f75711d99195eb44515f4aa3d5647a2c207b6ef697565885d78ffa4555643fb": {
    "t": "2026-12-14",
