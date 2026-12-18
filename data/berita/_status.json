@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-03": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.041707
-  },
   "2026-12-04": {
    "berita": 3,
    "tips": 0,
@@ -85,6 +79,12 @@
    "tips": 1,
    "evergreen": 1,
    "biayaUsd": 0.063611
+  },
+  "2026-12-18": {
+   "berita": 3,
+   "tips": 1,
+   "evergreen": 0,
+   "biayaUsd": 0.032151
   }
  },
  "kunci": {
@@ -160,12 +160,6 @@
    "hasil": "terbit",
    "slug": "pesantren-didorong-jadi-penggerak-literasi-halal-ini-peluang-umk",
    "judul": "Kunjungi UAC Mojokerto, BPJPH Optimalkan Peran Pesantren untuk Perkuat Kesadaran Halal"
-  },
-  "https://bpjph.halal.go.id/read/perkuat-halal-supply-chain-bpjph-kemenko-perekonomian-gelar-kunjungan-kerja-ke-pelaku-usaha": {
-   "t": "2026-12-03",
-   "hasil": "terbit",
-   "slug": "kewajiban-sertifikasi-halal-2028-disiapkan-pelaku-usaha-perlu-tahu",
-   "judul": "Perkuat Halal Supply Chain, BPJPH-Kemenko Perekonomian Gelar Kunjungan Kerja ke Pelaku Usaha"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/17417/artikel-jenis-kecelakaan-yang-dijamin-oleh-jkk-bpjs-ketenagakerjaan.bpjs": {
    "t": "2026-12-05",
@@ -271,18 +265,6 @@
    "slug": "djki-matangkan-strategi-ki-komersialisasi-jadi-tantangan",
    "judul": "DJKI Matangkan Strategi Kekayaan Intelektual untuk Dukung Pembangunan Nasional"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-perkuat-sinergi-lintas-kementerian-dan-perbankan-untuk-dorong-pembiayaan-umk-berbasis-kekayaan-intelektual": {
-   "t": "2026-12-03",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik bahan sama dengan artikel Kasisolusi yang sudah terbit, yaitu skema pembiayaan UMKM berbasis kekayaan...",
-   "judul": "DJKI Perkuat Sinergi Lintas Kementerian dan Perbankan untuk Dorong Pembiayaan UMK Berbasis Kekayaan Intelektual"
-  },
-  "https://dgip.go.id/artikel/detail-artikel-berita/hadapi-tantangan-ai-dan-ekonomi-digital-djki-perkuat-kapasitas-pemeriksa-merek": {
-   "t": "2026-12-03",
-   "hasil": "terbit",
-   "slug": "merek-buatan-ai-makin-umum-djki-perkuat-pemeriksa-merek",
-   "judul": "Hadapi Tantangan AI dan Ekonomi Digital, DJKI Perkuat Kapasitas Pemeriksa Merek"
-  },
   "https://dgip.go.id/artikel/detail-artikel-berita/hadapi-tantangan-ai-pemerintah-usulkan-pelatihan-ai-komersial-wajib-berlisensi": {
    "t": "2026-12-12",
    "hasil": "ditolak",
@@ -325,12 +307,6 @@
    "alasan": "model menilai tidak layak: BAHAN membahas paten dan paten sederhana, topik yang sama dengan artikel evergreen '6 Hal soal Paten dan Paten...",
    "judul": "Tanya Jawab Seputar Paten untuk Penemu dan Pelaku Usaha"
   },
-  "https://dgip.go.id/menu-utama/desain-industri/pengenalan": {
-   "t": "2026-12-03",
-   "hasil": "terbit",
-   "slug": "7-hal-soal-pendaftaran-desain-industri-yang-perlu-diketahui",
-   "judul": "Mengenal Perlindungan Desain Industri"
-  },
   "https://dgip.go.id/menu-utama/desain-industri/syarat-prosedur": {
    "t": "2026-12-05",
    "hasil": "ditolak",
@@ -372,6 +348,12 @@
    "hasil": "terbit",
    "slug": "kemenko-perekonomian-dan-kementerian-ekraf-perkuat-hilirisasi-ki",
    "judul": "Perkuat Sinergi Lintas Sektor dan Hilirisasi Berbasis Kekayaan Intelektual, Wamenko Dradjad Dorong Akselerasi Ekonomi Kreatif Nasional"
+  },
+  "https://ekon.go.id/publikasi/detail/7306/perkuat-daya-saing-industri-dan-efisiensi-logistik-pemerintah-dorong-optimalisasi-kredit-industri-padat-karya": {
+   "t": "2026-12-18",
+   "hasil": "terbit",
+   "slug": "punya-usaha-padat-karya-kredit-kipk-kini-bisa-untuk-modal-kerja",
+   "judul": "Perkuat Daya Saing Industri dan Efisiensi Logistik, Pemerintah Dorong Optimalisasi Kredit Industri Padat Karya"
   },
   "https://ekraf.go.id/news/animasi-desa-timun-dan-tankgo-tembus-pasar-global-lewat-ajang-atf-2026-di": {
    "t": "2026-12-06",
@@ -446,11 +428,29 @@
    "slug": "identitas-visual-baru-desa-wisata-nglanggeran-ini-manfaatnya",
    "judul": "Kementerian Ekraf Perkuat Branding Desa Wisata Nglanggeran Bareng ADGI Yogyakarta"
   },
+  "https://ekraf.go.id/news/kementerian-ekraf-perkuat-hilirisasi-kekayaan-intelektual-di-rakornas": {
+   "t": "2026-12-18",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: Topik artikel sudah dibahas di Kasisolusi dengan judul 'Kemenko Perekonomian dan Kementerian Ekraf Perkuat Hilirisasi...",
+   "judul": "Kementerian Ekraf Perkuat Hilirisasi Kekayaan Intelektual di Rakornas 2026"
+  },
   "https://ekraf.go.id/news/kementerian-ekraf-perkuat-sinergi-pusat-daerah-lewat-rakornas-dan-expo-ekonomi-kreatif": {
    "t": "2026-12-17",
    "hasil": "terbit",
    "slug": "pelaku-kreatif-daerah-jadi-fokus-rakornas-ekraf-2026",
    "judul": "Kementerian Ekraf Perkuat Sinergi Pusat-Daerah lewat Rakornas dan Expo Ekonomi Kreatif 2026"
+  },
+  "https://ekraf.go.id/news/kementerian-ekraf-perkuat-transformasi-digital-industri-radio-di-indonesia": {
+   "t": "2026-12-18",
+   "hasil": "terbit",
+   "slug": "radio-daerah-dituntut-beradaptasi-digital-ekraf-dampingi-5-stasiun",
+   "judul": "Kementerian Ekraf Perkuat Transformasi Digital Industri Radio di Indonesia Timur"
+  },
+  "https://ekraf.go.id/news/kementerian-ekraf-perluas-peluang-bisnis-ip-animasi-indonesia-melalui-iam": {
+   "t": "2026-12-18",
+   "hasil": "terbit",
+   "slug": "punya-karakter-animasi-iam-2026-buka-jalan-ke-investor",
+   "judul": "Kementerian Ekraf Perluas Peluang Bisnis IP Animasi Indonesia melalui IAM 2026"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-pertemukan-pemerintah-dan-pelaku-industri-periklanan-jelang-iabf": {
    "t": "2026-12-07",
@@ -464,17 +464,17 @@
    "slug": "pameran-foto-nusantara-dalam-lensa-peluang-ekonomi-bagi-fotografer",
    "judul": "​Kementerian Ekraf Satukan Pejabat dan Fotografer di Pameran Nusantara"
   },
+  "https://ekraf.go.id/news/menteri-ekraf-rakornas-2026-perkuat-fondasi-dan-kinerja-ekraf": {
+   "t": "2026-12-18",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: Topik BAHAN sudah dibahas di artikel Kasisolusi yang terbit, yaitu 'Pelaku Kreatif Daerah Jadi Fokus Rakornas Ekraf...",
+   "judul": "Menteri Ekraf: Rakornas 2026 Perkuat Fondasi dan Kinerja Ekraf Nasional"
+  },
   "https://ekraf.go.id/news/ratusan-kreator-muda-adu-inovasi-di-panggung-gimersia-playday": {
    "t": "2026-12-06",
    "hasil": "terbit",
    "slug": "peluang-kreator-gim-lokal-unjuk-karya-di-gimersia-playday-2026",
    "judul": "Ratusan Kreator Muda Adu Inovasi di Panggung Gimersia Playday Bandung"
-  },
-  "https://ekraf.go.id/news/tak-cukup-jago-masak-pelaku-kuliner-malang-dibekali-ilmu-bisnis": {
-   "t": "2026-12-03",
-   "hasil": "terbit",
-   "slug": "jago-masak-tidak-cukup-50-pelaku-kuliner-malang-dibekali-ilmu-bisnis",
-   "judul": "Tak Cukup Jago Masak, Pelaku Kuliner Malang Dibekali Ilmu Bisnis Ekraf"
   },
   "https://ekraf.go.id/news/ubah-vokal-jadi-nilai-ekonomi-20-finalis-wvi-2026-siap-terjun-ke-pasar": {
    "t": "2026-12-07",
@@ -530,6 +530,12 @@
    "slug": "umkm-dibekali-ai-dan-desain-agar-tembus-pasar-ekspor",
    "judul": "Kemendag Perkuat Daya Saing Ekspor Melalui Inovasi Desain dan Teknologi"
   },
+  "https://kemendag.go.id/berita/siaran-pers/kemendag-perkuat-koordinasi-lintas-sektor-untuk-tingkatkan-efektivitas-penanganan-pengaduan-konsumen": {
+   "t": "2026-12-18",
+   "hasil": "ditolak",
+   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (26% untaian 8 kata sama, terpanjang 46 kata); tulis ulang dengan kata-kata sendiri",
+   "judul": "Kemendag Perkuat Koordinasi Lintas Sektor untuk Tingkatkan Efektivitas Penanganan Pengaduan Konsumen"
+  },
   "https://kemendag.go.id/berita/siaran-pers/koperasi-berpotensi-ambil-peran-lebih-besar-dalam-perdagangan-domestik-dan-global": {
    "t": "2026-12-16",
    "hasil": "terbit",
@@ -571,12 +577,6 @@
    "hasil": "terbit",
    "slug": "punya-usaha-ada-layanan-pojok-pajak-kanwil-djp-jakarta-timur",
    "judul": "Perkuat Literasi Pajak dan Integritas, Kanwil DJP Jakarta Timur Beri Penghargaan Tiga Tax Center"
-  },
-  "https://pajak.go.id/id/wajib-pajak/pribadi/usaha/pelaporan/spt-masa-ppn": {
-   "t": "2026-12-03",
-   "hasil": "terbit",
-   "slug": "8-hal-soal-spt-masa-ppn-yang-perlu-diketahui-pemilik-usaha",
-   "judul": "Kewajiban SPT Masa PPN bagi Pemilik Usaha yang Sudah PKP"
   },
   "https://pnm.co.id/berita/direktur-utama-pnm-raih-outstanding-leadership-in-inclusive-financing-di-cnbc-indonesia-awards-2026": {
    "t": "2026-12-10",
@@ -639,9 +639,9 @@
    "judul": "Jadi Travel Kreator Harus Punya Modal Gede⁉️Edward Halim: Ini Cara Bangun Value Biar Dilirik Brand!"
   },
   "yt:ZfWrEdhTzCQ": {
-   "t": "2026-12-03",
+   "t": "2026-12-18",
    "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Deskripsi episode hanya berisi janji topik dan ajakan menonton, tanpa satu pun rincian strategi, langkah, atau tips...",
+   "alasan": "model menilai tidak layak: Deskripsi episode terlalu tipis untuk ditulis menjadi artikel tanpa mengarang isi. Bahan hanya memuat judul, nama...",
    "judul": "DARI 0 KE 2,9 MILIAR/BULAN, INI STRATEGI 4 AFFILIATOR YANG WAJIB KAMU CONTEK"
   },
   "yt:a_EOMvP3Pyg": {
@@ -680,11 +680,11 @@
    "alasan": "model menilai tidak layak: BAHAN membahas perlindungan anak dan kasus bullying, bukan soal UMKM, usaha, atau pekerja mandiri, sehingga di luar...",
    "judul": "Bullying di Depan Mata, Kok Gak Ada yang Bantu⁉️ Ketua Komnas Anak Buka Suara soal Perlindungan Anak"
   },
-  "yt:zJHsbcTxUAw": {
-   "t": "2026-12-03",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: BAHAN membahas fenomena fatherless, peran ayah dalam keluarga, pengelolaan waktu, pola komunikasi dengan anak, dan...",
-   "judul": "Fatherless, Sibuk Kejar Cuan Anak Kurang Perhatian⁉️Risyad & Ayah Ali Bongkar Peran Ayah di Keluarga"
+  "yt:zWz02PtGKWc": {
+   "t": "2026-12-18",
+   "hasil": "terbit",
+   "slug": "pedagang-bisa-dapat-santunan-ini-kata-dirut-bpjs-ketenagakerjaan",
+   "judul": "Pedagang Bisa Dapat Santunan Ratusan Juta⁉️ Dirut BPJS Ketenagakerjaan Jelaskan Cara dan Syaratnya‼️"
   }
  },
  "gambar": {
@@ -843,6 +843,10 @@
   "38c7ac665a5f6f15a38ceaa6930768bde7c5e374c44eb066ad0d6220f483445e": {
    "t": "2026-11-18",
    "slug": "masuk-ritel-modern-tanpa-biaya-awal-ini-program-kumitra"
+  },
+  "39b164538c4637e6ac0ed8f1da8b29a597446ad3d46f184ae9fbbff670588eb7": {
+   "t": "2026-12-18",
+   "slug": "punya-usaha-padat-karya-kredit-kipk-kini-bisa-untuk-modal-kerja"
   },
   "3a8e1c1b9e1e888833f8bc3e309cd6ee3b72051f88d1b6101e20767394a49ae6": {
    "t": "2026-11-21",
@@ -1152,6 +1156,10 @@
    "t": "2026-11-22",
    "slug": "ekspor-umkm-lebih-mudah-dokumen-bisa-diurus-sendiri"
   },
+  "90e702210d9cff6c97bf553422826e857f59e00b496b05529d4639dd2c734d66": {
+   "t": "2026-12-18",
+   "slug": "radio-daerah-dituntut-beradaptasi-digital-ekraf-dampingi-5-stasiun"
+  },
   "90fa768bd069c8fcbecb1b55ceeae434fbb756ed76401b1ba76f775398545bdb": {
    "t": "2026-12-06",
    "slug": "tren-keberlanjutan-buka-peluang-ekspor-ini-produk-yang-dilirik"
@@ -1244,6 +1252,10 @@
    "t": "2026-11-19",
    "slug": "pengawasan-impor-pakai-basis-risiko-importir-patuh-dapat-kemudahan"
   },
+  "ad0c12d9b5a8c3b130f02a50a03bb1b1c8e7133264e07f198f64c23c9693e74d": {
+   "t": "2026-12-18",
+   "slug": "punya-karakter-animasi-iam-2026-buka-jalan-ke-investor"
+  },
   "ae3bc0c746add64ca235049d542af921a5ef98f8e27633b9462dad8b9ee1b128": {
    "t": "2026-12-01",
    "slug": "mau-catatkan-hak-cipta-ini-dokumen-dan-langkah-resminya"
@@ -1275,6 +1287,10 @@
   "b56532e949dced6e50b4aec057fd9bb9ac0f0b399629a8f01de4dd184a812520": {
    "t": "2026-12-09",
    "slug": "indonesia-peringkat-ke-9-eksportir-halal-ini-peluang-umkm"
+  },
+  "b5dabd4681ce25f27b6725b9f23fd7ce886a5dabccc6b933fb98fb0afbed1469": {
+   "t": "2026-12-18",
+   "slug": "pedagang-bisa-dapat-santunan-ini-kata-dirut-bpjs-ketenagakerjaan"
   },
   "b64244a3f0b92f9bd86de576cc635f3476d763dadb3a34f2dd37f135d35d7dc6": {
    "t": "2026-12-04",
