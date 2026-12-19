@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-04": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.070282
-  },
   "2026-12-05": {
    "berita": 4,
    "tips": 0,
@@ -85,6 +79,12 @@
    "tips": 1,
    "evergreen": 0,
    "biayaUsd": 0.046022
+  },
+  "2026-12-19": {
+   "berita": 1,
+   "tips": 1,
+   "evergreen": 0,
+   "biayaUsd": 0.016635
   }
  },
  "kunci": {
@@ -100,12 +100,6 @@
    "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
    "judul": "Pemeriksaan Dokumen dan Fisik Barang Impor oleh Bea Cukai",
    "coba": 1
-  },
-  "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Antarnegara/default.aspx": {
-   "t": "2026-12-04",
-   "hasil": "terbit",
-   "slug": "mau-terima-pembayaran-turis-asing-kenali-qris-antarnegara",
-   "judul": "QRIS Antarnegara untuk Menerima Pembayaran dari Turis Asing"
   },
   "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-TAP/default.aspx": {
    "t": "2026-12-17",
@@ -166,12 +160,6 @@
    "hasil": "terbit",
    "slug": "3-jenis-kecelakaan-kerja-yang-ditanggung-program-jkk",
    "judul": "Jenis Kecelakaan yang Dijamin Program JKK"
-  },
-  "https://bpjsketenagakerjaan.go.id/artikel/17422/artikel-beda-jht-dan-jp,-cari-tahu-informasi-selengkapnya-yuk!.bpjs": {
-   "t": "2026-12-04",
-   "hasil": "terbit",
-   "slug": "punya-usaha-pahami-beda-jht-dan-jp-bpjs-ketenagakerjaan",
-   "judul": "Beda Jaminan Hari Tua dan Jaminan Pensiun"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/18623/artikel-telat-bayar-bpjs-ketenagakerjaan,-harus-bagaimana-ya": {
    "t": "2026-12-07",
@@ -361,17 +349,17 @@
    "slug": "punya-usaha-padat-karya-kredit-kipk-kini-bisa-untuk-modal-kerja",
    "judul": "Perkuat Daya Saing Industri dan Efisiensi Logistik, Pemerintah Dorong Optimalisasi Kredit Industri Padat Karya"
   },
+  "https://ekraf.go.id/news/11-daerah-raih-penghargaan-di-malam-apresiasi-rakornas-ekraf": {
+   "t": "2026-12-19",
+   "hasil": "terbit",
+   "slug": "11-daerah-raih-penghargaan-ekraf-ini-capaian-pelaku-kreatifnya",
+   "judul": "11 Daerah Raih Penghargaan di Malam Apresiasi Rakornas Ekraf 2026"
+  },
   "https://ekraf.go.id/news/animasi-desa-timun-dan-tankgo-tembus-pasar-global-lewat-ajang-atf-2026-di": {
    "t": "2026-12-06",
    "hasil": "terbit",
    "slug": "peluang-pelaku-animasi-tembus-pasar-global-di-atf-2026-singapura",
    "judul": "Animasi Desa Timun dan TankGO! Tembus Pasar Global Lewat Ajang ATF 2026 di Singapura"
-  },
-  "https://ekraf.go.id/news/ekraf-tech-summit-2026-perkuat-kapasitas-founder-dan-jejaring-startup": {
-   "t": "2026-12-04",
-   "hasil": "terbit",
-   "slug": "50-founder-startup-terpilih-ekraf-tech-summit-2026-perkuat-jejaring",
-   "judul": "Ekraf Tech Summit 2026 Perkuat Kapasitas Founder dan Jejaring Startup Daerah"
   },
   "https://ekraf.go.id/news/enam-jenama-binaan-kementerian-ekraf-siap-gaet-pasar-muda-di": {
    "t": "2026-12-13",
@@ -415,12 +403,6 @@
    "hasil": "terbit",
    "slug": "pelaku-ekraf-data-statistik-jadi-fondasi-rindekraf-2026-2045",
    "judul": "Kementerian Ekraf dan BPS Perkuat Data Kawal Rindekraf 2026–2045"
-  },
-  "https://ekraf.go.id/news/kementerian-ekraf-dongkrak-nilai-jual-fesyen-daur-ulang-di": {
-   "t": "2026-12-04",
-   "hasil": "terbit",
-   "slug": "pelatihan-upcycling-ekraf-35-penjahit-malang-siap-tembus-ekspor",
-   "judul": "Kementerian Ekraf Dongkrak Nilai Jual Fesyen Daur Ulang di Malang"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-pacu-inovasi-ip-radio-padang-demi-perluas-jangkauan": {
    "t": "2026-12-07",
@@ -518,12 +500,6 @@
    "slug": "gen-z-paling-bangga-produk-lokal-ini-peluang-bagi-umkm",
    "judul": "Indeks BBI Naik, Gen Z Paling Bangga Produk Dalam Negeri"
   },
-  "https://kemendag.go.id/berita/siaran-pers/indonesia-dorong-tata-kelola-ai-yang-berorientasi-perlindungan-konsumen": {
-   "t": "2026-12-04",
-   "hasil": "terbit",
-   "slug": "ai-dipakai-jualan-online-pelaku-usaha-wajib-beri-tahu-konsumen",
-   "judul": "Indonesia Dorong Tata Kelola AI yang Berorientasi Perlindungan Konsumen"
-  },
   "https://kemendag.go.id/berita/siaran-pers/keberlanjutan-jadi-peluang-strategis-ekspor-indonesia": {
    "t": "2026-12-06",
    "hasil": "terbit",
@@ -559,12 +535,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Topik bahan sudah dibahas di artikel Kasisolusi yang terbit, yaitu 'Ekspor ke Uni Eropa Terpusat di Tiga Negara, I-EU...",
    "judul": "Pelaku Usaha Kunci Sukses Indonesia-EU CEPA"
-  },
-  "https://kemendag.go.id/berita/siaran-pers/penguatan-perlindungan-konsumen-ciptakan-perdagangan-berdaya-saing": {
-   "t": "2026-12-04",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (21% untaian 8 kata sama, terpanjang 41 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "Penguatan Perlindungan Konsumen Ciptakan Perdagangan Berdaya Saing"
   },
   "https://kemendag.go.id/berita/siaran-pers/permintaan-berlanjut-pelaku-usaha-rempah-teruskan-ekspor-ke-taiwan": {
    "t": "2026-12-10",
@@ -657,10 +627,16 @@
    "judul": "DARI 0 KE 2,9 MILIAR/BULAN, INI STRATEGI 4 AFFILIATOR YANG WAJIB KAMU CONTEK"
   },
   "yt:a_EOMvP3Pyg": {
-   "t": "2026-12-04",
+   "t": "2026-12-19",
    "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Deskripsi episode hanya memuat tema umum dan tidak merinci lima cara yang dijanjikan, sehingga artikel 200 kata tidak...",
+   "alasan": "model menilai tidak layak: BAHAN hanya berisi judul dan deskripsi promosi episode Podcast Kasisolusi tanpa rincian isi. Judul menjanjikan lima...",
    "judul": "Udah Viral Tapi Masih Miskin?! Kak Kev Bongkar 5 Cara Biar Kontenmu Dapet Cuan!"
+  },
+  "yt:cgWHf1qU5A0": {
+   "t": "2026-12-19",
+   "hasil": "terbit",
+   "slug": "mahjong-bisa-buka-usaha-dan-lapangan-kerja-kata-anji-dan-jeffry-ct",
+   "judul": "Mahjong Bisa Buka Usaha & Lapangan Kerja⁉️ Anji & Jeffry CT Bongkar Potensi Ekonominya!"
   },
   "yt:fe3Bzby3prQ": {
    "t": "2026-12-08",
@@ -681,9 +657,9 @@
    "judul": "3 Bisnis Ancur, Malah Bangkit dari Affiliate & Perbulan Tembus 300 Juta⁉️Marcoput Bongkar Disini‼️"
   },
   "yt:wlRg0lHTx3c": {
-   "t": "2026-12-04",
+   "t": "2026-12-19",
    "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Bahan membahas topik AI dan kemanusiaan secara umum, bukan tentang UMKM, usaha, atau pekerja mandiri.",
+   "alasan": "model menilai tidak layak: BAHAN hanya obrolan bedah buku soal masa depan AI dan makna menjadi manusia. Tidak ada pembahasan soal UMKM, usaha...",
    "judul": "Masa Depan AI: Apakah Artificial Intelligence Akan Menggantikan Manusia?"
   },
   "yt:z3EgQAL7Tqs": {
@@ -1124,6 +1100,10 @@
    "t": "2026-11-20",
    "slug": "ekraf-jajaki-kolaborasi-talenta-kreatif-pelajar-ini-peluangnya"
   },
+  "7e186898b7a93232749e8fc431f225994f6cd4d8bf5c530ad18ed89ac7473184": {
+   "t": "2026-12-19",
+   "slug": "11-daerah-raih-penghargaan-ekraf-ini-capaian-pelaku-kreatifnya"
+  },
   "7fc623d5be5d19692c218b43161e28060f1c7b85d373cadad83f88cd938b9557": {
    "t": "2026-12-06",
    "slug": "jarang-diketahui-indikasi-geografis-bisa-lindungi-produk-khas-daerah"
@@ -1223,6 +1203,10 @@
   "a1fbc21f44740a413979bfacc2db95aa0c1e28e9081be76d8b83c3f5dfb6f02c": {
    "t": "2026-11-24",
    "slug": "mau-daftarkan-usaha-dan-pekerja-ke-bpjs-ketenagakerjaan-ini-caranya"
+  },
+  "a2cae57f74ed44b39ceed66187e860d26fdfc456b000c275d01f9912a483b2f3": {
+   "t": "2026-12-19",
+   "slug": "mahjong-bisa-buka-usaha-dan-lapangan-kerja-kata-anji-dan-jeffry-ct"
   },
   "a38284c38666570264f51a3a3c24b8115cdc633e88086846b807905c08edd00d": {
    "t": "2026-12-01",
