@@ -81,10 +81,10 @@
    "biayaUsd": 0.046022
   },
   "2026-12-19": {
-   "berita": 1,
+   "berita": 3,
    "tips": 1,
    "evergreen": 0,
-   "biayaUsd": 0.016635
+   "biayaUsd": 0.029167
   }
  },
  "kunci": {
@@ -229,6 +229,12 @@
    "judul": "Perlindungan BPJS Ketenagakerjaan bagi Pekerja Jasa Konstruksi",
    "coba": 1
   },
+  "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-bareskrim-polri-teken-pks-untuk-perkuat-penegakan-hukum-kekayaan-intelektual": {
+   "t": "2026-12-19",
+   "hasil": "terbit",
+   "slug": "produk-ditiru-djki-dan-bareskrim-perkuat-penegakan-hukum-ki",
+   "judul": "DJKI dan Bareskrim Polri Teken PKS untuk Perkuat Penegakan Hukum Kekayaan Intelektual"
+  },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-bahas-penguatan-komersialisasi-indikasi-geografis-dan-pelatihan-jurnalis-dalam-rencana-kerja-2027": {
    "t": "2026-12-05",
    "hasil": "terbit",
@@ -240,6 +246,12 @@
    "hasil": "terbit",
    "slug": "batik-cirebon-dibidik-mendunia-ini-cara-lindungi-karyanya",
    "judul": "DJKI dan WIPO Upayakan Angkat Pelindungan Kekayaan Intelektual Batik Cirebon ke Tingkat Global"
+  },
+  "https://dgip.go.id/artikel/detail-artikel-berita/djki-edukasi-umkm-di-asoyyy-festival-2026-merek-jadi-aset-ekonomi": {
+   "t": "2026-12-19",
+   "hasil": "terbit",
+   "slug": "merek-bisa-jadi-agunan-kur-djki-edukasi-umkm-di-asoyyy-festival",
+   "judul": "DJKI Edukasi UMKM di Asoyyy Festival 2026, Merek Jadi Aset Ekonomi"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-gandeng-rri-bandung-perluas-edukasi-kekayaan-intelektual": {
    "t": "2026-12-17",
@@ -956,6 +968,10 @@
    "t": "2026-11-19",
    "slug": "kreator-dan-umkm-diusulkan-dapat-pelatihan-ai-di-sidang-wipo"
   },
+  "50d4496b1a10fd5a456ed814972d6a60a51c79a6268635297b5699ae4d95a555": {
+   "t": "2026-12-19",
+   "slug": "merek-bisa-jadi-agunan-kur-djki-edukasi-umkm-di-asoyyy-festival"
+  },
   "52c48941f24007d4be4d623208e906066bfaaeae0fc3897d794dd200c443f71b": {
    "t": "2026-12-13",
    "slug": "pameran-foto-nusantara-dalam-lensa-peluang-ekonomi-bagi-fotografer"
@@ -1423,6 +1439,10 @@
   "e369c1dd6fcf04936298e134ee5c2286d3940d28689847561f9cfe6f47365a26": {
    "t": "2026-12-01",
    "slug": "kreator-film-dan-animasi-dapat-peluang-pasar-global-di-jaff-market"
+  },
+  "e47203d7311b02e6e10766146eeca1c4b0d0839b432ef5b64d6327f0d88be830": {
+   "t": "2026-12-19",
+   "slug": "produk-ditiru-djki-dan-bareskrim-perkuat-penegakan-hukum-ki"
   },
   "e50ffa7f71eb49c949a8d6876707c31c0c658c611238ce75ece966aebf3dd3f5": {
    "t": "2026-12-17",
