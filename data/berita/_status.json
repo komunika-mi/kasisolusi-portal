@@ -81,10 +81,10 @@
    "biayaUsd": 0.029167
   },
   "2026-12-20": {
-   "berita": 1,
+   "berita": 3,
    "tips": 1,
    "evergreen": 0,
-   "biayaUsd": 0.028386
+   "biayaUsd": 0.039172
   }
  },
  "kunci": {
@@ -123,6 +123,12 @@
    "hasil": "terbit",
    "slug": "masjid-bisa-percepat-sertifikasi-halal-umk-ini-peluangnya",
    "judul": "BPJPH Gandeng Masjid Nasional Al-Akbar, Percepat Sertifikasi Halal UMK untuk Perkuat Perlindungan Konsumen di Jawa Timur"
+  },
+  "https://bpjph.halal.go.id/read/di-bandung-halal-market-kepala-bpjph-dorong-penguatan-fasilitasi-untuk-akselerasi-sertifikasi-halal-5-3-juta-umk-jawa-barat": {
+   "t": "2026-12-20",
+   "hasil": "terbit",
+   "slug": "5-3-juta-umk-jawa-barat-dibidik-sertifikasi-halal-ini-fasilitasinya",
+   "judul": "Di Bandung Halal Market, Kepala BPJPH Dorong Penguatan Fasilitasi untuk Akselerasi Sertifikasi Halal 5,3 Juta UMK Jawa Barat"
   },
   "https://bpjph.halal.go.id/read/kepala-bpjph-halal-sebagai-budaya-bisnis-berorientasi-konsumen": {
    "t": "2026-12-17",
@@ -419,6 +425,12 @@
    "hasil": "terbit",
    "slug": "pameran-foto-nusantara-dalam-lensa-peluang-ekonomi-bagi-fotografer",
    "judul": "​Kementerian Ekraf Satukan Pejabat dan Fotografer di Pameran Nusantara"
+  },
+  "https://ekraf.go.id/news/khanduri-kreatif-2026-satukan-warisan-kuliner-aceh-dan-jejaring": {
+   "t": "2026-12-20",
+   "hasil": "terbit",
+   "slug": "kuliner-aceh-dipromosikan-ke-jejaring-kota-kreatif-ini-peluangnya",
+   "judul": "​Khanduri Kreatif 2026 Satukan Warisan Kuliner Aceh dan Jejaring Nasional"
   },
   "https://ekraf.go.id/news/menteri-ekraf-rakornas-2026-perkuat-fondasi-dan-kinerja-ekraf": {
    "t": "2026-12-18",
@@ -1106,6 +1118,10 @@
    "t": "2026-12-10",
    "slug": "catatkan-hak-cipta-kini-gratis-permohonan-ki-naik-16-03-persen"
   },
+  "8659924edf46bb700d61c515d77a706eeb8d5ffc21101514a06946840cbf204a": {
+   "t": "2026-12-20",
+   "slug": "kuliner-aceh-dipromosikan-ke-jejaring-kota-kreatif-ini-peluangnya"
+  },
   "86f75d3c0d9e250e5e4fc99a8128cf5d4221fd7a38556db2a032b006c824bde5": {
    "t": "2026-12-06",
    "slug": "peluang-kreator-gim-lokal-unjuk-karya-di-gimersia-playday-2026"
@@ -1453,6 +1469,10 @@
   "f62969a22c906226970c996f22ba197c9c464e596187a53485e2efa21164bfc7": {
    "t": "2026-11-21",
    "slug": "pelatihan-desa-kreatif-sanur-talenta-media-dan-kuliner-naik-kelas"
+  },
+  "f7c03941b91c3362c225f11c58677f1e50da0f68e1ae743dea543e4322b48420": {
+   "t": "2026-12-20",
+   "slug": "5-3-juta-umk-jawa-barat-dibidik-sertifikasi-halal-ini-fasilitasinya"
   },
   "f8fbceb165136fe8c94da1a1a53f74f814df04e1c47c0f743f90e875c280c47e": {
    "t": "2026-12-16",
