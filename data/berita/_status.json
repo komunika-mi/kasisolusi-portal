@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-05": {
-   "berita": 4,
-   "tips": 0,
-   "evergreen": 3,
-   "biayaUsd": 0.045599
-  },
   "2026-12-06": {
    "berita": 6,
    "tips": 1,
@@ -85,22 +79,15 @@
    "tips": 1,
    "evergreen": 0,
    "biayaUsd": 0.029167
+  },
+  "2026-12-20": {
+   "berita": 1,
+   "tips": 1,
+   "evergreen": 0,
+   "biayaUsd": 0.028386
   }
  },
  "kunci": {
-  "https://beacukai.go.id/keberatan-penetapan-nilai-pabean": {
-   "t": "2026-12-05",
-   "hasil": "terbit",
-   "slug": "tidak-puas-penetapan-nilai-pabean-ini-cara-ajukan-keberatan",
-   "judul": "Mengajukan Keberatan atas Penetapan Nilai Pabean"
-  },
-  "https://beacukai.go.id/pemeriksaan-pabean": {
-   "t": "2026-12-05",
-   "hasil": "gagal",
-   "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
-   "judul": "Pemeriksaan Dokumen dan Fisik Barang Impor oleh Bea Cukai",
-   "coba": 1
-  },
   "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-TAP/default.aspx": {
    "t": "2026-12-17",
    "hasil": "terbit",
@@ -112,12 +99,6 @@
    "hasil": "terbit",
    "slug": "qris-tuntas-tarik-tunai-transfer-dan-setor-tunai-begini-caranya",
    "judul": "QRIS Tuntas untuk Tarik Tunai, Transfer, dan Setor Tunai"
-  },
-  "https://bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-penggunaan-fitur-bifast.aspx": {
-   "t": "2026-12-05",
-   "hasil": "terbit",
-   "slug": "usaha-sering-transfer-ke-banyak-pihak-kenali-3-fitur-bi-fast-ini",
-   "judul": "Tiga Fitur BI-FAST untuk Transfer Massal, Penagihan, dan Debit Otomatis"
   },
   "https://bpjph.halal.go.id/read/bpjph-apresiasi-id-survey-dan-pelindo-fasilitasi-sertifikasi-halal-tempat-pemotongan-hewan-dan-unggas": {
    "t": "2026-12-16",
@@ -155,11 +136,11 @@
    "slug": "pesantren-didorong-jadi-penggerak-literasi-halal-ini-peluang-umk",
    "judul": "Kunjungi UAC Mojokerto, BPJPH Optimalkan Peran Pesantren untuk Perkuat Kesadaran Halal"
   },
-  "https://bpjsketenagakerjaan.go.id/artikel/17417/artikel-jenis-kecelakaan-yang-dijamin-oleh-jkk-bpjs-ketenagakerjaan.bpjs": {
-   "t": "2026-12-05",
-   "hasil": "terbit",
-   "slug": "3-jenis-kecelakaan-kerja-yang-ditanggung-program-jkk",
-   "judul": "Jenis Kecelakaan yang Dijamin Program JKK"
+  "https://bpjph.halal.go.id/read/sestama-bpjph-diskusi-dengan-akademisi-dan-pakar-di-bandung-gagas-riset-dan-edukasi-halal-berbasis-masjid-kampus": {
+   "t": "2026-12-20",
+   "hasil": "ditolak",
+   "alasan": "gagal penjaga dua kali: judul terlalu mirip artikel yang sudah terbit: \"Pesantren Didorong Jadi Penggerak Literasi Halal, Ini Peluang UMK\"",
+   "judul": "Sestama BPJPH Diskusi dengan Akademisi dan Pakar di Bandung, Gagas Riset dan Edukasi Halal Berbasis Masjid Kampus"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/18623/artikel-telat-bayar-bpjs-ketenagakerjaan,-harus-bagaimana-ya": {
    "t": "2026-12-07",
@@ -235,12 +216,6 @@
    "slug": "produk-ditiru-djki-dan-bareskrim-perkuat-penegakan-hukum-ki",
    "judul": "DJKI dan Bareskrim Polri Teken PKS untuk Perkuat Penegakan Hukum Kekayaan Intelektual"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-bahas-penguatan-komersialisasi-indikasi-geografis-dan-pelatihan-jurnalis-dalam-rencana-kerja-2027": {
-   "t": "2026-12-05",
-   "hasil": "terbit",
-   "slug": "produk-indikasi-geografis-diekspor-curah-djki-bidik-pasar-premium",
-   "judul": "DJKI dan WIPO Bahas Penguatan Komersialisasi Indikasi Geografis dan Pelatihan Jurnalis dalam Rencana Kerja 2027"
-  },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-upayakan-angkat-pelindungan-kekayaan-intelektual-batik-cirebon-ke-tingkat-global": {
    "t": "2026-12-08",
    "hasil": "terbit",
@@ -271,23 +246,11 @@
    "alasan": "model menilai tidak layak: Topik bahan ini sudah pernah dibahas Kasisolusi dalam artikel berjudul \"Karya Dipakai Latih AI? Indonesia Dorong...",
    "judul": "Hadapi Tantangan AI, Pemerintah Usulkan Pelatihan AI Komersial Wajib Berlisensi"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/indonesia-dorong-transparansi-lisensi-hak-cipta-dalam-pelatihan-ai-di-wipo": {
-   "t": "2026-12-05",
-   "hasil": "terbit",
-   "slug": "karya-dipakai-latih-ai-indonesia-dorong-aturan-lisensi",
-   "judul": "Indonesia Dorong Transparansi Lisensi Hak Cipta dalam Pelatihan AI di WIPO"
-  },
   "https://dgip.go.id/artikel/detail-artikel-berita/menuju-penghujung-2026-permohonan-ki-tumbuh-1515-persen-dan-merek-kolektif-tertinggi-ke-2-di-asia": {
    "t": "2026-12-18",
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (18% untaian 8 kata sama, terpanjang 46 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Menuju Penghujung 2026, Permohonan KI Tumbuh 15,15 Persen dan Merek Kolektif Tertinggi ke 2 di Asia"
-  },
-  "https://dgip.go.id/artikel/detail-artikel-berita/perda-kekayaan-intelektual-di-maluku-ditargetkan-rampung-2027": {
-   "t": "2026-12-05",
-   "hasil": "terbit",
-   "slug": "maluku-siapkan-perda-ki-pelindungan-merek-umkm-jadi-fokus",
-   "judul": "Perda Kekayaan Intelektual di Maluku Ditargetkan Rampung 2027"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/permohonan-kekayaan-intelektual-tumbuh-16-persen-sepanjang-2026": {
    "t": "2026-12-10",
@@ -314,9 +277,9 @@
    "judul": "Tanya Jawab Seputar Paten untuk Penemu dan Pelaku Usaha"
   },
   "https://dgip.go.id/menu-utama/desain-industri/syarat-prosedur": {
-   "t": "2026-12-05",
+   "t": "2026-12-20",
    "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik BAHAN ini, yakni syarat dan prosedur permohonan pendaftaran desain industri di Direktorat Jenderal Kekayaan...",
+   "alasan": "model menilai tidak layak: BAHAN dari laman resmi Direktorat Jenderal Kekayaan Intelektual ini membahas syarat, dokumen, tahapan, dan biaya...",
    "judul": "Syarat Permohonan Desain Industri"
   },
   "https://dgip.go.id/menu-utama/indikasi-geografis/pengenalan": {
@@ -336,12 +299,6 @@
    "hasil": "terbit",
    "slug": "6-hal-soal-paten-dan-paten-sederhana-yang-perlu-diketahui-pelaku-usaha",
    "judul": "Mengenal Paten dan Paten Sederhana"
-  },
-  "https://ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun": {
-   "t": "2026-12-05",
-   "hasil": "terbit",
-   "slug": "harbolnas-2026-dibuka-target-transaksi-rp40-triliun",
-   "judul": "Dukung Daya Beli Masyarakat dan Perluas Pasar Produk Lokal, Harbolnas 2026 Resmi Dibuka dengan Target Transaksi Rp40 Triliun"
   },
   "https://ekon.go.id/publikasi/detail/7287/dua-pengakuan-unesco-perkuat-reog-ponorogo-sebagai-penggerak-ekonomi-kreatif-dan-pariwisata-daerah": {
    "t": "2026-12-06",
@@ -391,13 +348,6 @@
    "slug": "peluang-pelaku-ekraf-bertemu-investor-global-di-new-asia-forum-2026",
    "judul": "Indonesia Bidik Investor Global Lewat Gerbang New Asia Forum 2026"
   },
-  "https://ekraf.go.id/news/indonesia-debut-di-atf-2026-singapura-bawa-konten-lokal-tembus": {
-   "t": "2026-12-05",
-   "hasil": "gagal",
-   "alasan": "OpenRouter: balasan kosong",
-   "judul": "Indonesia Debut di ATF 2026 Singapura, Bawa Konten Lokal Tembus Asia",
-   "coba": 1
-  },
   "https://ekraf.go.id/news/indonesia-gelar-fia-rallycross-2026-pacu-ekosistem-modifikasi": {
    "t": "2026-12-07",
    "hasil": "terbit",
@@ -415,6 +365,12 @@
    "hasil": "terbit",
    "slug": "pelaku-ekraf-data-statistik-jadi-fondasi-rindekraf-2026-2045",
    "judul": "Kementerian Ekraf dan BPS Perkuat Data Kawal Rindekraf 2026–2045"
+  },
+  "https://ekraf.go.id/news/kementerian-ekraf-iccn-gaungkan-banda-aceh-jadi-kota-kreatif": {
+   "t": "2026-12-20",
+   "hasil": "ditolak",
+   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (38% untaian 8 kata sama, terpanjang 37 kata); tulis ulang dengan kata-kata sendiri",
+   "judul": "ICCN Gaungkan Banda Aceh jadi Kota Kreatif Dunia"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-pacu-inovasi-ip-radio-padang-demi-perluas-jangkauan": {
    "t": "2026-12-07",
@@ -481,6 +437,12 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (24% untaian 8 kata sama, terpanjang 48 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Ubah Vokal Jadi Nilai Ekonomi, 20 Finalis WVI 2026 Siap Terjun ke Pasar Global"
+  },
+  "https://ekraf.go.id/news/wamen-ekraf-ajak-kreator-angkat-cerita-lokal-jadi-aset-ekonomi": {
+   "t": "2026-12-20",
+   "hasil": "terbit",
+   "slug": "cerita-sehari-hari-bisa-jadi-aset-digital-kata-wamen-ekraf",
+   "judul": "Wamen Ekraf Ajak Kreator Angkat Cerita Lokal Jadi Aset Ekonomi Kreatif"
   },
   "https://ekraf.go.id/news/wamen-ekraf-apresiasi-karya-kreator-disabilitas-di-trunkshow-awal-kisah": {
    "t": "2026-12-14",
@@ -615,9 +577,9 @@
    "judul": "Indonesia Incar Piala Dunia Futsal 2028⁉️Farazandi: Peluang Lolos Ada, Persiapan Harus dari Sekarang"
   },
   "yt:8GZaVO6oX1Q": {
-   "t": "2026-12-05",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Bahan merupakan episode Podcast Kasisolusi tentang perjalanan hidup, reframing, overthinking, procrastination, mental...",
+   "t": "2026-12-20",
+   "hasil": "terbit",
+   "slug": "bisnis-collapse-kata-sunil-tolani-coba-reframing-masalah",
    "judul": "Penyesalan Terbesar Anak: Baru Mengerti Pesan Terakhir Ayah Saat Sudah Tiada"
   },
   "yt:AYF9AoMDirI": {
@@ -1152,6 +1114,10 @@
    "t": "2026-11-19",
    "slug": "kokopit-balikpapan-tembus-taiwan-ekspor-perdana-rp138-juta"
   },
+  "8b44ea115c11e33e89604646eab7c6f67be1f641ce7f010c608d5d1673664674": {
+   "t": "2026-12-20",
+   "slug": "cerita-sehari-hari-bisa-jadi-aset-digital-kata-wamen-ekraf"
+  },
   "8c3ae8fd00f5d5498e4ab4fdb11f34795e09d7b939b1f9c9437e9b5f11d8c738": {
    "t": "2026-11-19",
    "slug": "konten-receh-bisa-jadi-aset-ini-kata-leonico-bintangkuri"
@@ -1359,6 +1325,10 @@
   "c7e1c085e9411cde7ba4cabe062c3c96f719456a5b19fad3961290eccecdd654": {
    "t": "2026-11-21",
    "slug": "pelaku-ekraf-bali-dapat-tujuh-program-di-creative-hub-jimbaran"
+  },
+  "c808f638d58705c0f016fd697d09c03b6ddb8e20c6aa410ee40f9c6456d4bc89": {
+   "t": "2026-12-20",
+   "slug": "bisnis-collapse-kata-sunil-tolani-coba-reframing-masalah"
   },
   "ca2786ccc5088084e5bd6a4603d0bc6e99d4d0e4fc97210e6b5595bcc07e2af5": {
    "t": "2026-11-26",
