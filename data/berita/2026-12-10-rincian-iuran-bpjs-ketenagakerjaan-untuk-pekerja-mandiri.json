@@ -1,7 +1,7 @@
 {
   "slug": "rincian-iuran-bpjs-ketenagakerjaan-untuk-pekerja-mandiri",
-  "title": "Rincian Iuran BPJS Ketenagakerjaan untuk Pekerja Mandiri",
-  "dek": "Iuran BPJS Ketenagakerjaan bagi pekerja mandiri berbeda-beda, tergantung program yang diikuti dan dasar penghasilan. Berikut rincian JKK, JKM, dan JHT beserta simulasinya.",
+  "title": "Iuran BPJS Ketenagakerjaan Mandiri (BPU): Rincian per Bulan",
+  "dek": "Iuran BPJS Ketenagakerjaan mandiri mulai Rp16.800 per bulan, atau Rp36.800 dengan JHT. Ini rincian per penghasilan dan aturan potongan 50 persen.",
   "kanal": "bisnis",
   "date": "2026-12-10",
   "dibuat": "2026-12-10T21:32:39+07:00",
@@ -12,78 +12,110 @@
   "imgAlt": "Ilustrasi pelaku usaha mandiri menyiapkan pembayaran iuran bulanan",
   "foto": "Ilustrasi AI",
   "takeaways": [
-    "Iuran peserta BPU ditentukan oleh program yang diikuti, dengan JKK dipotong 1 persen dan JHT 2 persen dari penghasilan.",
-    "Iuran Jaminan Kematian hanya sekitar Rp 6.800, lebih murah dibandingkan program jaminan lainnya.",
-    "Mengambil JKK, JKM, dan JHT sekaligus dengan upah minimum Rp 1.000.000 membuat total iuran bulanan Rp 36.800."
+    "Iuran terendah pekerja mandiri Rp16.800 per bulan untuk JKK dan JKM, atau Rp36.800 per bulan dengan JHT.",
+    "JKK dan JKM dipotong 50 persen sampai iuran Desember 2026. Khusus pekerja transportasi, potongannya sampai Maret 2027.",
+    "Pekerja mandiri wajib ikut JKK dan JKM. Pemilik usaha yang punya pekerja wajib ikut JHT juga."
   ],
   "body": [
     {
       "type": "p",
-      "text": "Pelaku usaha yang bekerja mandiri atau masuk kategori Bukan Penerima Upah (BPU) tetap wajib membayar iuran BPJS Ketenagakerjaan setiap bulan. Menurut laman resmi BPJS Ketenagakerjaan yang terbit 26 Maret 2026, besaran iuran peserta BPU tidak selalu sama. Nominalnya ditentukan oleh jenis program perlindungan yang diikuti dan kategori kepesertaan masing-masing."
+      "text": "Iuran BPJS Ketenagakerjaan untuk pekerja mandiri mulai Rp16.800 per bulan. Jumlah itu untuk dua program wajib, yaitu Jaminan Kecelakaan Kerja (JKK) dan Jaminan Kematian (JKM). Kalau ditambah Jaminan Hari Tua (JHT), iurannya mulai Rp36.800 per bulan."
     },
     {
       "type": "p",
-      "text": "Kewajiban membayar iuran itu berlaku bagi seluruh peserta. Mulai dari Penerima Upah (PU), Bukan Penerima Upah (BPU), Pekerja Migran Indonesia (PMI), sampai pekerja sektor Jasa Konstruksi (Jakon). Setiap program juga punya ketentuan iuran sendiri, baik dari sisi persentase maupun manfaat yang diterima peserta."
+      "text": "Angka itu tarif normal. Sampai iuran Desember 2026, JKK dan JKM dipotong 50 persen, sehingga iuran terendah untuk dua program itu menjadi Rp8.400 per bulan. Khusus pekerja transportasi, seperti pengemudi ojek online dan kurir, potongannya berlaku sampai Maret 2027."
+    },
+    {
+      "type": "p",
+      "text": "BPJS Ketenagakerjaan, yang dulu bernama Jamsostek, menyebut pekerja mandiri sebagai peserta Bukan Penerima Upah (BPU). Contohnya pedagang, penjahit rumahan, petani, kreator konten, dan pengemudi ojek online. BPU berbeda dari Pekerja Migran Indonesia (PMI), yaitu orang Indonesia yang akan, sedang, atau sudah bekerja di luar negeri. Iuran PMI punya tarif sendiri."
     },
     {
       "type": "h2",
-      "text": "1. Iuran JKK untuk peserta BPU"
+      "text": "Rincian iuran BPU per bulan"
     },
     {
       "type": "p",
-      "text": "Program Jaminan Kecelakaan Kerja (JKK) untuk peserta BPU biasanya memotong 1 persen dari penghasilan peserta. Namun, dasar penghasilan yang dipakai tidak selalu sama dengan penghasilan asli yang diterima."
+      "text": "Iuran JKK dihitung 1 persen dan JHT 2 persen dari dasar penghasilan. Iuran jaminan kematian (JKM) sama untuk semua peserta, yaitu Rp6.800 per bulan."
     },
     {
       "type": "p",
-      "text": "Peserta dengan penghasilan sampai dengan Rp 1.099.000 memakai dasar penghasilan Rp 1.000.000. Iuran yang perlu dibayar Rp 10.000. Peserta berpenghasilan Rp 1.100.000-1.299.000 memakai dasar Rp 1.200.000, dengan iuran Rp 12.000."
+      "text": "Dasar penghasilan ditetapkan pemerintah dalam tabel, jadi bisa sedikit berbeda dari penghasilan asli Anda. Berikut tarif normal untuk beberapa rentang penghasilan. Totalnya kami jumlahkan dari tabel resmi."
     },
     {
       "type": "p",
-      "text": "Peserta berpenghasilan Rp 1.300.000-1.499.000 memakai dasar Rp 1.400.000, dengan iuran Rp 14.000. Peserta berpenghasilan Rp 1.500.000-1.699.000 memakai dasar Rp 1.600.000, dengan iuran Rp 16.000. Peserta berpenghasilan Rp 1.700.000-1.899.000 memakai dasar Rp 1.800.000, dengan iuran Rp 18.000."
+      "text": "Penghasilan sampai Rp1.099.000: JKK Rp10.000, JKM Rp6.800, dan JHT Rp20.000. Totalnya Rp36.800, atau Rp16.800 tanpa JHT."
     },
     {
       "type": "p",
-      "text": "Laman resmi BPJS Ketenagakerjaan menyebut bahwa iuran JKK akan mengikuti besaran penghasilan peserta."
+      "text": "Penghasilan Rp1.900.000 sampai Rp2.099.000: JKK Rp20.000, JKM Rp6.800, dan JHT Rp40.000. Totalnya Rp66.800, atau Rp26.800 tanpa JHT."
     },
     {
-      "type": "quote",
-      "text": "Semakin besar penghasilan, iurannya akan bertambah, menyesuaikan penghasilan yang didapat."
+      "type": "p",
+      "text": "Penghasilan Rp2.700.000 sampai Rp3.199.000: JKK Rp29.500, JKM Rp6.800, dan JHT Rp59.000. Totalnya Rp95.300, atau Rp36.300 tanpa JHT."
+    },
+    {
+      "type": "p",
+      "text": "Penghasilan Rp3.700.000 sampai Rp4.199.000: JKK Rp39.500, JKM Rp6.800, dan JHT Rp79.000. Totalnya Rp125.300, atau Rp46.300 tanpa JHT."
+    },
+    {
+      "type": "p",
+      "text": "Penghasilan Rp4.700.000 sampai Rp5.199.000: JKK Rp49.500, JKM Rp6.800, dan JHT Rp99.000. Totalnya Rp155.300, atau Rp56.300 tanpa JHT."
+    },
+    {
+      "type": "p",
+      "text": "Penghasilan Rp9.200.000 sampai Rp10.199.000: JKK Rp97.000, JKM Rp6.800, dan JHT Rp194.000. Totalnya Rp297.800, atau Rp103.800 tanpa JHT."
+    },
+    {
+      "type": "p",
+      "text": "Penghasilan Rp20.200.000 ke atas: JKK Rp207.000, JKM Rp6.800, dan JHT Rp414.000. Totalnya Rp627.800, atau Rp213.800 tanpa JHT. Di atas angka itu, iurannya tidak naik lagi."
+    },
+    {
+      "type": "p",
+      "text": "Untuk rentang di antaranya, perkiraan iuran tiga program adalah 3 persen dari penghasilan ditambah Rp6.800."
     },
     {
       "type": "h2",
-      "text": "2. Iuran JKM"
+      "text": "Potongan iuran 50 persen berlaku sampai kapan?"
     },
     {
       "type": "p",
-      "text": "Berbeda dengan JKK, besaran iuran Jaminan Kematian (JKM) disebut lebih murah dibandingkan program jaminan lainnya. Menurut laman resmi BPJS Ketenagakerjaan, iuran JKM hanya sekitar Rp 6.800. Harganya dinilai lebih terjangkau dengan perlindungan yang lengkap."
+      "text": "Potongan ini diatur dalam Peraturan Pemerintah Nomor 50 Tahun 2025. Yang dipotong hanya JKK dan JKM, sedangkan JHT tetap dibayar penuh. Manfaat yang diterima peserta tidak berkurang."
+    },
+    {
+      "type": "p",
+      "text": "Untuk pekerja transportasi, seperti pengemudi ojek online, sopir, dan kurir, potongan berlaku untuk iuran Januari 2026 sampai Maret 2027. Untuk pekerja mandiri di bidang lain, potongan berlaku untuk iuran April sampai Desember 2026. Peserta yang iurannya dibayar pemerintah lewat APBN atau APBD tidak mendapat potongan."
+    },
+    {
+      "type": "p",
+      "text": "Contohnya, kurir berpenghasilan Rp3.000.000 membayar JKK Rp14.750, JKM Rp3.400, dan JHT Rp59.000. Totalnya Rp77.150 per bulan, lebih ringan dari tarif normal Rp95.300."
+    },
+    {
+      "type": "p",
+      "text": "Sampai 21 Desember 2026, kami belum menemukan aturan resmi yang memperpanjang potongan ini. Kalau Anda bekerja di luar bidang transportasi, siapkan tarif normal mulai iuran Januari 2027."
     },
     {
       "type": "h2",
-      "text": "3. Iuran JHT"
+      "text": "Program mana yang wajib diikuti?"
     },
     {
       "type": "p",
-      "text": "Untuk Jaminan Hari Tua (JHT), iuran yang dipotong biasanya 2 persen dari penghasilan peserta. Dasar penghasilan yang dipakai mengikuti pola yang sama seperti JKK."
-    },
-    {
-      "type": "p",
-      "text": "Peserta dengan penghasilan sampai dengan Rp 1.099.000 memakai dasar Rp 1.000.000, dengan iuran Rp 20.000. Peserta berpenghasilan Rp 1.100.000-1.299.000 memakai dasar Rp 1.200.000, dengan iuran Rp 24.000."
-    },
-    {
-      "type": "p",
-      "text": "Peserta berpenghasilan Rp 1.300.000-1.499.000 memakai dasar Rp 1.400.000, dengan iuran Rp 28.000. Peserta berpenghasilan Rp 1.500.000-1.699.000 memakai dasar Rp 1.600.000, dengan iuran Rp 32.000. Peserta berpenghasilan Rp 1.700.000-1.899.000 memakai dasar Rp 1.800.000, dengan iuran Rp 36.000."
+      "text": "Pekerja mandiri wajib ikut JKK dan JKM, sedangkan JHT boleh dipilih sendiri. Aturannya berbeda untuk pemilik usaha yang punya pekerja. Mereka wajib ikut tiga program, yaitu JKK, JKM, dan JHT."
     },
     {
       "type": "h2",
-      "text": "4. Simulasi iuran bulanan tiga program"
+      "text": "Cara daftar dan membayar iuran BPU"
     },
     {
       "type": "p",
-      "text": "Laman resmi itu juga memberi simulasi bagi peserta yang mengambil tiga program sekaligus, yaitu JKK, JKM, dan JHT, dengan upah minimum Rp 1.000.000. Iuran JHT sekitar Rp 20.000, JKK Rp 10.000, dan JKM sekitar Rp 6.800. Total iurannya Rp 36.800."
+      "text": "Syaratnya punya KTP, belum berusia 65 tahun, dan punya usaha atau pekerjaan. Siapkan juga alamat email. Setelah itu, buka situs BPJS Ketenagakerjaan, pilih \"Pendaftaran Peserta\", lalu pilih \"Bukan Penerima Upah\". Anda juga bisa mendaftar di kantor cabang atau lewat agen Perisai."
     },
     {
       "type": "p",
-      "text": "Untuk tiga bulan pertama, biasanya ada pembayaran di muka. Total keseluruhan yang perlu dibayarkan menjadi Rp 110.000."
+      "text": "Iuran dibayar paling lambat tanggal 15 setiap bulan. Kalau tidak mau repot setiap bulan, Anda bisa membayar di muka untuk 2, 3, 6, atau 12 bulan."
+    },
+    {
+      "type": "p",
+      "text": "Jangan menunggak lebih dari tiga bulan berturut-turut, karena hak atas manfaat JKK dan JKM akan hilang. Untuk peserta baru, santunan JKM penuh baru bisa diberikan setelah iuran dibayar tiga bulan berturut-turut."
     },
     {
       "type": "h2",
@@ -91,19 +123,39 @@
     },
     {
       "type": "p",
-      "text": "Pelaku usaha yang ingin ikut sebagai peserta BPU bisa menyiapkan data diri dan keterangan penghasilan yang akan dipakai sebagai dasar iuran. Pendaftaran dapat dilakukan lewat website resmi BPJS Ketenagakerjaan."
+      "text": "Kalau Anda punya karyawan, daftarkan mereka sebagai peserta Penerima Upah (PU), bukan BPU. Iuran PU dihitung dari upah, dan perusahaan ikut menanggungnya."
     },
     {
       "type": "p",
-      "text": "Karena besaran iuran dan dasar penghasilan bisa berubah, sebaiknya cek ketentuan terbaru di laman resmi BPJS Ketenagakerjaan sebelum membayar. Pastikan juga program perlindungan yang dipilih sesuai dengan kebutuhan usaha."
+      "text": "Untuk iuran Anda sendiri, pakai rata-rata penghasilan per bulan sebagai patokan. Tarif bisa berubah, jadi cek ketentuan terbaru di situs resmi BPJS Ketenagakerjaan atau telepon layanan 175 sebelum membayar."
+    },
+    {
+      "type": "p",
+      "text": "Artikel ini terbit pada 10 Desember 2026 dan diperbarui pada 22 Desember 2026."
     }
   ],
   "sumber": [
     {
       "label": "BPJS Ketenagakerjaan (bpjsketenagakerjaan.go.id): Besaran Iuran BPJS Ketenagakerjaan bagi Pekerja Mandiri",
       "url": "https://www.bpjsketenagakerjaan.go.id/artikel/18963/artikel-besaran-iuran-bpjs-ketenagakerjaan-untuk-peserta-bukan-penerima-upah-bpu.bpjs"
+    },
+    {
+      "label": "BPJS Ketenagakerjaan (bpjsketenagakerjaan.go.id): Peserta Bukan Penerima Upah",
+      "url": "https://www.bpjsketenagakerjaan.go.id/bukan-penerima-upah.html"
+    },
+    {
+      "label": "BPJS Ketenagakerjaan (bpjsketenagakerjaan.go.id): Tanya Jawab Layanan",
+      "url": "https://www.bpjsketenagakerjaan.go.id/search.html"
+    },
+    {
+      "label": "Peraturan.go.id: Peraturan Pemerintah Nomor 50 Tahun 2025 tentang potongan iuran JKK dan JKM (PDF)",
+      "url": "https://www.peraturan.go.id/files/pp-no-50-tahun-2025.pdf"
+    },
+    {
+      "label": "Peraturan.go.id: Peraturan Pemerintah Nomor 44 Tahun 2015, tabel iuran JKK dan JKM (PDF)",
+      "url": "https://www.peraturan.go.id/files/pp44-2015bt.pdf"
     }
   ],
-  "penulis": "deepseek/deepseek-v4.1-flash",
+  "penulis": "anthropic/claude-opus-5-5",
   "ilustrasi": "openai:gpt-image-2.6-flare"
 }

@@ -1,7 +1,7 @@
 {
   "slug": "kecelakaan-kerja-kenali-plkk-bpjs-ketenagakerjaan-dan-cara-aksesnya",
-  "title": "Kecelakaan Kerja? Kenali PLKK BPJS Ketenagakerjaan dan Cara Aksesnya",
-  "dek": "Peserta BPJS Ketenagakerjaan bisa mendapat perawatan langsung di rumah sakit saat kecelakaan kerja. Fasilitas itu bernama PLKK dan tersedia di banyak fasilitas kesehatan.",
+  "title": "Apa Itu PLKK BPJS Ketenagakerjaan? Arti dan Cara Memakainya",
+  "dek": "PLKK adalah Pusat Layanan Kecelakaan Kerja, yaitu fasilitas kesehatan mitra BPJS Ketenagakerjaan. Ini cara memakai dan mencari PLKK terdekat.",
   "kanal": "bisnis",
   "date": "2026-12-10",
   "dibuat": "2026-12-10T06:29:28+07:00",
@@ -12,62 +12,82 @@
   "imgAlt": "Ilustrasi ruang gawat darurat di fasilitas kesehatan mitra layanan kecelakaan kerja",
   "foto": "Ilustrasi AI",
   "takeaways": [
-    "PLKK adalah fasilitas kesehatan mitra BPJS Ketenagakerjaan untuk melayani Jaminan Kecelakaan Kerja, baik saat bekerja maupun saat perjalanan pulang dan pergi kerja.",
-    "Peserta cukup dibawa ke IGD PLKK dan menyerahkan kartu fisik atau kartu elektronik BPJS Ketenagakerjaan untuk pendaftaran.",
-    "Daftar fasilitas kesehatan PLKK bisa dicek lewat aplikasi JMO pada menu Mitra Layanan sesuai provinsi dan kota atau kabupaten."
+    "PLKK adalah Pusat Layanan Kecelakaan Kerja, yaitu fasilitas kesehatan yang bekerja sama dengan BPJS Ketenagakerjaan.",
+    "Peserta cukup dibawa ke IGD PLKK dan menunjukkan kartu peserta atau KTP, tanpa membayar dulu.",
+    "Kecelakaan kerja wajib dilaporkan paling lambat 2 x 24 jam. Yang melapor adalah perusahaan, atau peserta dan keluarganya untuk pekerja mandiri."
   ],
   "body": [
     {
       "type": "p",
-      "text": "Banyak peserta BPJS Ketenagakerjaan sudah mengenal manfaat jaminan sosial berupa uang tunai, misalnya saat memasuki usia pensiun, kehilangan pekerjaan, mengalami kecelakaan, atau meninggal dunia. Namun ada manfaat lain yang jarang disorot, yaitu perawatan langsung di rumah sakit saat peserta mengalami kecelakaan yang berkaitan dengan kerja. Menurut laman resmi BPJS Ketenagakerjaan yang terbit 2 Desember 2025, fasilitas itu bernama Pusat Layanan Kecelakaan Kerja atau PLKK."
+      "text": "PLKK adalah singkatan dari Pusat Layanan Kecelakaan Kerja, yaitu rumah sakit, puskesmas, klinik, dan fasilitas kesehatan lain yang bekerja sama dengan BPJS Ketenagakerjaan. Peserta aktif yang mengalami kecelakaan kerja bisa dirawat di sana tanpa membayar dulu, karena biayanya dibayar langsung oleh BPJS Ketenagakerjaan."
     },
     {
       "type": "h2",
-      "text": "1. Kenali apa itu PLKK dan manfaatnya"
+      "text": "Siapa yang bisa dirawat di PLKK?"
     },
     {
       "type": "p",
-      "text": "PLKK adalah fasilitas kesehatan yang telah bekerja sama dengan BPJS Ketenagakerjaan untuk memberikan pelayanan Jaminan Kecelakaan Kerja (JKK) saat peserta mengalami kecelakaan, baik saat bekerja maupun saat perjalanan pulang dan pergi kerja."
+      "text": "PLKK melayani peserta aktif program Jaminan Kecelakaan Kerja (JKK), baik karyawan maupun pekerja mandiri. Yang dijamin bukan hanya kecelakaan di tempat kerja, tetapi juga kecelakaan di jalan saat berangkat dan pulang kerja, serta penyakit akibat kerja."
     },
     {
       "type": "p",
-      "text": "Menurut laman itu, kecelakaan tidak termasuk ke dalam perlindungan BPJS Kesehatan. Karena itu BPJS Ketenagakerjaan menyediakan PLKK supaya peserta lebih mudah mendapatkan pelayanan kesehatan saat musibah tersebut terjadi."
+      "text": "Perawatan diberikan sesuai kebutuhan medis sampai peserta siap bekerja lagi. Kalau perlu rawat inap, kelasnya setara kelas 1 di rumah sakit pemerintah."
     },
     {
       "type": "p",
-      "text": "Ada beberapa manfaat fasilitas PLKK. Pertama, memudahkan peserta mendapatkan penanganan cepat saat terjadi kecelakaan. Kedua, memberikan peserta perawatan yang dibutuhkan sejak masuk IGD hingga siap bekerja kembali. Ketiga, jika dibutuhkan, peserta juga berhak mendapatkan pelatihan dari Balai Latihan Kerja (BLK) yang telah terdaftar dalam PLKK."
+      "text": "Sampaikan sejak awal kepada petugas rumah sakit bahwa cedera itu terjadi karena pekerjaan. BPJS Kesehatan tidak menanggung kecelakaan kerja yang sudah dijamin program JKK."
     },
     {
       "type": "h2",
-      "text": "2. Cara memanfaatkan fasilitas PLKK"
+      "text": "Cara memakai PLKK saat kecelakaan kerja"
     },
     {
       "type": "p",
-      "text": "Menurut laman resmi itu, langkahnya tergolong mudah. Peserta yang mengalami kecelakaan dibawa ke IGD PLKK, lalu serahkan kartu fisik atau kartu elektronik BPJS Ketenagakerjaan untuk dilakukan pendaftaran."
+      "text": "1. Bawa korban ke instalasi gawat darurat (IGD) PLKK terdekat."
     },
     {
       "type": "p",
-      "text": "Bagi peserta BPJS Ketenagakerjaan Penerima Upah (PU), proses pelaporan ke pihak BPJS Ketenagakerjaan bisa dilakukan oleh HRD perusahaan. Bagi peserta Bukan Penerima Upah (BPU), proses pelaporan bisa dibantu pihak keluarga jika kondisi peserta tidak memungkinkan untuk melaporkan sendiri."
+      "text": "2. Tunjukkan kartu peserta BPJS Ketenagakerjaan, baik kartu fisik maupun kartu digital. Kalau kartunya tidak terbawa, tunjukkan KTP."
     },
     {
       "type": "p",
-      "text": "Pihak BPJS Ketenagakerjaan kemudian memproses laporan kecelakaan yang terjadi untuk memberikan layanan kesehatan yang sesuai dengan kondisi peserta. Jaminan sosial untuk JKK pada PLKK tidak hanya terbatas hingga peserta dinyatakan sembuh, melainkan sampai peserta kembali siap untuk bekerja."
+      "text": "3. Laporkan kecelakaan itu ke BPJS Ketenagakerjaan dan dinas tenaga kerja setempat paling lambat 2 x 24 jam setelah kejadian. Untuk karyawan, perusahaan yang wajib melapor. Untuk pekerja mandiri, peserta atau keluarganya yang melapor."
+    },
+    {
+      "type": "p",
+      "text": "4. Lengkapi dokumennya. Perusahaan menyiapkan formulir laporan tahap I, fotokopi KTP dan kartu peserta, absensi saat kejadian, serta kronologi kecelakaan."
+    },
+    {
+      "type": "p",
+      "text": "Perusahaan bisa melapor lewat SIPP Online atau datang langsung ke kantor cabang. Kalau terlambat, biaya JKK menjadi tanggungan perusahaan dulu. Penggantiannya baru bisa diminta setelah laporan disampaikan."
     },
     {
       "type": "h2",
-      "text": "3. Cara mengecek daftar PLKK"
+      "text": "Cara mencari PLKK terdekat"
     },
     {
       "type": "p",
-      "text": "Fasilitas kesehatan yang terdaftar sebagai PLKK tidak hanya terbatas pada rumah sakit, melainkan juga puskesmas, klinik dokter bersama, dan Balai Latihan Kerja. Menurut laman itu, hingga saat ini sudah terdapat ratusan rumah sakit dan ribuan puskesmas yang terdaftar sebagai PLKK di berbagai wilayah Indonesia. Jumlah tersebut akan terus bertambah."
+      "text": "Buka aplikasi JMO, pilih menu \"Mitra Layanan\", lalu pilih provinsi dan kota atau kabupaten. Klik \"Terapkan\" untuk melihat daftar PLKK di daerah itu."
     },
     {
       "type": "p",
-      "text": "Untuk mengetahui daftar fasilitas kesehatan yang telah menjadi PLKK, buka aplikasi JMO pada ponsel. Pilih menu Mitra Layanan, lalu pilih lokasi provinsi dari PLKK yang akan dicari. Setelah itu pilih lokasi kota atau kabupaten, kemudian klik tombol Terapkan. Aplikasi akan menampilkan seluruh daftar fasilitas layanan yang terdaftar sebagai PLKK di lokasi yang dipilih."
+      "text": "Kalau tidak ada PLKK di lokasi kejadian, korban bisa dibawa ke fasilitas kesehatan lain yang terdekat. Biayanya dibayar dulu oleh perusahaan, atau oleh peserta sendiri kalau ia pekerja mandiri, lalu dimintakan penggantian ke BPJS Ketenagakerjaan. Simpan semua kuitansinya. Penggantiannya dibatasi sampai standar PLKK tertinggi di daerah itu, dan selisihnya ditanggung perusahaan atau peserta."
+    },
+    {
+      "type": "h2",
+      "text": "Kecelakaan lalu lintas saat berangkat atau pulang kerja"
     },
     {
       "type": "p",
-      "text": "Fasilitas ini berlaku untuk semua peserta BPJS Ketenagakerjaan yang terdaftar dalam perlindungan JKK, baik peserta PU maupun peserta BPU."
+      "text": "Kalau korban mengalami kecelakaan lalu lintas, laporkan juga ke polisi. PT Jasa Raharja menjadi penjamin pertama sesuai kerja samanya dengan BPJS Ketenagakerjaan. Laporan polisi dibutuhkan supaya jaminan itu bisa keluar."
+    },
+    {
+      "type": "h2",
+      "text": "Apa itu e-PLKK 2.0?"
+    },
+    {
+      "type": "p",
+      "text": "e-PLKK 2.0 adalah aplikasi untuk petugas PLKK. Petugas memakainya untuk mengecek status peserta dan mengurus administrasi perawatan. Peserta tidak perlu membuka aplikasi ini, cukup menunjukkan kartu peserta atau KTP."
     },
     {
       "type": "h2",
@@ -75,23 +95,43 @@
     },
     {
       "type": "p",
-      "text": "Bagi pemilik usaha, langkah pertama adalah memastikan pekerja sudah terdaftar dalam perlindungan JKK. Simpan kartu peserta, baik fisik maupun elektronik, supaya bisa ditunjukkan saat pendaftaran di IGD PLKK. Catat juga fasilitas kesehatan PLKK yang paling dekat dengan lokasi usaha dan tempat tinggal pekerja."
+      "text": "Catat alamat dan nomor telepon PLKK terdekat dari tempat usaha, lalu tempel di tempat yang mudah dilihat pekerja. Tunjuk juga satu orang yang bertugas melapor supaya batas 2 x 24 jam tidak terlewat."
     },
     {
       "type": "p",
-      "text": "Saat terjadi kecelakaan, segera bawa pekerja ke IGD PLKK terdekat dan serahkan kartu peserta untuk pendaftaran. Untuk peserta PU, koordinasikan pelaporan dengan bagian kepegawaian perusahaan. Untuk peserta BPU, siapkan bantuan keluarga agar pelaporan tetap berjalan."
+      "text": "Pastikan iuran tidak menunggak. Perusahaan yang menunggak lebih dari tiga bulan berturut-turut harus menanggung dulu biaya JKK pekerjanya. Penggantiannya baru bisa diminta setelah tunggakan dan denda dilunasi."
     },
     {
       "type": "p",
-      "text": "Karena daftar fasilitas kesehatan dan ketentuan layanan bisa berubah, sebaiknya cek informasi terbaru di laman resmi BPJS Ketenagakerjaan sebelum mengambil keputusan."
+      "text": "Daftar PLKK dan aturannya bisa berubah. Cek informasi terbaru di aplikasi JMO atau situs resmi BPJS Ketenagakerjaan, atau telepon layanan 175."
+    },
+    {
+      "type": "p",
+      "text": "Artikel ini terbit pada 10 Desember 2026 dan diperbarui pada 22 Desember 2026."
     }
   ],
   "sumber": [
     {
       "label": "BPJS Ketenagakerjaan (bpjsketenagakerjaan.go.id): Berobat di PLKK Saat Mengalami Kecelakaan Kerja",
       "url": "https://www.bpjsketenagakerjaan.go.id/artikel/18903/artikel-yuk,-kenalan-dengan-plkk-bpjs-ketenagakerjaan!.bpjs"
+    },
+    {
+      "label": "BPJS Ketenagakerjaan (bpjsketenagakerjaan.go.id): Tanya Jawab Layanan",
+      "url": "https://www.bpjsketenagakerjaan.go.id/search.html"
+    },
+    {
+      "label": "Peraturan.go.id: Peraturan Menteri Ketenagakerjaan Nomor 1 Tahun 2025 (PDF)",
+      "url": "https://peraturan.go.id/files/permenaker-no-1-tahun-2025.pdf"
+    },
+    {
+      "label": "Peraturan.go.id: Peraturan Pemerintah Nomor 44 Tahun 2015 tentang JKK dan JKM (PDF)",
+      "url": "https://www.peraturan.go.id/files/pp44-2015bt.pdf"
+    },
+    {
+      "label": "Peraturan.go.id: Peraturan Presiden Nomor 59 Tahun 2024 tentang Jaminan Kesehatan, Pasal 52 (PDF)",
+      "url": "https://peraturan.go.id/files/perpres-no-59-tahun-2024.pdf"
     }
   ],
-  "penulis": "deepseek/deepseek-v4.1-flash",
+  "penulis": "anthropic/claude-opus-5-5",
   "ilustrasi": "openai:gpt-image-2.6-flare"
 }

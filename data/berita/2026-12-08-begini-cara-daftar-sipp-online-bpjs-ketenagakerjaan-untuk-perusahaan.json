@@ -1,7 +1,7 @@
 {
   "slug": "begini-cara-daftar-sipp-online-bpjs-ketenagakerjaan-untuk-perusahaan",
-  "title": "Begini Cara Daftar SIPP Online BPJS Ketenagakerjaan untuk Perusahaan",
-  "dek": "BPJS Ketenagakerjaan menyediakan SIPP Online untuk mempermudah perusahaan mengelola administrasi, melaporkan data tenaga kerja, dan memenuhi kewajiban iuran. Berikut manfaat dan cara mendaftarnya.",
+  "title": "SIPP Online BPJS Ketenagakerjaan: Cara Daftar dan Login",
+  "dek": "SIPP Online adalah situs pelaporan BPJS Ketenagakerjaan untuk perusahaan. Ini alamat resmi, cara daftar, cara login, dan solusi lupa password.",
   "kanal": "bisnis",
   "date": "2026-12-08",
   "dibuat": "2026-12-08T15:16:46+07:00",
@@ -12,94 +12,106 @@
   "imgAlt": "Ilustrasi meja kerja rapi dengan tanaman hijau dan kursi kayu di dekat jendela",
   "foto": "Ilustrasi AI",
   "takeaways": [
-    "SIPP Online adalah platform resmi BPJS Ketenagakerjaan untuk mempermudah pengelolaan administrasi perusahaan, termasuk pelaporan data tenaga kerja dan pembayaran iuran.",
-    "Manfaat SIPP Online mencakup akses informasi yang mudah, pendaftaran yang lebih praktis, dan pembaruan data pekerja yang lebih mudah.",
-    "Pendaftaran SIPP Online memerlukan NPP, data perusahaan, data user login, data user KPJ, verifikasi OTP, dan aktivasi lewat email."
+    "Alamat resmi SIPP Online adalah sipp.bpjsketenagakerjaan.go.id. Layanan ini untuk pengurus perusahaan, bukan untuk pekerja.",
+    "Sebelum mendaftar, siapkan NPP, email aktif, nomor ponsel, dan nomor KPJ pengurus perusahaan.",
+    "Kalau lupa password, klik \"Lupa Password?\" di halaman depan SIPP. Kalau gagal, hubungi petugas pembina di kantor cabang atau layanan 175."
   ],
   "body": [
     {
       "type": "p",
-      "text": "BPJS Ketenagakerjaan menyediakan SIPP Online, platform resmi yang dikembangkan untuk mempermudah pengelolaan administrasi bagi perusahaan. Menurut laman resmi BPJS Ketenagakerjaan yang terbit 26 November 2025, sistem ini membantu mempercepat layanan pelaporan data tenaga kerja dan memudahkan perusahaan memenuhi kewajiban pembayaran iuran."
+      "text": "SIPP Online adalah situs BPJS Ketenagakerjaan tempat perusahaan melaporkan data pekerja, upah, dan iuran setiap bulan. Alamat resminya sipp.bpjsketenagakerjaan.go.id. Perusahaan yang belum punya akun bisa mendaftar di situs itu dengan Nomor Pendaftaran Perusahaan (NPP)."
     },
     {
       "type": "h2",
-      "text": "Apa itu SIPP Online"
+      "text": "Apa itu SIPP Online BPJS Ketenagakerjaan?"
     },
     {
       "type": "p",
-      "text": "SIPP Online adalah platform resmi BPJS Ketenagakerjaan. Fungsinya untuk mempermudah proses pengelolaan administrasi perusahaan. Sistem ini juga membantu perusahaan melaporkan data tenaga kerja dan memenuhi kewajiban pembayaran iuran dengan lebih praktis. Bagi peserta, platform ini memberi informasi yang lebih transparan mengenai hak dan kewajiban sebagai pekerja."
+      "text": "SIPP adalah singkatan dari Sistem Informasi Pelaporan Peserta. Di sebagian halaman resmi, namanya ditulis Sistem Informasi Pelaporan Perusahaan. Keduanya merujuk ke layanan yang sama."
+    },
+    {
+      "type": "p",
+      "text": "Lewat SIPP, perusahaan bisa menambah pekerja baru, menonaktifkan pekerja yang keluar, memperbarui upah, memantau iuran, dan melaporkan kecelakaan kerja. Kode untuk membayar iuran juga terbentuk otomatis setelah data pekerja selesai diperbarui."
+    },
+    {
+      "type": "p",
+      "text": "SIPP dipakai oleh pengurus perusahaan, bukan oleh pekerja. Pekerja yang ingin mengecek saldo Jaminan Hari Tua (JHT) bisa memakai aplikasi JMO."
     },
     {
       "type": "h2",
-      "text": "1. Akses informasi lebih mudah"
+      "text": "Alamat resmi SIPP Online"
     },
     {
       "type": "p",
-      "text": "SIPP Online memberikan kemudahan dalam mengakses informasi mengenai BPJS Ketenagakerjaan. Dengan menggunakan perangkat elektronik dan koneksi internet, pengguna bisa langsung mengecek riwayat transaksi, memeriksa saldo, mengajukan klaim, dan melakukan hal lainnya."
+      "text": "Alamat yang benar adalah sipp.bpjsketenagakerjaan.go.id. Jadi, cukup ketik sipp di depannya, bukan sipponline. Saat kami cek pada 21 Desember 2026, alamat sipponline.bpjsketenagakerjaan.go.id tidak bisa dibuka."
+    },
+    {
+      "type": "p",
+      "text": "Di halaman depan SIPP ada kolom username dan password, tautan \"Lupa Password?\", serta tombol \"Buat Akun Baru\"."
     },
     {
       "type": "h2",
-      "text": "2. Pendaftaran lebih praktis"
+      "text": "Syarat daftar SIPP Online"
     },
     {
       "type": "p",
-      "text": "Proses pendaftaran peserta BPJS Ketenagakerjaan dapat dilakukan dengan mudah melalui SIPP Online. Pengguna cukup mengisi formulir, mengunggah dokumen yang menjadi syarat pendaftaran, lalu melacak status pendaftaran."
+      "text": "Perusahaan harus sudah terdaftar di BPJS Ketenagakerjaan dan punya NPP. Nomor ini tertulis di sertifikat kepesertaan perusahaan. Kalau tidak menemukannya, pengurus yang berwenang bisa bertanya ke kantor cabang tempat perusahaan terdaftar. Perusahaan yang belum punya NPP perlu mendaftar dulu lewat kantor cabang atau situs BPJS Ketenagakerjaan."
+    },
+    {
+      "type": "p",
+      "text": "Siapkan juga email aktif, nomor ponsel, dan nomor kartu peserta BPJS Ketenagakerjaan (KPJ) milik pengurus yang akan memegang akun. Nomor KPJ bisa dilihat di kartu peserta atau aplikasi JMO."
     },
     {
       "type": "h2",
-      "text": "3. Pembaruan data pekerja lebih mudah"
+      "text": "Cara daftar SIPP Online untuk perusahaan"
     },
     {
       "type": "p",
-      "text": "SIPP Online memudahkan pembaruan informasi mengenai pekerja. Apabila ingin memperbarui status pekerjaan, perubahan gaji, dan lainnya, hal itu bisa dilakukan di SIPP Online."
+      "text": "1. Buka sipp.bpjsketenagakerjaan.go.id, lalu klik \"Buat Akun Baru\"."
+    },
+    {
+      "type": "p",
+      "text": "2. Isi NPP yang terdiri dari 8 karakter dan kode divisi 3 angka, misalnya 000. Nama perusahaan muncul otomatis kalau NPP itu terdaftar. Klik \"Next\"."
+    },
+    {
+      "type": "p",
+      "text": "3. Di bagian \"Data User Login\", isi email aktif, lalu tulis password baru dua kali. Password minimal 8 karakter dan harus memuat huruf besar, huruf kecil, angka, serta simbol. Klik \"Next\"."
+    },
+    {
+      "type": "p",
+      "text": "4. Di bagian \"Data User KPJ\", isi nomor KPJ yang terdiri dari 11 karakter, tanggal lahir, dan nomor ponsel pengurus. Nama lengkap muncul otomatis kalau datanya cocok. Klik \"Daftar\"."
+    },
+    {
+      "type": "p",
+      "text": "5. Masukkan kode OTP yang dikirim lewat SMS ke nomor ponsel itu, lalu klik \"Verifikasi\"."
+    },
+    {
+      "type": "p",
+      "text": "6. Buka email dari BPJS Ketenagakerjaan dan klik tautan aktivasi. Setelah itu, akun bisa dipakai untuk login."
     },
     {
       "type": "h2",
-      "text": "4. Membuat akun baru dan mengisi data perusahaan"
+      "text": "Cara login SIPP Online"
     },
     {
       "type": "p",
-      "text": "Setelah membuka SIPP Online, klik tombol untuk membuat akun baru. Isi data perusahaan serta identitas pengguna. Masukkan captcha dan NPP, yaitu Nomor Pendaftaran Perusahaan dan Divisi. Jika NPP telah terdaftar, nama perusahaan akan otomatis keluar dan bisa langsung diklik."
+      "text": "Isi username dan password di halaman depan SIPP. Username adalah email yang dipakai saat mendaftar. Centang persetujuan Kebijakan Privasi, lalu klik \"Login\". Setelah itu, pilih perusahaan yang akan dilaporkan dan klik \"OK\"."
+    },
+    {
+      "type": "p",
+      "text": "Untuk sebagian akun, SIPP meminta kode OTP atau validasi ulang lebih dulu. SIPP juga keluar otomatis kalau tidak dipakai lebih dari 5 menit, jadi selesaikan pengisian data sebelum meninggalkan komputer."
     },
     {
       "type": "h2",
-      "text": "5. Isi data user login"
+      "text": "Lupa password atau tidak menerima email aktivasi"
     },
     {
       "type": "p",
-      "text": "Aplikasi akan menampilkan field Data User Login. Masukkan email, password, dan ulangi password. Lalu, klik tombol Next."
-    },
-    {
-      "type": "h2",
-      "text": "6. Isi data user KPJ"
+      "text": "Klik \"Lupa Password?\" di halaman depan, lalu tulis email akun Anda. BPJS Ketenagakerjaan akan mengirim tautan untuk membuat password baru. Fitur ini hanya bisa dipakai untuk akun yang sudah aktif dan sudah divalidasi ulang."
     },
     {
       "type": "p",
-      "text": "Aplikasi akan menampilkan Data User KPJ. Isi data tersebut yang berisi field tentang nomor peserta, nama lengkap, tanggal lahir, dan nomor handphone. Lalu, klik tombol Daftar."
-    },
-    {
-      "type": "h2",
-      "text": "7. Verifikasi nomor handphone dan OTP"
-    },
-    {
-      "type": "p",
-      "text": "Aplikasi akan menampilkan verifikasi nomor handphone dan mengirimkan One Time Password atau OTP ke nomor handphone yang terdaftar. Apabila OTP yang dimasukkan benar, akan muncul notifikasi berhasil."
-    },
-    {
-      "type": "h2",
-      "text": "8. Aktivasi akun lewat email"
-    },
-    {
-      "type": "p",
-      "text": "Berikutnya, Anda akan menerima email untuk aktivasi akun pada aplikasi SIPP Online. Klik tautan pada email yang didapat, lalu Anda akan dialihkan ke aplikasi SIPP untuk melakukan login sesuai dengan email dan password yang sudah didaftarkan."
-    },
-    {
-      "type": "h2",
-      "text": "9. Login dan pilih perusahaan binaan"
-    },
-    {
-      "type": "p",
-      "text": "Jika sudah berhasil mendaftar, login dengan memasukkan username, password, dan captcha. Kemudian, klik tombol login, pilih perusahaan binaan sebelum masuk ke halaman utama aplikasi SIPP. Klik tombol OK. Jika berhasil masuk, aplikasi akan menampilkan halaman FAQ perubahan SIPP Online."
+      "text": "Kalau cara itu gagal, atau email aktivasi tidak kunjung masuk, hubungi petugas pembina perusahaan Anda di kantor cabang. Di BPJS Ketenagakerjaan, petugas ini disebut AR Pembina. Anda juga bisa menelepon layanan 175."
     },
     {
       "type": "h2",
@@ -107,15 +119,35 @@
     },
     {
       "type": "p",
-      "text": "Sebelum mendaftar SIPP Online, pastikan data perusahaan dan pekerja sudah benar. Siapkan NPP, email aktif, dan nomor handphone aktif yang akan digunakan untuk verifikasi. Ikuti setiap langkah pengisian data dengan teliti supaya proses pendaftaran berjalan lancar. Karena ketentuan dan tampilan layanan bisa berubah, selalu cek informasi terbaru di laman resmi BPJS Ketenagakerjaan sebelum melakukan pendaftaran."
+      "text": "Perbarui data di SIPP setiap kali ada pekerja masuk, pekerja keluar, atau perubahan upah, karena iuran dihitung dari data itu. Iuran dibayar paling lambat tanggal 15 bulan berikutnya. Kalau terlambat, ada denda 2 persen dari iuran untuk setiap bulan keterlambatan."
+    },
+    {
+      "type": "p",
+      "text": "Tampilan dan aturan SIPP bisa berubah. Sebelum mendaftar, cek informasi terbaru di situs resmi BPJS Ketenagakerjaan."
+    },
+    {
+      "type": "p",
+      "text": "Artikel ini terbit pada 8 Desember 2026 dan diperbarui pada 22 Desember 2026."
     }
   ],
   "sumber": [
     {
       "label": "BPJS Ketenagakerjaan (bpjsketenagakerjaan.go.id): SIPP Online untuk Melaporkan Data Perusahaan ke BPJS Ketenagakerjaan",
       "url": "https://www.bpjsketenagakerjaan.go.id/artikel/18900/artikel-mengenal-sipp-online-bpjs-ketenagakerjaan-dan-cara-daftarnya.bpjs"
+    },
+    {
+      "label": "SIPP BPJS Ketenagakerjaan (sipp.bpjsketenagakerjaan.go.id): Halaman Depan dan Login",
+      "url": "https://sipp.bpjsketenagakerjaan.go.id/"
+    },
+    {
+      "label": "SIPP BPJS Ketenagakerjaan (sipp.bpjsketenagakerjaan.go.id): Panduan Pengguna",
+      "url": "https://sipp.bpjsketenagakerjaan.go.id/panduan-pengguna"
+    },
+    {
+      "label": "BPJS Ketenagakerjaan (bpjsketenagakerjaan.go.id): Tanya Jawab Layanan",
+      "url": "https://www.bpjsketenagakerjaan.go.id/search.html"
     }
   ],
-  "penulis": "deepseek/deepseek-v4.1-flash",
+  "penulis": "anthropic/claude-opus-5-5",
   "ilustrasi": "openai:gpt-image-2.6-flare"
 }
