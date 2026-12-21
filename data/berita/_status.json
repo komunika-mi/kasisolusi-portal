@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-06": {
-   "berita": 6,
-   "tips": 1,
-   "evergreen": 3,
-   "biayaUsd": 0.066593
-  },
   "2026-12-07": {
    "berita": 3,
    "tips": 0,
@@ -85,6 +79,12 @@
    "tips": 1,
    "evergreen": 0,
    "biayaUsd": 0.039172
+  },
+  "2026-12-21": {
+   "berita": 1,
+   "tips": 0,
+   "evergreen": 0,
+   "biayaUsd": 0.001488
   }
  },
  "kunci": {
@@ -93,12 +93,6 @@
    "hasil": "terbit",
    "slug": "mau-terima-pembayaran-tanpa-pindai-qr-kenali-qris-tap",
    "judul": "QRIS TAP, Membayar Cukup dengan Menempelkan Ponsel"
-  },
-  "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Tuntas/default.aspx": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "qris-tuntas-tarik-tunai-transfer-dan-setor-tunai-begini-caranya",
-   "judul": "QRIS Tuntas untuk Tarik Tunai, Transfer, dan Setor Tunai"
   },
   "https://bpjph.halal.go.id/read/bpjph-apresiasi-id-survey-dan-pelindo-fasilitasi-sertifikasi-halal-tempat-pemotongan-hewan-dan-unggas": {
    "t": "2026-12-16",
@@ -117,12 +111,6 @@
    "hasil": "terbit",
    "slug": "indonesia-peringkat-ke-9-eksportir-halal-ini-peluang-umkm",
    "judul": "BPJPH Dorong Penguatan Sinergi Halal Global lewat Kolaborasi Sains, Inovasi, dan Harmonisasi Standar Halal di Thailand Halal Assembly 2026"
-  },
-  "https://bpjph.halal.go.id/read/bpjph-gandeng-masjid-nasional-al-akbar-percepat-sertifikasi-halal-umk-untuk-perkuat-perlindungan-konsumen-di-jawa-timur": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "masjid-bisa-percepat-sertifikasi-halal-umk-ini-peluangnya",
-   "judul": "BPJPH Gandeng Masjid Nasional Al-Akbar, Percepat Sertifikasi Halal UMK untuk Perkuat Perlindungan Konsumen di Jawa Timur"
   },
   "https://bpjph.halal.go.id/read/di-bandung-halal-market-kepala-bpjph-dorong-penguatan-fasilitasi-untuk-akselerasi-sertifikasi-halal-5-3-juta-umk-jawa-barat": {
    "t": "2026-12-20",
@@ -189,12 +177,6 @@
    "hasil": "terbit",
    "slug": "rincian-iuran-bpjs-ketenagakerjaan-untuk-pekerja-mandiri",
    "judul": "Besaran Iuran BPJS Ketenagakerjaan bagi Pekerja Mandiri"
-  },
-  "https://bpjsketenagakerjaan.go.id/artikel/18971/artikel-apa-itu-pds-ini-cara-agar-perusahaan-aman-dari-kategori-pds.bpjs": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "cara-usaha-terhindar-dari-kategori-pds-bpjs-ketenagakerjaan",
-   "judul": "Perusahaan Daftar Sebagian (PDS) dan Cara Menghindarinya"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/19012/artikel-memutuskan-resign-bisakah-klaim-jkp-bpjs-ketenagakerjaan.bpjs": {
    "t": "2026-12-11",
@@ -288,12 +270,6 @@
    "alasan": "model menilai tidak layak: BAHAN dari laman resmi Direktorat Jenderal Kekayaan Intelektual ini membahas syarat, dokumen, tahapan, dan biaya...",
    "judul": "Syarat Permohonan Desain Industri"
   },
-  "https://dgip.go.id/menu-utama/indikasi-geografis/pengenalan": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "jarang-diketahui-indikasi-geografis-bisa-lindungi-produk-khas-daerah",
-   "judul": "Mengenal Indikasi Geografis untuk Produk Khas Daerah"
-  },
   "https://dgip.go.id/menu-utama/paten/biaya": {
    "t": "2026-12-09",
    "hasil": "terbit",
@@ -305,12 +281,6 @@
    "hasil": "terbit",
    "slug": "6-hal-soal-paten-dan-paten-sederhana-yang-perlu-diketahui-pelaku-usaha",
    "judul": "Mengenal Paten dan Paten Sederhana"
-  },
-  "https://ekon.go.id/publikasi/detail/7287/dua-pengakuan-unesco-perkuat-reog-ponorogo-sebagai-penggerak-ekonomi-kreatif-dan-pariwisata-daerah": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "dua-pengakuan-unesco-buka-peluang-ekraf-dan-umkm-ponorogo",
-   "judul": "Dua Pengakuan UNESCO Perkuat Reog Ponorogo sebagai Penggerak Ekonomi Kreatif dan Pariwisata Daerah"
   },
   "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional": {
    "t": "2026-12-09",
@@ -329,12 +299,6 @@
    "hasil": "terbit",
    "slug": "11-daerah-raih-penghargaan-ekraf-ini-capaian-pelaku-kreatifnya",
    "judul": "11 Daerah Raih Penghargaan di Malam Apresiasi Rakornas Ekraf 2026"
-  },
-  "https://ekraf.go.id/news/animasi-desa-timun-dan-tankgo-tembus-pasar-global-lewat-ajang-atf-2026-di": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "peluang-pelaku-animasi-tembus-pasar-global-di-atf-2026-singapura",
-   "judul": "Animasi Desa Timun dan TankGO! Tembus Pasar Global Lewat Ajang ATF 2026 di Singapura"
   },
   "https://ekraf.go.id/news/enam-jenama-binaan-kementerian-ekraf-siap-gaet-pasar-muda-di": {
    "t": "2026-12-13",
@@ -359,12 +323,6 @@
    "hasil": "terbit",
    "slug": "debut-fia-rallycross-2026-bengkel-modifikasi-bisa-naik-kelas",
    "judul": "Indonesia Gelar FIA Rallycross 2026, Pacu Ekosistem Modifikasi Otomotif"
-  },
-  "https://ekraf.go.id/news/kementerian-ekraf-ajak-pelaku-kreatif-gorontalo-tembus-pasar": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "pelaku-kreatif-gorontalo-diajak-tembus-pasar-nasional",
-   "judul": "Kementerian Ekraf Ajak Pelaku Kreatif Gorontalo Tembus Pasar Nasional"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-dan-bps-perkuat-data-kawal-rindekraf-2026": {
    "t": "2026-12-17",
@@ -438,12 +396,6 @@
    "alasan": "model menilai tidak layak: Topik BAHAN sudah dibahas di artikel Kasisolusi yang terbit, yaitu 'Pelaku Kreatif Daerah Jadi Fokus Rakornas Ekraf...",
    "judul": "Menteri Ekraf: Rakornas 2026 Perkuat Fondasi dan Kinerja Ekraf Nasional"
   },
-  "https://ekraf.go.id/news/ratusan-kreator-muda-adu-inovasi-di-panggung-gimersia-playday": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "peluang-kreator-gim-lokal-unjuk-karya-di-gimersia-playday-2026",
-   "judul": "Ratusan Kreator Muda Adu Inovasi di Panggung Gimersia Playday Bandung"
-  },
   "https://ekraf.go.id/news/ubah-vokal-jadi-nilai-ekonomi-20-finalis-wvi-2026-siap-terjun-ke-pasar": {
    "t": "2026-12-07",
    "hasil": "ditolak",
@@ -485,12 +437,6 @@
    "hasil": "terbit",
    "slug": "gen-z-paling-bangga-produk-lokal-ini-peluang-bagi-umkm",
    "judul": "Indeks BBI Naik, Gen Z Paling Bangga Produk Dalam Negeri"
-  },
-  "https://kemendag.go.id/berita/siaran-pers/keberlanjutan-jadi-peluang-strategis-ekspor-indonesia": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "tren-keberlanjutan-buka-peluang-ekspor-ini-produk-yang-dilirik",
-   "judul": "Keberlanjutan Jadi Peluang Strategis Ekspor Indonesia"
   },
   "https://kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi": {
    "t": "2026-12-12",
@@ -539,6 +485,12 @@
    "hasil": "terbit",
    "slug": "punya-usaha-ada-layanan-pojok-pajak-kanwil-djp-jakarta-timur",
    "judul": "Perkuat Literasi Pajak dan Integritas, Kanwil DJP Jakarta Timur Beri Penghargaan Tiga Tax Center"
+  },
+  "https://pnm.co.id/berita/anugerah-viva-2026-nobatkan-pnm-sebagai-penggerak-ekonomi-akar-rumput-dan-ultra-mikro": {
+   "t": "2026-12-21",
+   "hasil": "terbit",
+   "slug": "usaha-ultra-mikro-dapat-pendampingan-pnm-raih-anugerah-viva-2026",
+   "judul": "Anugerah Viva 2026 Nobatkan PNM Sebagai Penggerak Ekonomi Akar Rumput dan Ultra Mikro"
   },
   "https://pnm.co.id/berita/direktur-utama-pnm-raih-outstanding-leadership-in-inclusive-financing-di-cnbc-indonesia-awards-2026": {
    "t": "2026-12-10",
@@ -593,12 +545,6 @@
    "hasil": "terbit",
    "slug": "bisnis-collapse-kata-sunil-tolani-coba-reframing-masalah",
    "judul": "Penyesalan Terbesar Anak: Baru Mengerti Pesan Terakhir Ayah Saat Sudah Tiada"
-  },
-  "yt:AYF9AoMDirI": {
-   "t": "2026-12-06",
-   "hasil": "terbit",
-   "slug": "modal-hp-tanpa-personal-branding-affiliate-rp70-juta-per-bulan",
-   "judul": "Modal HP & Tanpa Personal Branding, Penjualan Affiliate Rp70 Juta/Bulan⁉️Bongkar Triknya di Sini"
   },
   "yt:Ifs4eIxvXkA": {
    "t": "2026-12-17",
@@ -841,6 +787,10 @@
   "3d911462763ed852f018c518ee93f22dca7201a753b9a8c2b56c785db59933c1": {
    "t": "2026-11-16",
    "slug": "cara-mengatur-keuangan-agar-bisnis-berkembang-tanpa-pinjaman-bank"
+  },
+  "3e1b298a986616340add14499c63160d0931f8034128b97c347d8d6fc211b7b0": {
+   "t": "2026-12-21",
+   "slug": "usaha-ultra-mikro-dapat-pendampingan-pnm-raih-anugerah-viva-2026"
   },
   "3e90c70010c99e7500dbad465371e1520287bb553f29a64f8131c209466ef75f": {
    "t": "2026-12-18",
