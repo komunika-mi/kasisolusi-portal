@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-07": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.070516
-  },
   "2026-12-08": {
    "berita": 2,
    "tips": 1,
@@ -85,6 +79,12 @@
    "tips": 0,
    "evergreen": 0,
    "biayaUsd": 0.001488
+  },
+  "2026-12-22": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 0,
+   "biayaUsd": 0.014856
   }
  },
  "kunci": {
@@ -118,6 +118,12 @@
    "slug": "5-3-juta-umk-jawa-barat-dibidik-sertifikasi-halal-ini-fasilitasinya",
    "judul": "Di Bandung Halal Market, Kepala BPJPH Dorong Penguatan Fasilitasi untuk Akselerasi Sertifikasi Halal 5,3 Juta UMK Jawa Barat"
   },
+  "https://bpjph.halal.go.id/read/halal-sharing-session-itb-tegaskan-pentingnya-literasi-konsumen-dan-kolaborasi-penguatan-ekosistem-halal": {
+   "t": "2026-12-22",
+   "hasil": "terbit",
+   "slug": "pelaku-usaha-literasi-halal-dinilai-kunci-ekosistem-yang-kuat",
+   "judul": "Halal Sharing Session ITB Tegaskan Pentingnya Literasi Konsumen dan Kolaborasi Penguatan Ekosistem Halal"
+  },
   "https://bpjph.halal.go.id/read/kepala-bpjph-halal-sebagai-budaya-bisnis-berorientasi-konsumen": {
    "t": "2026-12-17",
    "hasil": "ditolak",
@@ -135,12 +141,6 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: judul terlalu mirip artikel yang sudah terbit: \"Pesantren Didorong Jadi Penggerak Literasi Halal, Ini Peluang UMK\"",
    "judul": "Sestama BPJPH Diskusi dengan Akademisi dan Pakar di Bandung, Gagas Riset dan Edukasi Halal Berbasis Masjid Kampus"
-  },
-  "https://bpjsketenagakerjaan.go.id/artikel/18623/artikel-telat-bayar-bpjs-ketenagakerjaan,-harus-bagaimana-ya": {
-   "t": "2026-12-07",
-   "hasil": "terbit",
-   "slug": "telat-bayar-iuran-bpjs-ketenagakerjaan-ini-tahapan-dan-sanksinya",
-   "judul": "Denda dan Sanksi bagi Perusahaan yang Telat Membayar Iuran"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/18898/artikel-baru-pindah-kerja,-bagaimana-cara-migrasi-data-bpjs-ketenagakerjaan-ke-perusahaan-baru": {
    "t": "2026-12-09",
@@ -234,6 +234,12 @@
    "alasan": "model menilai tidak layak: Topik bahan ini sudah pernah dibahas Kasisolusi dalam artikel berjudul \"Karya Dipakai Latih AI? Indonesia Dorong...",
    "judul": "Hadapi Tantangan AI, Pemerintah Usulkan Pelatihan AI Komersial Wajib Berlisensi"
   },
+  "https://dgip.go.id/artikel/detail-artikel-berita/menelusuri-jejak-kekayaan-intelektual-srikandi-indonesia": {
+   "t": "2026-12-22",
+   "hasil": "terbit",
+   "slug": "djki-soroti-peran-perempuan-dalam-kekayaan-intelektual-produk-usaha",
+   "judul": "Menelusuri Jejak Kekayaan Intelektual Srikandi Indonesia"
+  },
   "https://dgip.go.id/artikel/detail-artikel-berita/menuju-penghujung-2026-permohonan-ki-tumbuh-1515-persen-dan-merek-kolektif-tertinggi-ke-2-di-asia": {
    "t": "2026-12-18",
    "hasil": "ditolak",
@@ -251,12 +257,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Topik bahan ini sama dengan artikel Kasisolusi yang sudah terbit, 'Karya Dipakai Latih AI? Indonesia Dorong Aturan...",
    "judul": "RUU Hak Cipta Bahas Batas Penggunaan Karya Manusia dalam Pelatihan AI"
-  },
-  "https://dgip.go.id/faq/daftar-faq/hak-cipta/Hc-umum": {
-   "t": "2026-12-07",
-   "hasil": "terbit",
-   "slug": "ciptaan-apa-saja-yang-dilindungi-hak-cipta-dan-berapa-lama",
-   "judul": "Tanya Jawab Seputar Perlindungan Hak Cipta"
   },
   "https://dgip.go.id/faq/daftar-faq/paten/paten-umum": {
    "t": "2026-12-10",
@@ -312,18 +312,6 @@
    "slug": "potensi-pembiayaan-syariah-rp2-47-miliar-untuk-48-pelaku-ekraf",
    "judul": "ICEFF 2026 Samarinda Himpun Potensi Pembiayaan Syariah Rp2,47 Miliar bagi Pelaku Ekraf"
   },
-  "https://ekraf.go.id/news/indonesia-bidik-investor-global-lewat-gerbang-new-asia-forum": {
-   "t": "2026-12-07",
-   "hasil": "terbit",
-   "slug": "peluang-pelaku-ekraf-bertemu-investor-global-di-new-asia-forum-2026",
-   "judul": "Indonesia Bidik Investor Global Lewat Gerbang New Asia Forum 2026"
-  },
-  "https://ekraf.go.id/news/indonesia-gelar-fia-rallycross-2026-pacu-ekosistem-modifikasi": {
-   "t": "2026-12-07",
-   "hasil": "terbit",
-   "slug": "debut-fia-rallycross-2026-bengkel-modifikasi-bisa-naik-kelas",
-   "judul": "Indonesia Gelar FIA Rallycross 2026, Pacu Ekosistem Modifikasi Otomotif"
-  },
   "https://ekraf.go.id/news/kementerian-ekraf-dan-bps-perkuat-data-kawal-rindekraf-2026": {
    "t": "2026-12-17",
    "hasil": "terbit",
@@ -335,12 +323,6 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (38% untaian 8 kata sama, terpanjang 37 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "ICCN Gaungkan Banda Aceh jadi Kota Kreatif Dunia"
-  },
-  "https://ekraf.go.id/news/kementerian-ekraf-pacu-inovasi-ip-radio-padang-demi-perluas-jangkauan": {
-   "t": "2026-12-07",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: paragraf 19: kata tidak baku \"buat\"; pakai kata baku (menunggu, memberi, bertanya, supaya, untuk, hanya, membuat)",
-   "judul": "Kementerian Ekraf Pacu Inovasi IP Radio Padang demi Perluas Jangkauan Pasar"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-perkuat-branding-desa-wisata-nglanggeran-bareng-adgi": {
    "t": "2026-12-14",
@@ -372,12 +354,6 @@
    "slug": "punya-karakter-animasi-iam-2026-buka-jalan-ke-investor",
    "judul": "Kementerian Ekraf Perluas Peluang Bisnis IP Animasi Indonesia melalui IAM 2026"
   },
-  "https://ekraf.go.id/news/kementerian-ekraf-pertemukan-pemerintah-dan-pelaku-industri-periklanan-jelang-iabf": {
-   "t": "2026-12-07",
-   "hasil": "terbit",
-   "slug": "regulasi-hingga-pajak-iklan-dibahas-di-road-to-iabf-2026",
-   "judul": "Kementerian Ekraf Pertemukan Pemerintah dan Pelaku Industri Periklanan Jelang IABF 2026"
-  },
   "https://ekraf.go.id/news/kementerian-ekraf-satukan-pejabat-dan-fotografer-di-pameran": {
    "t": "2026-12-13",
    "hasil": "terbit",
@@ -395,12 +371,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: Topik BAHAN sudah dibahas di artikel Kasisolusi yang terbit, yaitu 'Pelaku Kreatif Daerah Jadi Fokus Rakornas Ekraf...",
    "judul": "Menteri Ekraf: Rakornas 2026 Perkuat Fondasi dan Kinerja Ekraf Nasional"
-  },
-  "https://ekraf.go.id/news/ubah-vokal-jadi-nilai-ekonomi-20-finalis-wvi-2026-siap-terjun-ke-pasar": {
-   "t": "2026-12-07",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (24% untaian 8 kata sama, terpanjang 48 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "Ubah Vokal Jadi Nilai Ekonomi, 20 Finalis WVI 2026 Siap Terjun ke Pasar Global"
   },
   "https://ekraf.go.id/news/wamen-ekraf-ajak-kreator-angkat-cerita-lokal-jadi-aset-ekonomi": {
    "t": "2026-12-20",
@@ -468,6 +438,12 @@
    "alasan": "model menilai tidak layak: Topik bahan sudah dibahas di artikel Kasisolusi yang terbit, yaitu 'Ekspor ke Uni Eropa Terpusat di Tiga Negara, I-EU...",
    "judul": "Pelaku Usaha Kunci Sukses Indonesia-EU CEPA"
   },
+  "https://kemendag.go.id/berita/siaran-pers/perkuat-perlindungan-konsumen-kemendag-apresiasi-daerah-dan-umk": {
+   "t": "2026-12-22",
+   "hasil": "terbit",
+   "slug": "kemendag-beri-penghargaan-daerah-dan-sertifikat-halal-56-umk",
+   "judul": "Perkuat Perlindungan Konsumen, Kemendag Apresiasi Daerah dan UMK"
+  },
   "https://kemendag.go.id/berita/siaran-pers/permintaan-berlanjut-pelaku-usaha-rempah-teruskan-ekspor-ke-taiwan": {
    "t": "2026-12-10",
    "hasil": "terbit",
@@ -527,12 +503,6 @@
    "hasil": "terbit",
    "slug": "1-067-difabel-ikut-pelatihan-usaha-pnm-siapkan-program-siap-kerja",
    "judul": "PNM Perkuat Kolaborasi untuk Pemberdayaan Disabilitas"
-  },
-  "https://pnm.co.id/berita/pnm-raih-penghargaan-asean-corporate-reputation-leadership-dalam-apcr-2026": {
-   "t": "2026-12-07",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topiknya sama dengan artikel Kasisolusi yang sudah terbit, yaitu penghargaan yang diterima PNM atas pendampingan usaha...",
-   "judul": "PNM Raih Penghargaan ASEAN Corporate Reputation Leadership dalam APCR 2026"
   },
   "yt:8D1g1HtLeLc": {
    "t": "2026-12-12",
@@ -1316,6 +1286,10 @@
    "t": "2026-11-22",
    "slug": "mendagri-minta-pemda-gali-potensi-umkm-demi-ekspor-daerah"
   },
+  "cccfcdec5b6f9fbcb3ff9e1564b4aa3429fea9a6aac5bfd3d6613e538f700964": {
+   "t": "2026-12-22",
+   "slug": "kemendag-beri-penghargaan-daerah-dan-sertifikat-halal-56-umk"
+  },
   "d2a2cca38d34eb063f9525f4a56b4b8cc7782cdcc846535ce7a139b579e8f1fa": {
    "t": "2026-11-23",
    "slug": "merek-kosmetik-belum-didaftar-djki-ingatkan-risiko-sengketa"
@@ -1347,6 +1321,10 @@
   "d6849114fedcbd70fcc5597d499c06477f1127cb67dec762c939c6d84a09fe34": {
    "t": "2026-12-16",
    "slug": "cari-pasar-baru-12-umkm-pangan-unjuk-produk-di-local-food-festival"
+  },
+  "d74c5f22ced0aa1d072e7c6cb39da6000033df6cef872ea9fc0b9091bd42b2bf": {
+   "t": "2026-12-22",
+   "slug": "pelaku-usaha-literasi-halal-dinilai-kunci-ekosistem-yang-kuat"
   },
   "d8cfd0a1d3d4976a94a29924ba364f997dfc098be95b60039f93f0f3df49c127": {
    "t": "2026-11-20",
@@ -1383,6 +1361,10 @@
   "e50ffa7f71eb49c949a8d6876707c31c0c658c611238ce75ece966aebf3dd3f5": {
    "t": "2026-12-17",
    "slug": "mau-terima-pembayaran-tanpa-pindai-qr-kenali-qris-tap"
+  },
+  "ea159ad18e9128535f120a25018d714417e16b9aed179088cb8ccd4e82824192": {
+   "t": "2026-12-22",
+   "slug": "djki-soroti-peran-perempuan-dalam-kekayaan-intelektual-produk-usaha"
   },
   "ebb7ecd9b74f0a697a3359b08f501f645ecc3ed0a42af6e7205d804980c0c886": {
    "t": "2026-11-24",
