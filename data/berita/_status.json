@@ -81,10 +81,10 @@
    "biayaUsd": 0.014856
   },
   "2026-12-23": {
-   "berita": 3,
+   "berita": 5,
    "tips": 0,
    "evergreen": 1,
-   "biayaUsd": 0.021706
+   "biayaUsd": 0.038353
   }
  },
  "kunci": {
@@ -99,6 +99,12 @@
    "hasil": "terbit",
    "slug": "mau-terima-pembayaran-tanpa-pindai-qr-kenali-qris-tap",
    "judul": "QRIS TAP, Membayar Cukup dengan Menempelkan Ponsel"
+  },
+  "https://bpjph.halal.go.id/read/bpjph-ajak-perguruan-tinggi-perkuat-ekosistem-halal-kampus-jadi-pusat-inovasi-dan-pengembangan-sdm": {
+   "t": "2026-12-23",
+   "hasil": "terbit",
+   "slug": "kampus-diminta-perkuat-ekosistem-halal-ini-peluang-pelaku-usaha",
+   "judul": "BPJPH Ajak Perguruan Tinggi Perkuat Ekosistem Halal, Kampus Jadi Pusat Inovasi dan Pengembangan SDM"
   },
   "https://bpjph.halal.go.id/read/bpjph-apresiasi-id-survey-dan-pelindo-fasilitasi-sertifikasi-halal-tempat-pemotongan-hewan-dan-unggas": {
    "t": "2026-12-16",
@@ -444,6 +450,12 @@
    "slug": "rempah-indonesia-kembali-diekspor-ke-taiwan-nilainya-rp-1-12-miliar",
    "judul": "Permintaan Berlanjut, Pelaku Usaha Rempah Teruskan Ekspor ke Taiwan"
   },
+  "https://kemendag.go.id/berita/siaran-pers/tempe-jadi-warisan-budaya-unesco-kemendag-gencarkan-ekspor": {
+   "t": "2026-12-23",
+   "hasil": "terbit",
+   "slug": "tempe-diakui-unesco-kemendag-genjot-ekspor-untuk-pelaku-usaha",
+   "judul": "Tempe Jadi Warisan Budaya Unesco, Kemendag Gencarkan Ekspor"
+  },
   "https://lpdb.go.id/faq": {
    "t": "2026-12-12",
    "hasil": "ditolak",
@@ -687,6 +699,10 @@
   "2d2a2900e2d8fb8fe48047a1f926a70bdb57a5de635c63d99b0a4b90e5e81a3e": {
    "t": "2026-11-22",
    "slug": "16-jenama-lokal-tampil-di-bandara-soetta-ini-peluang-pelaku-ekraf"
+  },
+  "2d42066a269774a642e848b38acb7d5c0b84c96c62f17fad42df04fe5554f144": {
+   "t": "2026-12-23",
+   "slug": "tempe-diakui-unesco-kemendag-genjot-ekspor-untuk-pelaku-usaha"
   },
   "2e102b9089b63cc2ccb7e136b918dc406eac5ab54a289abb0078909a32e4334d": {
    "t": "2026-11-26",
@@ -963,6 +979,10 @@
   "6d65fd2dac871333c9074cf382558a4caaaa213fc19894b80005185bcce5889f": {
    "t": "2026-11-24",
    "slug": "peluang-umkm-masuk-pasar-digital-asean-makin-terbuka"
+  },
+  "6f4b3ba60084a73f0e7d77e17d6b7c3773a7eba01627c0ddb4a5001fa20f8d1e": {
+   "t": "2026-12-23",
+   "slug": "kampus-diminta-perkuat-ekosistem-halal-ini-peluang-pelaku-usaha"
   },
   "7025c16906ef9305aa6e9fa3cadf9cd1014a6c2ee65666833f69ee7ca48edc0b": {
    "t": "2026-12-23",
