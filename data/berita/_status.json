@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-08": {
-   "berita": 2,
-   "tips": 1,
-   "evergreen": 2,
-   "biayaUsd": 0.028364
-  },
   "2026-12-09": {
    "berita": 2,
    "tips": 0,
@@ -85,9 +79,21 @@
    "tips": 0,
    "evergreen": 0,
    "biayaUsd": 0.014856
+  },
+  "2026-12-23": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 1,
+   "biayaUsd": 0.021706
   }
  },
  "kunci": {
+  "https://beacukai.go.id/pemeriksaan-pabean": {
+   "t": "2026-12-23",
+   "hasil": "terbit",
+   "slug": "impor-barang-pahami-pemeriksaan-dokumen-dan-fisik-di-bea-cukai",
+   "judul": "Pemeriksaan Dokumen dan Fisik Barang Impor oleh Bea Cukai"
+  },
   "https://bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-TAP/default.aspx": {
    "t": "2026-12-17",
    "hasil": "terbit",
@@ -111,6 +117,12 @@
    "hasil": "terbit",
    "slug": "indonesia-peringkat-ke-9-eksportir-halal-ini-peluang-umkm",
    "judul": "BPJPH Dorong Penguatan Sinergi Halal Global lewat Kolaborasi Sains, Inovasi, dan Harmonisasi Standar Halal di Thailand Halal Assembly 2026"
+  },
+  "https://bpjph.halal.go.id/read/bpjph-edukasikan-pemberdayaan-ekonomi-umat-melalui-penguatan-ekosistem-halal-bagi-ratusan-dkm-se-jabodetabek": {
+   "t": "2026-12-23",
+   "hasil": "terbit",
+   "slug": "masjid-bisa-jadi-simpul-usaha-halal-ini-peluang-untuk-umk",
+   "judul": "BPJPH Edukasikan Pemberdayaan Ekonomi Umat melalui Penguatan Ekosistem Halal bagi Ratusan DKM Se-Jabodetabek"
   },
   "https://bpjph.halal.go.id/read/di-bandung-halal-market-kepala-bpjph-dorong-penguatan-fasilitasi-untuk-akselerasi-sertifikasi-halal-5-3-juta-umk-jawa-barat": {
    "t": "2026-12-20",
@@ -147,12 +159,6 @@
    "hasil": "terbit",
    "slug": "pindah-kerja-begini-cara-migrasi-data-bpjs-ketenagakerjaan",
    "judul": "Memindahkan Data BPJS Ketenagakerjaan Saat Pindah Kerja"
-  },
-  "https://bpjsketenagakerjaan.go.id/artikel/18900/artikel-mengenal-sipp-online-bpjs-ketenagakerjaan-dan-cara-daftarnya.bpjs": {
-   "t": "2026-12-08",
-   "hasil": "terbit",
-   "slug": "begini-cara-daftar-sipp-online-bpjs-ketenagakerjaan-untuk-perusahaan",
-   "judul": "SIPP Online untuk Melaporkan Data Perusahaan ke BPJS Ketenagakerjaan"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/18902/artikel-3-program-jaminan-untuk-peserta-bukan-penerima-upah-(bpu).bpjs": {
    "t": "2026-12-10",
@@ -204,12 +210,6 @@
    "slug": "produk-ditiru-djki-dan-bareskrim-perkuat-penegakan-hukum-ki",
    "judul": "DJKI dan Bareskrim Polri Teken PKS untuk Perkuat Penegakan Hukum Kekayaan Intelektual"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-wipo-upayakan-angkat-pelindungan-kekayaan-intelektual-batik-cirebon-ke-tingkat-global": {
-   "t": "2026-12-08",
-   "hasil": "terbit",
-   "slug": "batik-cirebon-dibidik-mendunia-ini-cara-lindungi-karyanya",
-   "judul": "DJKI dan WIPO Upayakan Angkat Pelindungan Kekayaan Intelektual Batik Cirebon ke Tingkat Global"
-  },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-edukasi-umkm-di-asoyyy-festival-2026-merek-jadi-aset-ekonomi": {
    "t": "2026-12-19",
    "hasil": "terbit",
@@ -221,12 +221,6 @@
    "hasil": "terbit",
    "slug": "edukasi-kekayaan-intelektual-meluas-djki-gandeng-rri-bandung",
    "judul": "DJKI Gandeng RRI Bandung Perluas Edukasi Kekayaan Intelektual"
-  },
-  "https://dgip.go.id/artikel/detail-artikel-berita/djki-matangkan-strategi-kekayaan-intelektual-untuk-dukung-pembangunan-nasional": {
-   "t": "2026-12-08",
-   "hasil": "terbit",
-   "slug": "djki-matangkan-strategi-ki-komersialisasi-jadi-tantangan",
-   "judul": "DJKI Matangkan Strategi Kekayaan Intelektual untuk Dukung Pembangunan Nasional"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/hadapi-tantangan-ai-pemerintah-usulkan-pelatihan-ai-komersial-wajib-berlisensi": {
    "t": "2026-12-12",
@@ -245,6 +239,12 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (18% untaian 8 kata sama, terpanjang 46 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Menuju Penghujung 2026, Permohonan KI Tumbuh 15,15 Persen dan Merek Kolektif Tertinggi ke 2 di Asia"
+  },
+  "https://dgip.go.id/artikel/detail-artikel-berita/merek-dan-indikasi-geografis-apa-saja-yang-diusulkan-dalam-ruu-baru": {
+   "t": "2026-12-23",
+   "hasil": "terbit",
+   "slug": "pendaftaran-merek-diusulkan-lebih-cepat-ini-isi-ruu-baru",
+   "judul": "Merek dan Indikasi Geografis, Apa Saja yang Diusulkan dalam RUU Baru?"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/permohonan-kekayaan-intelektual-tumbuh-16-persen-sepanjang-2026": {
    "t": "2026-12-10",
@@ -275,12 +275,6 @@
    "hasil": "terbit",
    "slug": "patenkan-inovasi-usaha-ini-tarif-khusus-untuk-usaha-mikro",
    "judul": "Tarif Permohonan Paten Menurut PP 30 Tahun 2026"
-  },
-  "https://dgip.go.id/menu-utama/paten/pengenalan": {
-   "t": "2026-12-08",
-   "hasil": "terbit",
-   "slug": "6-hal-soal-paten-dan-paten-sederhana-yang-perlu-diketahui-pelaku-usaha",
-   "judul": "Mengenal Paten dan Paten Sederhana"
   },
   "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional": {
    "t": "2026-12-09",
@@ -456,6 +450,12 @@
    "alasan": "model menilai tidak layak: Topik bahan sama dengan artikel Kasisolusi yang sudah terbit, yaitu Mau Ajukan Dana Bergulir LPDB? Cek Syarat Koperasi...",
    "judul": "Tanya Jawab Pembiayaan Dana Bergulir LPDB"
   },
+  "https://pajak.go.id/id/siaran-pers/pajak-jaktim-dan-universitas-kristen-indonesia-perpanjang-kerja-sama-untuk-perluas-literasi-pajak": {
+   "t": "2026-12-23",
+   "hasil": "terbit",
+   "slug": "literasi-pajak-gratis-untuk-pelaku-usaha-djp-jaktim-gandeng-uki",
+   "judul": "Pajak Jaktim dan Universitas Kristen Indonesia Perpanjang Kerja Sama untuk Perluas Literasi Pajak"
+  },
   "https://pajak.go.id/id/siaran-pers/perkuat-literasi-pajak-dan-integritas-kanwil-djp-jakarta-timur-beri-penghargaan-tiga-tax-center": {
    "t": "2026-12-17",
    "hasil": "terbit",
@@ -539,12 +539,6 @@
    "hasil": "terbit",
    "slug": "mahjong-bisa-buka-usaha-dan-lapangan-kerja-kata-anji-dan-jeffry-ct",
    "judul": "Mahjong Bisa Buka Usaha & Lapangan Kerja⁉️ Anji & Jeffry CT Bongkar Potensi Ekonominya!"
-  },
-  "yt:fe3Bzby3prQ": {
-   "t": "2026-12-08",
-   "hasil": "terbit",
-   "slug": "jual-emas-jangan-hanya-lihat-harga-ini-pesan-founder-tuku-emas",
-   "judul": "Kisah Jatuh Bangun Founder Tuku Emas‼️Jual Batu Akik, Gagal Bisnis F&B, Kini Punya Puluhan Cabang"
   },
   "yt:gVC4xSDch0M": {
    "t": "2026-12-12",
@@ -970,6 +964,10 @@
    "t": "2026-11-24",
    "slug": "peluang-umkm-masuk-pasar-digital-asean-makin-terbuka"
   },
+  "7025c16906ef9305aa6e9fa3cadf9cd1014a6c2ee65666833f69ee7ca48edc0b": {
+   "t": "2026-12-23",
+   "slug": "impor-barang-pahami-pemeriksaan-dokumen-dan-fisik-di-bea-cukai"
+  },
   "7159d99a4b173d229c7d5b90adb878b9601785721c7a6ab41731dd5fad559e3a": {
    "t": "2026-11-15",
    "slug": "gaji-naik-tapi-merasa-kurang-ini-kata-reinat-fuad-coach-rene"
@@ -1069,6 +1067,10 @@
   "901e1941a895473907692b0b610fa35ddac7fa9f05420485424532aa3add5409": {
    "t": "2026-11-22",
    "slug": "ekspor-umkm-lebih-mudah-dokumen-bisa-diurus-sendiri"
+  },
+  "9049573f7ccf2323a091bc57148881adc1d9be0479ed6a1c4cc93ad35687226e": {
+   "t": "2026-12-23",
+   "slug": "pendaftaran-merek-diusulkan-lebih-cepat-ini-isi-ruu-baru"
   },
   "90e702210d9cff6c97bf553422826e857f59e00b496b05529d4639dd2c734d66": {
    "t": "2026-12-18",
@@ -1218,6 +1220,10 @@
    "t": "2026-11-23",
    "slug": "mau-daftarkan-merek-ini-dokumen-dan-langkah-yang-perlu-disiapkan"
   },
+  "b7ccdc06406e806c35cb29afc424def02d9c33b368b1f0b90a798131454df7b1": {
+   "t": "2026-12-23",
+   "slug": "masjid-bisa-jadi-simpul-usaha-halal-ini-peluang-untuk-umk"
+  },
   "b99534956936a782117926fab62b7873c8b86ba2bdae1cfe2e269a830704f276": {
    "t": "2026-11-28",
    "slug": "kuliner-sabang-naik-kelas-ekraf-latih-olahan-pangan-lokal"
@@ -1353,6 +1359,10 @@
   "e369c1dd6fcf04936298e134ee5c2286d3940d28689847561f9cfe6f47365a26": {
    "t": "2026-12-01",
    "slug": "kreator-film-dan-animasi-dapat-peluang-pasar-global-di-jaff-market"
+  },
+  "e445a05ec3802764bd162d5897da08f062e10d2857ac3bf350e03a16952fc775": {
+   "t": "2026-12-23",
+   "slug": "literasi-pajak-gratis-untuk-pelaku-usaha-djp-jaktim-gandeng-uki"
   },
   "e47203d7311b02e6e10766146eeca1c4b0d0839b432ef5b64d6327f0d88be830": {
    "t": "2026-12-19",
