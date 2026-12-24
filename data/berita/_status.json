@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-09": {
-   "berita": 2,
-   "tips": 0,
-   "evergreen": 2,
-   "biayaUsd": 0.026641
-  },
   "2026-12-10": {
    "berita": 4,
    "tips": 0,
@@ -85,6 +79,12 @@
    "tips": 0,
    "evergreen": 1,
    "biayaUsd": 0.038353
+  },
+  "2026-12-24": {
+   "berita": 1,
+   "tips": 0,
+   "evergreen": 0,
+   "biayaUsd": 0.004028
   }
  },
  "kunci": {
@@ -118,12 +118,6 @@
    "slug": "konsumen-selektif-produk-halal-media-diminta-perkuat-literasi",
    "judul": "BPJPH Dorong Media Perkuat Kesadaran Konsumen dalam Memilih Produk Halal"
   },
-  "https://bpjph.halal.go.id/read/bpjph-dorong-penguatan-sinergi-halal-global-lewat-kolaborasi-sains-inovasi-dan-harmonisasi-standar-halal-di-thailand-halal-assembly-2026": {
-   "t": "2026-12-09",
-   "hasil": "terbit",
-   "slug": "indonesia-peringkat-ke-9-eksportir-halal-ini-peluang-umkm",
-   "judul": "BPJPH Dorong Penguatan Sinergi Halal Global lewat Kolaborasi Sains, Inovasi, dan Harmonisasi Standar Halal di Thailand Halal Assembly 2026"
-  },
   "https://bpjph.halal.go.id/read/bpjph-edukasikan-pemberdayaan-ekonomi-umat-melalui-penguatan-ekosistem-halal-bagi-ratusan-dkm-se-jabodetabek": {
    "t": "2026-12-23",
    "hasil": "terbit",
@@ -154,17 +148,17 @@
    "slug": "pesantren-didorong-jadi-penggerak-literasi-halal-ini-peluang-umk",
    "judul": "Kunjungi UAC Mojokerto, BPJPH Optimalkan Peran Pesantren untuk Perkuat Kesadaran Halal"
   },
+  "https://bpjph.halal.go.id/read/perkuat-rantai-pasok-daging-halal-bpjph-dorong-optimalisasi-peran-rph": {
+   "t": "2026-12-24",
+   "hasil": "terbit",
+   "slug": "rph-halal-diperkuat-peluang-usaha-di-rantai-pasok-daging",
+   "judul": "Perkuat Rantai Pasok Daging Halal, BPJPH Dorong Optimalisasi Peran RPH"
+  },
   "https://bpjph.halal.go.id/read/sestama-bpjph-diskusi-dengan-akademisi-dan-pakar-di-bandung-gagas-riset-dan-edukasi-halal-berbasis-masjid-kampus": {
    "t": "2026-12-20",
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: judul terlalu mirip artikel yang sudah terbit: \"Pesantren Didorong Jadi Penggerak Literasi Halal, Ini Peluang UMK\"",
    "judul": "Sestama BPJPH Diskusi dengan Akademisi dan Pakar di Bandung, Gagas Riset dan Edukasi Halal Berbasis Masjid Kampus"
-  },
-  "https://bpjsketenagakerjaan.go.id/artikel/18898/artikel-baru-pindah-kerja,-bagaimana-cara-migrasi-data-bpjs-ketenagakerjaan-ke-perusahaan-baru": {
-   "t": "2026-12-09",
-   "hasil": "terbit",
-   "slug": "pindah-kerja-begini-cara-migrasi-data-bpjs-ketenagakerjaan",
-   "judul": "Memindahkan Data BPJS Ketenagakerjaan Saat Pindah Kerja"
   },
   "https://bpjsketenagakerjaan.go.id/artikel/18902/artikel-3-program-jaminan-untuk-peserta-bukan-penerima-upah-(bpu).bpjs": {
    "t": "2026-12-10",
@@ -258,12 +252,6 @@
    "slug": "catatkan-hak-cipta-kini-gratis-permohonan-ki-naik-16-03-persen",
    "judul": "Permohonan Kekayaan Intelektual Tumbuh 16 Persen Sepanjang 2026"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/ruu-hak-cipta-bahas-batas-penggunaan-karya-manusia-dalam-pelatihan-ai": {
-   "t": "2026-12-09",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik bahan ini sama dengan artikel Kasisolusi yang sudah terbit, 'Karya Dipakai Latih AI? Indonesia Dorong Aturan...",
-   "judul": "RUU Hak Cipta Bahas Batas Penggunaan Karya Manusia dalam Pelatihan AI"
-  },
   "https://dgip.go.id/faq/daftar-faq/paten/paten-umum": {
    "t": "2026-12-10",
    "hasil": "ditolak",
@@ -275,18 +263,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: BAHAN dari laman resmi Direktorat Jenderal Kekayaan Intelektual ini membahas syarat, dokumen, tahapan, dan biaya...",
    "judul": "Syarat Permohonan Desain Industri"
-  },
-  "https://dgip.go.id/menu-utama/paten/biaya": {
-   "t": "2026-12-09",
-   "hasil": "terbit",
-   "slug": "patenkan-inovasi-usaha-ini-tarif-khusus-untuk-usaha-mikro",
-   "judul": "Tarif Permohonan Paten Menurut PP 30 Tahun 2026"
-  },
-  "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional": {
-   "t": "2026-12-09",
-   "hasil": "terbit",
-   "slug": "kemenko-perekonomian-dan-kementerian-ekraf-perkuat-hilirisasi-ki",
-   "judul": "Perkuat Sinergi Lintas Sektor dan Hilirisasi Berbasis Kekayaan Intelektual, Wamenko Dradjad Dorong Akselerasi Ekonomi Kreatif Nasional"
   },
   "https://ekon.go.id/publikasi/detail/7306/perkuat-daya-saing-industri-dan-efisiensi-logistik-pemerintah-dorong-optimalisasi-kredit-industri-padat-karya": {
    "t": "2026-12-18",
@@ -939,6 +915,10 @@
   "6259f3ad89bcce55057e566efef1be55374a983f1febd5d45af01a1f0f3de8ba": {
    "t": "2026-11-28",
    "slug": "pelaku-ekraf-dapat-sinergi-baru-usai-perpres-98-2026-terbit"
+  },
+  "62d20dace82417e73323909a22b0fbe1b3f965b20db3887548dc1988d66d48b1": {
+   "t": "2026-12-24",
+   "slug": "rph-halal-diperkuat-peluang-usaha-di-rantai-pasok-daging"
   },
   "62f6d611116f3e173aaab1f7c6c0d187d37082975e2a05d5ee926939d5349a7c": {
    "t": "2026-11-28",
