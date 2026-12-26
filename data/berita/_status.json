@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-11": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 1,
-   "biayaUsd": 0.024068
-  },
   "2026-12-12": {
    "berita": 3,
    "tips": 1,
@@ -85,6 +79,12 @@
    "tips": 0,
    "evergreen": 0,
    "biayaUsd": 0.001248
+  },
+  "2026-12-26": {
+   "berita": 0,
+   "tips": 0,
+   "evergreen": 1,
+   "biayaUsd": 0.010602
   }
  },
  "kunci": {
@@ -160,25 +160,17 @@
    "slug": "mau-bantu-pekerja-informal-di-sekitar-kenali-program-sertakan",
    "judul": "Program SERTAKAN untuk Mendaftarkan Pekerja Informal"
   },
-  "https://bpjsketenagakerjaan.go.id/artikel/19012/artikel-memutuskan-resign-bisakah-klaim-jkp-bpjs-ketenagakerjaan.bpjs": {
-   "t": "2026-12-11",
-   "hasil": "terbit",
-   "slug": "resign-lalu-wirausaha-ini-beda-klaim-jkp-dan-jht",
-   "judul": "Mengundurkan Diri, Bisakah Pekerja Mengklaim JKP?"
-  },
   "https://bpjsketenagakerjaan.go.id/cara-mencairkan-saldo-jht.html": {
-   "t": "2026-12-11",
-   "hasil": "gagal",
-   "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
-   "judul": "Syarat dan Cara Mencairkan Saldo Jaminan Hari Tua (JHT)",
-   "coba": 1
+   "t": "2026-12-26",
+   "hasil": "terbit",
+   "slug": "6-hal-soal-pencairan-saldo-jht-yang-perlu-disiapkan",
+   "judul": "Syarat dan Cara Mencairkan Saldo Jaminan Hari Tua (JHT)"
   },
   "https://bpjsketenagakerjaan.go.id/jasa-konstruksi.html": {
-   "t": "2026-12-11",
-   "hasil": "gagal",
-   "alasan": "OpenRouter: balasan terpotong (max_tokens; 16000 token keluaran, 16000 untuk berpikir)",
-   "judul": "Perlindungan BPJS Ketenagakerjaan bagi Pekerja Jasa Konstruksi",
-   "coba": 1
+   "t": "2026-12-26",
+   "hasil": "ditolak",
+   "alasan": "gagal penjaga dua kali: paragraf 12: kata tidak baku \"buat\"; pakai kata baku (menunggu, memberi, bertanya, supaya, untuk, hanya, membuat)",
+   "judul": "Perlindungan BPJS Ketenagakerjaan bagi Pekerja Jasa Konstruksi"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/djki-dan-bareskrim-polri-teken-pks-untuk-perkuat-penegakan-hukum-kekayaan-intelektual": {
    "t": "2026-12-19",
@@ -330,18 +322,6 @@
    "slug": "lukisan-kreator-disabilitas-jadi-motif-busana-dan-kemasan-kopi",
    "judul": "Wamen Ekraf Apresiasi Karya Kreator Disabilitas di Trunkshow Awal Kisah Goodthings"
   },
-  "https://ekraf.go.id/news/wamen-ekraf-kekayaan-intelektual-jadi-aset-penting-umkm-tembus-pasar": {
-   "t": "2026-12-11",
-   "hasil": "terbit",
-   "slug": "mau-tembus-pasar-global-umkm-diminta-perkuat-merek-dan-ki",
-   "judul": "Wamen Ekraf: Kekayaan Intelektual Jadi Aset Penting UMKM Tembus Pasar Global"
-  },
-  "https://ekraf.go.id/news/wamen-ekraf-perluas-akses-gim-indonesia-ke-pasar-global-lewat-peluncuran": {
-   "t": "2026-12-11",
-   "hasil": "terbit",
-   "slug": "nintendo-masuk-resmi-pengembang-gim-lokal-dapat-akses-dev-kit",
-   "judul": "Wamen Ekraf: Perluas Akses Gim Indonesia ke Pasar Global Lewat Peluncuran Nintendo"
-  },
   "https://kemendag.go.id/berita/siaran-pers/indeks-bbi-naik-gen-z-paling-bangga-produk-dalam-negeri": {
    "t": "2026-12-13",
    "hasil": "terbit",
@@ -371,12 +351,6 @@
    "hasil": "terbit",
    "slug": "cari-pasar-baru-12-umkm-pangan-unjuk-produk-di-local-food-festival",
    "judul": "Local Food Festival 2026 Fasilitasi UMKM Tingkatkan Perdagangan Pangan"
-  },
-  "https://kemendag.go.id/berita/siaran-pers/pelaku-usaha-kunci-sukses-indonesia-eu-cepa": {
-   "t": "2026-12-11",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik bahan sudah dibahas di artikel Kasisolusi yang terbit, yaitu 'Ekspor ke Uni Eropa Terpusat di Tiga Negara, I-EU...",
-   "judul": "Pelaku Usaha Kunci Sukses Indonesia-EU CEPA"
   },
   "https://kemendag.go.id/berita/siaran-pers/perkuat-perlindungan-konsumen-kemendag-apresiasi-daerah-dan-umk": {
    "t": "2026-12-22",
@@ -419,12 +393,6 @@
    "hasil": "terbit",
    "slug": "bunga-8-persen-tercapai-1-7-juta-nasabah-pnm-mekaar-dapat-keringanan",
    "judul": "Perluas Akses Pembiayaan Terjangkau, PNM Capai Target 1,7 Juta Nasabah Penerima KPPS 8 persen"
-  },
-  "https://pnm.co.id/berita/pnm-bersama-polda-metro-jaya-perluas-kesempatan-ekonomi-inklusif-bagi-masyarakat-marginal": {
-   "t": "2026-12-11",
-   "hasil": "terbit",
-   "slug": "akses-usaha-untuk-difabel-dan-lansia-disiapkan-ini-peran-pnm",
-   "judul": "PNM Bersama Polda Metro Jaya Perluas Kesempatan Ekonomi Inklusif bagi Masyarakat Marginal"
   },
   "https://pnm.co.id/berita/pnm-hadirkan-pertanian-modern-untuk-ketahanan-pangan-di-wukirsari": {
    "t": "2026-12-18",
@@ -597,6 +565,10 @@
   "1f7e0498f255703f7e2ee37a8121606ba2bdb0e408db1c96507b84c627839be6": {
    "t": "2026-11-29",
    "slug": "mau-produk-lokal-mendunia-ini-kata-wamen-ekraf-soal-kuncinya"
+  },
+  "218164f8ffbd2b1e9a91a2810073168b71ac92645f34e9ead673e4e5a249374a": {
+   "t": "2026-12-26",
+   "slug": "6-hal-soal-pencairan-saldo-jht-yang-perlu-disiapkan"
   },
   "25217b8337253508d5dc1948b46b952b4826e683fe35d149592afc4d3085fb06": {
    "t": "2026-12-10",
