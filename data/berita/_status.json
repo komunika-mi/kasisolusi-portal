@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-12": {
-   "berita": 3,
-   "tips": 1,
-   "evergreen": 1,
-   "biayaUsd": 0.036793
-  },
   "2026-12-13": {
    "berita": 3,
    "tips": 0,
@@ -85,6 +79,12 @@
    "tips": 0,
    "evergreen": 1,
    "biayaUsd": 0.010602
+  },
+  "2026-12-27": {
+   "berita": 0,
+   "tips": 0,
+   "evergreen": 0,
+   "biayaUsd": 0.001395
   }
  },
  "kunci": {
@@ -154,12 +154,6 @@
    "alasan": "gagal penjaga dua kali: judul terlalu mirip artikel yang sudah terbit: \"Pesantren Didorong Jadi Penggerak Literasi Halal, Ini Peluang UMK\"",
    "judul": "Sestama BPJPH Diskusi dengan Akademisi dan Pakar di Bandung, Gagas Riset dan Edukasi Halal Berbasis Masjid Kampus"
   },
-  "https://bpjsketenagakerjaan.go.id/artikel/18928/artikel-apa-itu-program-sertakan-dari-bpjs-ketenagakerjaan-dan-manfaatnya.bpjs": {
-   "t": "2026-12-12",
-   "hasil": "terbit",
-   "slug": "mau-bantu-pekerja-informal-di-sekitar-kenali-program-sertakan",
-   "judul": "Program SERTAKAN untuk Mendaftarkan Pekerja Informal"
-  },
   "https://bpjsketenagakerjaan.go.id/cara-mencairkan-saldo-jht.html": {
    "t": "2026-12-26",
    "hasil": "terbit",
@@ -189,12 +183,6 @@
    "hasil": "terbit",
    "slug": "edukasi-kekayaan-intelektual-meluas-djki-gandeng-rri-bandung",
    "judul": "DJKI Gandeng RRI Bandung Perluas Edukasi Kekayaan Intelektual"
-  },
-  "https://dgip.go.id/artikel/detail-artikel-berita/hadapi-tantangan-ai-pemerintah-usulkan-pelatihan-ai-komersial-wajib-berlisensi": {
-   "t": "2026-12-12",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik bahan ini sudah pernah dibahas Kasisolusi dalam artikel berjudul \"Karya Dipakai Latih AI? Indonesia Dorong...",
-   "judul": "Hadapi Tantangan AI, Pemerintah Usulkan Pelatihan AI Komersial Wajib Berlisensi"
   },
   "https://dgip.go.id/artikel/detail-artikel-berita/menelusuri-jejak-kekayaan-intelektual-srikandi-indonesia": {
    "t": "2026-12-22",
@@ -328,12 +316,6 @@
    "slug": "gen-z-paling-bangga-produk-lokal-ini-peluang-bagi-umkm",
    "judul": "Indeks BBI Naik, Gen Z Paling Bangga Produk Dalam Negeri"
   },
-  "https://kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi": {
-   "t": "2026-12-12",
-   "hasil": "terbit",
-   "slug": "umkm-dibekali-ai-dan-desain-agar-tembus-pasar-ekspor",
-   "judul": "Kemendag Perkuat Daya Saing Ekspor Melalui Inovasi Desain dan Teknologi"
-  },
   "https://kemendag.go.id/berita/siaran-pers/kemendag-perkuat-koordinasi-lintas-sektor-untuk-tingkatkan-efektivitas-penanganan-pengaduan-konsumen": {
    "t": "2026-12-18",
    "hasil": "ditolak",
@@ -365,9 +347,9 @@
    "judul": "Tempe Jadi Warisan Budaya Unesco, Kemendag Gencarkan Ekspor"
   },
   "https://lpdb.go.id/faq": {
-   "t": "2026-12-12",
+   "t": "2026-12-27",
    "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik bahan sama dengan artikel Kasisolusi yang sudah terbit, yaitu Mau Ajukan Dana Bergulir LPDB? Cek Syarat Koperasi...",
+   "alasan": "model menilai tidak layak: Topik BAHAN sudah dibahas di artikel Kasisolusi yang terbit, berjudul 'Mau Ajukan Dana Bergulir LPDB? Cek Syarat...",
    "judul": "Tanya Jawab Pembiayaan Dana Bergulir LPDB"
   },
   "https://pajak.go.id/id/siaran-pers/pajak-jaktim-dan-universitas-kristen-indonesia-perpanjang-kerja-sama-untuk-perluas-literasi-pajak": {
@@ -388,35 +370,17 @@
    "slug": "usaha-ultra-mikro-dapat-pendampingan-pnm-raih-anugerah-viva-2026",
    "judul": "Anugerah Viva 2026 Nobatkan PNM Sebagai Penggerak Ekonomi Akar Rumput dan Ultra Mikro"
   },
-  "https://pnm.co.id/berita/perluas-akses-pembiayaan-terjangkau-pnm-capai-target-17-juta-nasabah-penerima-kpps-8-persen": {
-   "t": "2026-12-12",
-   "hasil": "terbit",
-   "slug": "bunga-8-persen-tercapai-1-7-juta-nasabah-pnm-mekaar-dapat-keringanan",
-   "judul": "Perluas Akses Pembiayaan Terjangkau, PNM Capai Target 1,7 Juta Nasabah Penerima KPPS 8 persen"
-  },
   "https://pnm.co.id/berita/pnm-hadirkan-pertanian-modern-untuk-ketahanan-pangan-di-wukirsari": {
    "t": "2026-12-18",
    "hasil": "terbit",
    "slug": "petani-bantul-kini-bisa-panen-sayur-sepanjang-tahun-ini-sebabnya",
    "judul": "PNM Hadirkan Pertanian Modern untuk Ketahanan Pangan di Wukirsari"
   },
-  "https://pnm.co.id/berita/pnm-lansiapreneur-raih-anugerah-csr-2026-hadirkan-ruang-produktif-bagi-lansia": {
-   "t": "2026-12-12",
-   "hasil": "terbit",
-   "slug": "lansia-tetap-produktif-pnm-raih-anugerah-csr-2026",
-   "judul": "PNM Lansiapreneur Raih Anugerah CSR 2026, Hadirkan Ruang Produktif bagi Lansia"
-  },
   "https://pnm.co.id/berita/pnm-perkuat-kolaborasi-untuk-pemberdayaan-disabilitas": {
    "t": "2026-12-17",
    "hasil": "terbit",
    "slug": "1-067-difabel-ikut-pelatihan-usaha-pnm-siapkan-program-siap-kerja",
    "judul": "PNM Perkuat Kolaborasi untuk Pemberdayaan Disabilitas"
-  },
-  "yt:8D1g1HtLeLc": {
-   "t": "2026-12-12",
-   "hasil": "terbit",
-   "slug": "peluang-umkm-di-balik-kemajuan-futsal-indonesia-kata-farazandi",
-   "judul": "Indonesia Incar Piala Dunia Futsal 2028⁉️Farazandi: Peluang Lolos Ada, Persiapan Harus dari Sekarang"
   },
   "yt:8GZaVO6oX1Q": {
    "t": "2026-12-20",
@@ -449,9 +413,9 @@
    "judul": "Mahjong Bisa Buka Usaha & Lapangan Kerja⁉️ Anji & Jeffry CT Bongkar Potensi Ekonominya!"
   },
   "yt:gVC4xSDch0M": {
-   "t": "2026-12-12",
+   "t": "2026-12-27",
    "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: BAHAN merupakan deskripsi episode Podcast Kasisolusi tentang kesepian dalam rumah tangga, trauma, tekanan standar...",
+   "alasan": "model menilai tidak layak: BAHAN membahas kesepian dalam rumah tangga, trauma perempuan, tekanan standar kecantikan, validasi media sosial, dan...",
    "judul": "Kesepian dalam Rumah Tangga⁉️ Alfi Al Ghazi Bongkar Luka Terpendam Perempuan & Peran Suami"
   },
   "yt:lOp5kyHQ8NE": {
