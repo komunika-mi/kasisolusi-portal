@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-14": {
-   "berita": 3,
-   "tips": 0,
-   "evergreen": 0,
-   "biayaUsd": 0.019348
-  },
   "2026-12-16": {
    "berita": 3,
    "tips": 1,
@@ -85,6 +79,12 @@
    "tips": 0,
    "evergreen": 0,
    "biayaUsd": 0.001399
+  },
+  "2026-12-29": {
+   "berita": 1,
+   "tips": 1,
+   "evergreen": 0,
+   "biayaUsd": 0.013281
   }
  },
  "kunci": {
@@ -190,6 +190,12 @@
    "slug": "edukasi-kekayaan-intelektual-meluas-djki-gandeng-rri-bandung",
    "judul": "DJKI Gandeng RRI Bandung Perluas Edukasi Kekayaan Intelektual"
   },
+  "https://dgip.go.id/artikel/detail-artikel-berita/djki-siapkan-strategi-2027-fokus-komersialisasi-kekayaan-intelektual": {
+   "t": "2026-12-29",
+   "hasil": "terbit",
+   "slug": "pelaku-usaha-djki-fokus-komersialisasi-kekayaan-intelektual-2027",
+   "judul": "DJKI Siapkan Strategi 2027, Fokus Komersialisasi Kekayaan Intelektual"
+  },
   "https://dgip.go.id/artikel/detail-artikel-berita/menelusuri-jejak-kekayaan-intelektual-srikandi-indonesia": {
    "t": "2026-12-22",
    "hasil": "terbit",
@@ -226,17 +232,17 @@
    "slug": "punya-usaha-padat-karya-kredit-kipk-kini-bisa-untuk-modal-kerja",
    "judul": "Perkuat Daya Saing Industri dan Efisiensi Logistik, Pemerintah Dorong Optimalisasi Kredit Industri Padat Karya"
   },
+  "https://ekon.go.id/publikasi/detail/7323/sinergi-kebijakan-pemerintah-dan-bank-indonesia-perkuat-pembiayaan-industri-padat-karya-untuk-dorong-penyerapan-tenaga-kerja": {
+   "t": "2026-12-29",
+   "hasil": "ditolak",
+   "alasan": "model menilai tidak layak: Topik BAHAN sudah pernah dibahas Kasisolusi dalam artikel \"Punya Usaha Padat Karya? Kredit KIPK Kini Bisa untuk Modal...",
+   "judul": "Sinergi Kebijakan Pemerintah dan Bank Indonesia Perkuat Pembiayaan Industri Padat Karya untuk Dorong Penyerapan Tenaga Kerja"
+  },
   "https://ekraf.go.id/news/11-daerah-raih-penghargaan-di-malam-apresiasi-rakornas-ekraf": {
    "t": "2026-12-19",
    "hasil": "terbit",
    "slug": "11-daerah-raih-penghargaan-ekraf-ini-capaian-pelaku-kreatifnya",
    "judul": "11 Daerah Raih Penghargaan di Malam Apresiasi Rakornas Ekraf 2026"
-  },
-  "https://ekraf.go.id/news/iceff-2026-samarinda-himpun-potensi-pembiayaan-syariah-rp247-miliar-bagi-pelaku": {
-   "t": "2026-12-14",
-   "hasil": "terbit",
-   "slug": "potensi-pembiayaan-syariah-rp2-47-miliar-untuk-48-pelaku-ekraf",
-   "judul": "ICEFF 2026 Samarinda Himpun Potensi Pembiayaan Syariah Rp2,47 Miliar bagi Pelaku Ekraf"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-dan-bps-perkuat-data-kawal-rindekraf-2026": {
    "t": "2026-12-17",
@@ -249,12 +255,6 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (38% untaian 8 kata sama, terpanjang 37 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "ICCN Gaungkan Banda Aceh jadi Kota Kreatif Dunia"
-  },
-  "https://ekraf.go.id/news/kementerian-ekraf-perkuat-branding-desa-wisata-nglanggeran-bareng-adgi": {
-   "t": "2026-12-14",
-   "hasil": "terbit",
-   "slug": "identitas-visual-baru-desa-wisata-nglanggeran-ini-manfaatnya",
-   "judul": "Kementerian Ekraf Perkuat Branding Desa Wisata Nglanggeran Bareng ADGI Yogyakarta"
   },
   "https://ekraf.go.id/news/kementerian-ekraf-perkuat-hilirisasi-kekayaan-intelektual-di-rakornas": {
    "t": "2026-12-18",
@@ -297,12 +297,6 @@
    "hasil": "terbit",
    "slug": "cerita-sehari-hari-bisa-jadi-aset-digital-kata-wamen-ekraf",
    "judul": "Wamen Ekraf Ajak Kreator Angkat Cerita Lokal Jadi Aset Ekonomi Kreatif"
-  },
-  "https://ekraf.go.id/news/wamen-ekraf-apresiasi-karya-kreator-disabilitas-di-trunkshow-awal-kisah": {
-   "t": "2026-12-14",
-   "hasil": "terbit",
-   "slug": "lukisan-kreator-disabilitas-jadi-motif-busana-dan-kemasan-kopi",
-   "judul": "Wamen Ekraf Apresiasi Karya Kreator Disabilitas di Trunkshow Awal Kisah Goodthings"
   },
   "https://kemendag.go.id/berita/siaran-pers/kemendag-perkuat-koordinasi-lintas-sektor-untuk-tingkatkan-efektivitas-penanganan-pengaduan-konsumen": {
    "t": "2026-12-18",
@@ -369,6 +363,12 @@
    "hasil": "terbit",
    "slug": "1-067-difabel-ikut-pelatihan-usaha-pnm-siapkan-program-siap-kerja",
    "judul": "PNM Perkuat Kolaborasi untuk Pemberdayaan Disabilitas"
+  },
+  "yt:4S3pPP-gFy0": {
+   "t": "2026-12-29",
+   "hasil": "terbit",
+   "slug": "mau-membuat-film-pendek-belajar-dari-proses-azka-corbuzier",
+   "judul": "15 Juta Views & Masuk Festival New York⁉️Azka Corbuzier Bongkar Proses di Balik Film Pertamanya!"
   },
   "yt:8GZaVO6oX1Q": {
    "t": "2026-12-20",
@@ -529,6 +529,10 @@
   "25c18a67ef515da8ffe21506069ca2598f364084ea5b035362d2f30ba97568ad": {
    "t": "2026-11-27",
    "slug": "modal-usaha-kreatif-lewat-crowdfunding-syariah-ekraf-buka-akses"
+  },
+  "271f8cfa0aa3a6212147dca9a41125c38bd90c47f61b69f409263054de6f7c4a": {
+   "t": "2026-12-29",
+   "slug": "pelaku-usaha-djki-fokus-komersialisasi-kekayaan-intelektual-2027"
   },
   "27a01b1025b4796a150b4ee3b952c238e41827dd9d1f086a52ab8f118570d66b": {
    "t": "2026-11-16",
@@ -805,6 +809,10 @@
   "6810bf18bbfc4bdc64438428f47d50306718d5075c529882910f6feb7f791a3b": {
    "t": "2026-12-17",
    "slug": "pelaku-kreatif-daerah-jadi-fokus-rakornas-ekraf-2026"
+  },
+  "697f6261eb495a636b35845ef0abfc6d94da88431c130e02d793929fbeffac4f": {
+   "t": "2026-12-29",
+   "slug": "mau-membuat-film-pendek-belajar-dari-proses-azka-corbuzier"
   },
   "69dc97097405ea2d4094d71cea2c133ea301ba8d082c383a219575a81fa5fdd0": {
    "t": "2026-12-02",
