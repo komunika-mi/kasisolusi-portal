@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-16": {
-   "berita": 3,
-   "tips": 1,
-   "evergreen": 0,
-   "biayaUsd": 0.01582
-  },
   "2026-12-17": {
    "berita": 6,
    "tips": 1,
@@ -91,6 +85,12 @@
    "tips": 1,
    "evergreen": 0,
    "biayaUsd": 0.001981
+  },
+  "2026-12-31": {
+   "berita": 3,
+   "tips": 0,
+   "evergreen": 0,
+   "biayaUsd": 0.013216
   }
  },
  "kunci": {
@@ -111,12 +111,6 @@
    "hasil": "terbit",
    "slug": "kampus-diminta-perkuat-ekosistem-halal-ini-peluang-pelaku-usaha",
    "judul": "BPJPH Ajak Perguruan Tinggi Perkuat Ekosistem Halal, Kampus Jadi Pusat Inovasi dan Pengembangan SDM"
-  },
-  "https://bpjph.halal.go.id/read/bpjph-apresiasi-id-survey-dan-pelindo-fasilitasi-sertifikasi-halal-tempat-pemotongan-hewan-dan-unggas": {
-   "t": "2026-12-16",
-   "hasil": "terbit",
-   "slug": "sertifikasi-halal-tempat-pemotongan-difasilitasi-bumn-umkm-ikut",
-   "judul": "BPJPH Apresiasi IDSurvey dan Pelindo Fasilitasi Sertifikasi Halal Tempat Pemotongan Hewan dan Unggas"
   },
   "https://bpjph.halal.go.id/read/bpjph-dorong-media-perkuat-kesadaran-konsumen-dalam-memilih-produk-halal": {
    "t": "2026-12-17",
@@ -147,6 +141,12 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (9% untaian 8 kata sama, terpanjang 39 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Kepala BPJPH: Halal adalah Budaya Bisnis Berorientasi Konsumen"
+  },
+  "https://bpjph.halal.go.id/read/perkuat-layanan-sertifikasi-halal-bpjph-evaluasi-proses-layanan-dan-sidang-fatwa": {
+   "t": "2026-12-31",
+   "hasil": "terbit",
+   "slug": "sertifikasi-halal-diperkuat-ini-fokus-evaluasi-bpjph",
+   "judul": "Perkuat Layanan Sertifikasi Halal, BPJPH Evaluasi Proses Layanan dan Sidang Fatwa"
   },
   "https://bpjph.halal.go.id/read/perkuat-perlindungan-konsumen-bpjph-dorong-sertifikasi-rph-dan-rpu-di-jawa-timur": {
    "t": "2026-12-28",
@@ -244,6 +244,18 @@
    "alasan": "model menilai tidak layak: Topik BAHAN sudah pernah dibahas Kasisolusi dalam artikel \"Punya Usaha Padat Karya? Kredit KIPK Kini Bisa untuk Modal...",
    "judul": "Sinergi Kebijakan Pemerintah dan Bank Indonesia Perkuat Pembiayaan Industri Padat Karya untuk Dorong Penyerapan Tenaga Kerja"
   },
+  "https://ekon.go.id/publikasi/detail/7332/perjanjian-dagang-perluas-akses-petani-dan-usaha-kecil-dorong-produk-lokal-tembus-pasar-global": {
+   "t": "2026-12-31",
+   "hasil": "terbit",
+   "slug": "perjanjian-dagang-uni-eropa-dan-as-buka-peluang-ekspor-umkm",
+   "judul": "Perjanjian Dagang Perluas Akses Petani dan Usaha Kecil, Dorong Produk Lokal Tembus Pasar Global"
+  },
+  "https://ekon.go.id/publikasi/detail/7334/dorong-link-and-match-dudi-realisasi-pelatihan-vokasi-nasional-2026-tembus-10471-dan-berlanjut-pada-2027": {
+   "t": "2026-12-31",
+   "hasil": "terbit",
+   "slug": "akses-pelatihan-vokasi-tetap-terbuka-2027-target-300-000-peserta",
+   "judul": "Dorong Link and Match DUDI, Realisasi Pelatihan Vokasi Nasional 2026 Tembus 104,71% dan Berlanjut pada 2027"
+  },
   "https://ekraf.go.id/news/11-daerah-raih-penghargaan-di-malam-apresiasi-rakornas-ekraf": {
    "t": "2026-12-19",
    "hasil": "terbit",
@@ -309,18 +321,6 @@
    "hasil": "ditolak",
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (26% untaian 8 kata sama, terpanjang 46 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "Kemendag Perkuat Koordinasi Lintas Sektor untuk Tingkatkan Efektivitas Penanganan Pengaduan Konsumen"
-  },
-  "https://kemendag.go.id/berita/siaran-pers/koperasi-berpotensi-ambil-peran-lebih-besar-dalam-perdagangan-domestik-dan-global": {
-   "t": "2026-12-16",
-   "hasil": "terbit",
-   "slug": "koperasi-didorong-jadi-agregator-produk-umkm-bisa-tembus-pasar",
-   "judul": "Koperasi Berpotensi Ambil Peran Lebih Besar dalam Perdagangan Domestik dan Global"
-  },
-  "https://kemendag.go.id/berita/siaran-pers/local-food-festival-2026-fasilitasi-umkm-tingkatkan-perdagangan-pangan": {
-   "t": "2026-12-16",
-   "hasil": "terbit",
-   "slug": "cari-pasar-baru-12-umkm-pangan-unjuk-produk-di-local-food-festival",
-   "judul": "Local Food Festival 2026 Fasilitasi UMKM Tingkatkan Perdagangan Pangan"
   },
   "https://kemendag.go.id/berita/siaran-pers/perkuat-perlindungan-konsumen-kemendag-apresiasi-daerah-dan-umk": {
    "t": "2026-12-22",
@@ -418,12 +418,6 @@
    "alasan": "model menilai tidak layak: BAHAN membahas kesepian dalam rumah tangga, trauma perempuan, tekanan standar kecantikan, validasi media sosial, dan...",
    "judul": "Kesepian dalam Rumah Tangga⁉️ Alfi Al Ghazi Bongkar Luka Terpendam Perempuan & Peran Suami"
   },
-  "yt:lOp5kyHQ8NE": {
-   "t": "2026-12-16",
-   "hasil": "terbit",
-   "slug": "ternyata-hasil-affiliate-marco-putra-tak-bisa-jadi-patokan",
-   "judul": "3 Bisnis Ancur, Malah Bangkit dari Affiliate & Perbulan Tembus 300 Juta⁉️Marcoput Bongkar Disini‼️"
-  },
   "yt:wlRg0lHTx3c": {
    "t": "2026-12-19",
    "hasil": "ditolak",
@@ -453,6 +447,10 @@
   "0484bc4e9322f724bfd7d11691a6a279a90c002091300cdba00bd7545625c70d": {
    "t": "2026-11-22",
    "slug": "petani-dan-umkm-bisa-jualan-ke-eropa-lewat-ieu-cepa"
+  },
+  "04e1dce3e811b24c8985b432ed07ea6d4d94657d1a7e1739fef0debabd677fe4": {
+   "t": "2026-12-31",
+   "slug": "sertifikasi-halal-diperkuat-ini-fokus-evaluasi-bpjph"
   },
   "0642ba3aa86c29a9a2d97e46223f04c4f6f119147926011a9fdc2152985d6fbd": {
    "t": "2026-12-30",
@@ -529,6 +527,10 @@
   "1cd5bad60c7d985d3aa3890e629108f91ab176c5c2755ce586a06d251e224657": {
    "t": "2026-12-05",
    "slug": "tidak-puas-penetapan-nilai-pabean-ini-cara-ajukan-keberatan"
+  },
+  "1dcd5f7d3547df9c7352c831722ac19b7cd6dcc866d6bb2639580d12fad83520": {
+   "t": "2026-12-31",
+   "slug": "perjanjian-dagang-uni-eropa-dan-as-buka-peluang-ekspor-umkm"
   },
   "1f7e0498f255703f7e2ee37a8121606ba2bdb0e408db1c96507b84c627839be6": {
    "t": "2026-11-29",
@@ -717,6 +719,10 @@
   "4c94cc0e450af5926a413ea2fd23ef5e96f55c273325e26032dce8f1335a115e": {
    "t": "2026-12-14",
    "slug": "lukisan-kreator-disabilitas-jadi-motif-busana-dan-kemasan-kopi"
+  },
+  "4cd00134c2ab358df8ec5e0242b431c9e5b5b7cc21557fce59be1fdeced0d931": {
+   "t": "2026-12-31",
+   "slug": "akses-pelatihan-vokasi-tetap-terbuka-2027-target-300-000-peserta"
   },
   "4e6edb308cae56bd45aea3c607a1537848b8f29adb64f113d9e9d402f66dc34c": {
    "t": "2026-12-13",
