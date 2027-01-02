@@ -2,12 +2,6 @@
  "versi": 1,
  "catatan": "Dikelola otomasi/jalan.mjs. Jangan disunting tangan selagi otomasi aktif.",
  "hari": {
-  "2026-12-18": {
-   "berita": 4,
-   "tips": 1,
-   "evergreen": 0,
-   "biayaUsd": 0.046022
-  },
   "2026-12-19": {
    "berita": 3,
    "tips": 1,
@@ -91,6 +85,12 @@
    "tips": 1,
    "evergreen": 0,
    "biayaUsd": 0.00392
+  },
+  "2027-01-02": {
+   "berita": 0,
+   "tips": 0,
+   "evergreen": 0,
+   "biayaUsd": 0.001264
   }
  },
  "kunci": {
@@ -184,12 +184,6 @@
    "slug": "djki-soroti-peran-perempuan-dalam-kekayaan-intelektual-produk-usaha",
    "judul": "Menelusuri Jejak Kekayaan Intelektual Srikandi Indonesia"
   },
-  "https://dgip.go.id/artikel/detail-artikel-berita/menuju-penghujung-2026-permohonan-ki-tumbuh-1515-persen-dan-merek-kolektif-tertinggi-ke-2-di-asia": {
-   "t": "2026-12-18",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (18% untaian 8 kata sama, terpanjang 46 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "Menuju Penghujung 2026, Permohonan KI Tumbuh 15,15 Persen dan Merek Kolektif Tertinggi ke 2 di Asia"
-  },
   "https://dgip.go.id/artikel/detail-artikel-berita/merek-dan-indikasi-geografis-apa-saja-yang-diusulkan-dalam-ruu-baru": {
    "t": "2026-12-23",
    "hasil": "terbit",
@@ -207,12 +201,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: BAHAN dari laman resmi Direktorat Jenderal Kekayaan Intelektual ini membahas syarat, dokumen, tahapan, dan biaya...",
    "judul": "Syarat Permohonan Desain Industri"
-  },
-  "https://ekon.go.id/publikasi/detail/7306/perkuat-daya-saing-industri-dan-efisiensi-logistik-pemerintah-dorong-optimalisasi-kredit-industri-padat-karya": {
-   "t": "2026-12-18",
-   "hasil": "terbit",
-   "slug": "punya-usaha-padat-karya-kredit-kipk-kini-bisa-untuk-modal-kerja",
-   "judul": "Perkuat Daya Saing Industri dan Efisiensi Logistik, Pemerintah Dorong Optimalisasi Kredit Industri Padat Karya"
   },
   "https://ekon.go.id/publikasi/detail/7323/sinergi-kebijakan-pemerintah-dan-bank-indonesia-perkuat-pembiayaan-industri-padat-karya-untuk-dorong-penyerapan-tenaga-kerja": {
    "t": "2026-12-29",
@@ -244,47 +232,17 @@
    "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (38% untaian 8 kata sama, terpanjang 37 kata); tulis ulang dengan kata-kata sendiri",
    "judul": "ICCN Gaungkan Banda Aceh jadi Kota Kreatif Dunia"
   },
-  "https://ekraf.go.id/news/kementerian-ekraf-perkuat-hilirisasi-kekayaan-intelektual-di-rakornas": {
-   "t": "2026-12-18",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik artikel sudah dibahas di Kasisolusi dengan judul 'Kemenko Perekonomian dan Kementerian Ekraf Perkuat Hilirisasi...",
-   "judul": "Kementerian Ekraf Perkuat Hilirisasi Kekayaan Intelektual di Rakornas 2026"
-  },
-  "https://ekraf.go.id/news/kementerian-ekraf-perkuat-transformasi-digital-industri-radio-di-indonesia": {
-   "t": "2026-12-18",
-   "hasil": "terbit",
-   "slug": "radio-daerah-dituntut-beradaptasi-digital-ekraf-dampingi-5-stasiun",
-   "judul": "Kementerian Ekraf Perkuat Transformasi Digital Industri Radio di Indonesia Timur"
-  },
-  "https://ekraf.go.id/news/kementerian-ekraf-perluas-peluang-bisnis-ip-animasi-indonesia-melalui-iam": {
-   "t": "2026-12-18",
-   "hasil": "terbit",
-   "slug": "punya-karakter-animasi-iam-2026-buka-jalan-ke-investor",
-   "judul": "Kementerian Ekraf Perluas Peluang Bisnis IP Animasi Indonesia melalui IAM 2026"
-  },
   "https://ekraf.go.id/news/khanduri-kreatif-2026-satukan-warisan-kuliner-aceh-dan-jejaring": {
    "t": "2026-12-20",
    "hasil": "terbit",
    "slug": "kuliner-aceh-dipromosikan-ke-jejaring-kota-kreatif-ini-peluangnya",
    "judul": "​Khanduri Kreatif 2026 Satukan Warisan Kuliner Aceh dan Jejaring Nasional"
   },
-  "https://ekraf.go.id/news/menteri-ekraf-rakornas-2026-perkuat-fondasi-dan-kinerja-ekraf": {
-   "t": "2026-12-18",
-   "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Topik BAHAN sudah dibahas di artikel Kasisolusi yang terbit, yaitu 'Pelaku Kreatif Daerah Jadi Fokus Rakornas Ekraf...",
-   "judul": "Menteri Ekraf: Rakornas 2026 Perkuat Fondasi dan Kinerja Ekraf Nasional"
-  },
   "https://ekraf.go.id/news/wamen-ekraf-ajak-kreator-angkat-cerita-lokal-jadi-aset-ekonomi": {
    "t": "2026-12-20",
    "hasil": "terbit",
    "slug": "cerita-sehari-hari-bisa-jadi-aset-digital-kata-wamen-ekraf",
    "judul": "Wamen Ekraf Ajak Kreator Angkat Cerita Lokal Jadi Aset Ekonomi Kreatif"
-  },
-  "https://kemendag.go.id/berita/siaran-pers/kemendag-perkuat-koordinasi-lintas-sektor-untuk-tingkatkan-efektivitas-penanganan-pengaduan-konsumen": {
-   "t": "2026-12-18",
-   "hasil": "ditolak",
-   "alasan": "gagal penjaga dua kali: terlalu mirip kalimat bahan (26% untaian 8 kata sama, terpanjang 46 kata); tulis ulang dengan kata-kata sendiri",
-   "judul": "Kemendag Perkuat Koordinasi Lintas Sektor untuk Tingkatkan Efektivitas Penanganan Pengaduan Konsumen"
   },
   "https://kemendag.go.id/berita/siaran-pers/perkuat-perlindungan-konsumen-kemendag-apresiasi-daerah-dan-umk": {
    "t": "2026-12-22",
@@ -316,12 +274,6 @@
    "slug": "usaha-ultra-mikro-dapat-pendampingan-pnm-raih-anugerah-viva-2026",
    "judul": "Anugerah Viva 2026 Nobatkan PNM Sebagai Penggerak Ekonomi Akar Rumput dan Ultra Mikro"
   },
-  "https://pnm.co.id/berita/pnm-hadirkan-pertanian-modern-untuk-ketahanan-pangan-di-wukirsari": {
-   "t": "2026-12-18",
-   "hasil": "terbit",
-   "slug": "petani-bantul-kini-bisa-panen-sayur-sepanjang-tahun-ini-sebabnya",
-   "judul": "PNM Hadirkan Pertanian Modern untuk Ketahanan Pangan di Wukirsari"
-  },
   "yt:4S3pPP-gFy0": {
    "t": "2026-12-29",
    "hasil": "terbit",
@@ -341,9 +293,9 @@
    "judul": "Produk Digital Rp2,3 Miliar dalam 3 Bulan⁉️Agusleo Bongkar Peluang Affiliate Tanpa Produk di 2027"
   },
   "yt:ZfWrEdhTzCQ": {
-   "t": "2026-12-18",
+   "t": "2027-01-02",
    "hasil": "ditolak",
-   "alasan": "model menilai tidak layak: Deskripsi episode terlalu tipis untuk ditulis menjadi artikel tanpa mengarang isi. Bahan hanya memuat judul, nama...",
+   "alasan": "model menilai tidak layak: BAHAN hanya berisi judul dan deskripsi singkat episode Podcast Kasisolusi tanpa rincian strategi, langkah, atau tips...",
    "judul": "DARI 0 KE 2,9 MILIAR/BULAN, INI STRATEGI 4 AFFILIATOR YANG WAJIB KAMU CONTEK"
   },
   "yt:a_EOMvP3Pyg": {
@@ -375,12 +327,6 @@
    "hasil": "ditolak",
    "alasan": "model menilai tidak layak: BAHAN hanya obrolan bedah buku soal masa depan AI dan makna menjadi manusia. Tidak ada pembahasan soal UMKM, usaha...",
    "judul": "Masa Depan AI: Apakah Artificial Intelligence Akan Menggantikan Manusia?"
-  },
-  "yt:zWz02PtGKWc": {
-   "t": "2026-12-18",
-   "hasil": "terbit",
-   "slug": "pedagang-bisa-dapat-santunan-ini-kata-dirut-bpjs-ketenagakerjaan",
-   "judul": "Pedagang Bisa Dapat Santunan Ratusan Juta⁉️ Dirut BPJS Ketenagakerjaan Jelaskan Cara dan Syaratnya‼️"
   }
  },
  "gambar": {
